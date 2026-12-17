@@ -40,6 +40,7 @@ DATA_DIR = ROOT / "data"
 REPORTS_DIR = DATA_DIR / "reports"
 UPLOADS_DIR = DATA_DIR / "uploads"
 SOURCES_FILE = DATA_DIR / "sources.json"
+VERSION_FILE = ROOT / "VERSION"
 
 HOST = os.environ.get("DASHBOARD_HOST", "127.0.0.1")
 PORT = int(os.environ.get("DASHBOARD_PORT", "8000"))
@@ -55,6 +56,13 @@ _remote_cache: dict[str, tuple[float, dict]] = {}
 # --------------------------------------------------------------------------- #
 # Hilfsfunktionen
 # --------------------------------------------------------------------------- #
+def app_version() -> str:
+    try:
+        return VERSION_FILE.read_text(encoding="utf-8").strip() or "?"
+    except FileNotFoundError:
+        return "?"
+
+
 def now_iso() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
@@ -488,7 +496,7 @@ class Handler(SimpleHTTPRequestHandler):
         sub = parts[2] if len(parts) > 2 else None
 
         if res == "health":
-            return self.send_json({"status": "ok", "time": now_iso()})
+            return self.send_json({"status": "ok", "version": app_version(), "time": now_iso()})
 
         # ---------------- Reports ----------------
         if res == "reports":
@@ -571,7 +579,7 @@ def main():
     ensure_dirs()
     httpd = ThreadingHTTPServer((HOST, PORT), Handler)
     url = f"http://{HOST}:{PORT}"
-    print(f"Dashboard Studio läuft auf {url}  (Admin: {url}/admin.html)  –  Beenden mit Strg+C")
+    print(f"Dashboard Studio v{app_version()} läuft auf {url}  (Admin: {url}/admin.html)  –  Beenden mit Strg+C")
     if "--no-browser" not in sys.argv:
         threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     try:

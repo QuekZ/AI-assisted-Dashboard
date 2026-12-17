@@ -291,6 +291,13 @@ DS.data = {
   },
 };
 
+/* ---------------- Version ---------------- */
+DS.version = '';
+DS.api.get('/api/health').then((h) => {
+  DS.version = h.version || '';
+  document.querySelectorAll('[data-version]').forEach((el) => (el.textContent = DS.version ? 'v' + DS.version : ''));
+}).catch(() => {});
+
 /* ---------------- Theme-Farben ---------------- */
 DS.theme = {
   palettes: {

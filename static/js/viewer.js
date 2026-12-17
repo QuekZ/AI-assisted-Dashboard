@@ -9,7 +9,7 @@
 
   DS.showAbout = () => DS.ui.modal({
     title: 'Über Dashboard Studio', icon: 'info', width: '520px',
-    content: `<p><b>Dashboard Studio</b> – modulares, lokales Reporting-Dashboard.</p>
+    content: `<p><b>Dashboard Studio</b> ${DS.version ? 'v' + DS.util.esc(DS.version) : ''} – modulares, lokales Reporting-Dashboard.</p>
       <ul><li>Frontend: HTML, CSS, JavaScript (Chart.js, jsPDF, html2canvas, PptxGenJS)</li>
       <li>Backend: Python-Standardbibliothek (lokaler HTTP-Server, JSON-Speicher)</li>
       <li>Datenquellen: CSV-Upload, CSV-Link, Google Sheets, JSON-APIs</li>

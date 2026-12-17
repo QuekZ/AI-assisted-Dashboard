@@ -20,11 +20,17 @@ The demo data comes from **NordByte Software**, a fictional software shop.
 
 ## Quick start
 
+**Recommended (Windows):** double-click **`start.bat`**.
+
+It shows the installed version, checks GitHub for a newer version (if Git is installed and you cloned the repository), offers to update, and then starts the server and opens the dashboard in your browser.
+
+**Alternative (any OS):**
+
 ```bash
 python server.py          # opens http://127.0.0.1:8000 in your browser
 ```
 
-On Windows you can also double-click `start.bat`. All you need is **Python 3.9+**; there are no other dependencies. All frontend libraries are included in `static/vendor`, so the app also works offline.
+All you need is **Python 3.9+**; there are no other dependencies. All frontend libraries are included in `static/vendor`, so the app also works offline.
 
 | Page | URL |
 |---|---|
@@ -115,6 +121,16 @@ tools/generate_demo.py    Demo data generator (NordByte Software)
   }]
 }
 ```
+
+---
+
+## Versioning
+
+The current version is in the [`VERSION`](VERSION) file (starting at `1.0`) and is shown in the app's title bar.
+
+- A Git pre-commit hook (`.githooks/pre-commit`) raises the minor version on every commit: `1.0 → 1.1 → 1.2 …`. If you edit `VERSION` yourself in a commit, the hook leaves it alone.
+- To enable the hook after cloning, run once: `git config core.hooksPath .githooks`
+- For a major release: `python tools/bump_version.py major` (`1.7 → 2.0`), or set a version directly: `python tools/bump_version.py set 1.5`
 
 ---
 
