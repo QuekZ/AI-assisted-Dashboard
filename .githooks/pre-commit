@@ -1,0 +1,9 @@
+#!/bin/sh
+# Zählt die Version bei jedem Commit automatisch hoch (1.0 -> 1.1 -> ...).
+# Wurde VERSION im Commit schon von Hand geändert, bleibt sie unverändert.
+if git diff --cached --name-only | grep -qx "VERSION"; then
+  exit 0
+fi
+PY=python
+command -v python >/dev/null 2>&1 || PY=python3
+"$PY" tools/bump_version.py --quiet && git add VERSION
