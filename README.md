@@ -20,9 +20,17 @@ The demo data comes from **NordByte Software**, a fictional software shop.
 
 ## Quick start
 
-**Recommended (Windows):** double-click **`start.bat`**.
+**1. Get the code** (cloning with Git is recommended, so you get automatic updates):
 
-It shows the installed version, checks GitHub for a newer version (if Git is installed and you cloned the repository), offers to update, and then starts the server and opens the dashboard in your browser.
+```bash
+git clone https://github.com/QuekZ/AI-assisted-Dashboard.git
+cd AI-assisted-Dashboard
+git config core.hooksPath .githooks    # optional, only if you want to commit: enables auto-versioning
+```
+
+**2. Start it — recommended (Windows):** double-click **`start.bat`**.
+
+`start.bat` shows the installed version, checks GitHub for a newer one, offers to update (`git pull`), then starts the server and opens the dashboard in your browser. The update check is skipped automatically when Git is missing, the folder is not a Git clone (e.g. a ZIP download) or you are offline. See [Versioning](#versioning) for how versions are counted.
 
 **Alternative (any OS):**
 
