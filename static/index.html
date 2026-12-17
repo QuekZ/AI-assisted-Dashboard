@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Studio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%239b1c24'/><rect x='3' y='8' width='2' height='5' fill='white'/><rect x='7' y='5' width='2' height='8' fill='white'/><rect x='11' y='3' width='2' height='10' fill='%234fc1ff'/></svg>">
+  <link rel="stylesheet" href="vendor/codicon.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="titlebar">
+    <div class="brand"><span class="logo"><i class="codicon codicon-graph" style="font-size:13px"></i></span>Dashboard Studio</div>
+    <select id="reportSelect" class="report-select" title="Report laden"></select>
+    <span class="sep"></span>
+    <button class="btn primary" id="btnAddData" title="Google Sheets / CSV hinzufügen"><i class="codicon codicon-add"></i>Daten hinzufügen</button>
+    <span class="spacer"></span>
+    <button class="btn" id="btnRefresh" title="Daten neu laden (F5)"><i class="codicon codicon-refresh"></i>Aktualisieren</button>
+    <span class="sep"></span>
+    <button class="btn" id="btnImport" title="Report-JSON importieren"><i class="codicon codicon-cloud-download"></i>Import</button>
+    <button class="btn" id="btnExportJson" title="Report als JSON exportieren (inkl. Datenquellen)"><i class="codicon codicon-file-code"></i>JSON</button>
+    <button class="btn" id="btnPdf" title="Als PDF exportieren"><i class="codicon codicon-file-pdf"></i>PDF</button>
+    <button class="btn" id="btnPptx" title="Als PowerPoint exportieren"><i class="codicon codicon-preview"></i>PowerPoint</button>
+    <span class="sep"></span>
+    <a class="btn blue" id="btnEdit" href="admin.html"><i class="codicon codicon-edit"></i>Bearbeiten</a>
+  </header>
+
+  <div class="workbench">
+    <nav class="activitybar">
+      <a href="index.html" class="active" title="Dashboard"><i class="codicon codicon-dashboard"></i>Dashboard</a>
+      <a href="admin.html" id="navAdmin" title="Admin – Reports bearbeiten"><i class="codicon codicon-layout"></i>Editor</a>
+      <button id="navSources" title="Datenquellen verwalten"><i class="codicon codicon-database"></i>Daten</button>
+      <button class="soon" title="KI-Agenten – in Vorbereitung" onclick="DS.ui.toast('KI-Agenten folgen in einer späteren Version (lokale Agenten, z. B. unter Linux).')"><i class="codicon codicon-hubot"></i>KI</button>
+      <button class="bottom" onclick="DS.showAbout()" title="Info"><i class="codicon codicon-info"></i>Info</button>
+    </nav>
+
+    <main class="editor">
+      <div class="filterbar hidden" id="filterbar"></div>
+      <div class="canvas-wrap" id="canvasWrap">
+        <div id="reportArea">
+          <div class="report-header"><h1 id="reportTitle"></h1><p id="reportDesc"></p></div>
+          <div class="grid" id="grid"></div>
+        </div>
+        <div class="empty-state hidden" id="emptyState">
+          <i class="codicon codicon-graph"></i>
+          <h2>Kein Report vorhanden</h2>
+          <p>Lege im Admin-Bereich einen Report an oder importiere eine Report-Datei.</p>
+          <div class="row" style="flex:none"><a class="btn primary" href="admin.html"><i class="codicon codicon-add"></i>Report erstellen</a>
+          <button class="btn outline" onclick="document.getElementById('btnImport').click()"><i class="codicon codicon-cloud-download"></i>Importieren</button></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="statusbar">
+    <span class="item" id="stReport"><i class="codicon codicon-graph"></i>–</span>
+    <span class="item" id="stWidgets"></span>
+    <span class="item" id="stFilters"></span>
+    <span class="spacer"></span>
+    <span class="item clickable" id="stAuto" title="Automatische Aktualisierung umschalten"><i class="codicon codicon-sync"></i><span></span></span>
+    <span class="item" id="stUpdated"><i class="codicon codicon-clock"></i>–</span>
+  </footer>
+
+  <script src="vendor/chart.umd.min.js"></script>
+  <script src="vendor/html2canvas.min.js"></script>
+  <script src="vendor/jspdf.umd.min.js"></script>
+  <script src="vendor/pptxgen.bundle.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/widgets.js"></script>
+  <script src="js/sources.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/viewer.js"></script>
+</body>
+</html>

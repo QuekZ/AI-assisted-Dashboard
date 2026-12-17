@@ -1,0 +1,342 @@
+{
+  "id": "support-kundenzufriedenheit",
+  "name": "Support & Kundenzufriedenheit",
+  "description": "Ticketaufkommen, Lösungszeiten und Zufriedenheit im NordByte-Support",
+  "settings": {
+    "refreshSeconds": 30
+  },
+  "filters": [
+    {
+      "id": "f1",
+      "column": "Produkt",
+      "label": "Produkt"
+    },
+    {
+      "id": "f2",
+      "column": "Priorität",
+      "label": "Priorität"
+    },
+    {
+      "id": "f3",
+      "column": "Kanal",
+      "label": "Kanal"
+    }
+  ],
+  "widgets": [
+    {
+      "id": "w030",
+      "type": "kpi",
+      "title": "Tickets gesamt",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_support",
+      "options": {
+        "measure": "",
+        "agg": "count",
+        "trendColumn": "Datum",
+        "trendGroup": "month"
+      },
+      "filters": [],
+      "style": {
+        "variant": "accent",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true,
+        "accentBar": true,
+        "color": "#b02a35"
+      }
+    },
+    {
+      "id": "w031",
+      "type": "kpi",
+      "title": "Offene Tickets",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_support",
+      "options": {
+        "measure": "",
+        "agg": "count",
+        "subtitle": "Offen + In Bearbeitung"
+      },
+      "filters": [
+        {
+          "column": "Status",
+          "op": "!=",
+          "value": "Gelöst"
+        }
+      ],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true,
+        "color": "#b02a35"
+      }
+    },
+    {
+      "id": "w032",
+      "type": "kpi",
+      "title": "Ø Lösungszeit",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_support",
+      "options": {
+        "measure": "Lösungszeit Std",
+        "agg": "avg",
+        "decimals": 1,
+        "suffix": " h",
+        "trendColumn": "Datum",
+        "trendGroup": "quarter"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true,
+        "accentBar": true,
+        "color": "#4fc1ff"
+      }
+    },
+    {
+      "id": "w033",
+      "type": "gauge",
+      "title": "Ø Zufriedenheit",
+      "w": 3,
+      "h": 4,
+      "source": "src_demo_support",
+      "options": {
+        "measure": "Zufriedenheit",
+        "agg": "avg",
+        "min": 1,
+        "max": 5,
+        "decimals": 2
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w034",
+      "type": "kpi",
+      "title": "Ø Erstreaktion",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_support",
+      "options": {
+        "measure": "Erstreaktion Std",
+        "agg": "avg",
+        "decimals": 2,
+        "suffix": " h"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w035",
+      "type": "kpi",
+      "title": "Kritische Tickets",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_support",
+      "options": {
+        "measure": "",
+        "agg": "count"
+      },
+      "filters": [
+        {
+          "column": "Priorität",
+          "op": "=",
+          "value": "Kritisch"
+        }
+      ],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w036",
+      "type": "kpi",
+      "title": "Anteil Chat",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_support",
+      "options": {
+        "measure": "",
+        "agg": "count",
+        "suffix": " Tickets"
+      },
+      "filters": [
+        {
+          "column": "Kanal",
+          "op": "=",
+          "value": "Chat"
+        }
+      ],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w037",
+      "type": "area",
+      "title": "Tickets pro Monat nach Priorität",
+      "w": 8,
+      "h": 4,
+      "source": "src_demo_support",
+      "options": {
+        "dimension": "Datum",
+        "dateGroup": "month",
+        "measures": [],
+        "seriesBy": "Priorität",
+        "agg": "count",
+        "stacked": true,
+        "smooth": true
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w038",
+      "type": "hbar",
+      "title": "Tickets nach Thema",
+      "w": 4,
+      "h": 4,
+      "source": "src_demo_support",
+      "options": {
+        "dimension": "Thema",
+        "measures": [],
+        "agg": "count",
+        "sort": "value-desc"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w039",
+      "type": "bar",
+      "title": "Ø Lösungszeit je Produkt (h)",
+      "w": 6,
+      "h": 4,
+      "source": "src_demo_support",
+      "options": {
+        "dimension": "Produkt",
+        "measures": [
+          "Lösungszeit Std"
+        ],
+        "agg": "avg",
+        "sort": "value-desc",
+        "decimals": 1
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "rot",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w040",
+      "type": "radar",
+      "title": "Zufriedenheit je Kanal",
+      "w": 3,
+      "h": 4,
+      "source": "src_demo_support",
+      "options": {
+        "dimension": "Thema",
+        "measures": [
+          "Zufriedenheit"
+        ],
+        "seriesBy": "Kanal",
+        "agg": "avg",
+        "decimals": 2
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w041",
+      "type": "polar",
+      "title": "Status",
+      "w": 3,
+      "h": 4,
+      "source": "src_demo_support",
+      "options": {
+        "dimension": "Status",
+        "measure": "",
+        "agg": "count"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w042",
+      "type": "table",
+      "title": "Neueste Tickets",
+      "w": 12,
+      "h": 4,
+      "source": "src_demo_support",
+      "options": {
+        "mode": "raw",
+        "columns": [
+          "Ticket-ID",
+          "Datum",
+          "Produkt",
+          "Thema",
+          "Priorität",
+          "Kanal",
+          "Status",
+          "Lösungszeit Std",
+          "Zufriedenheit"
+        ],
+        "limit": 40
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "created": "2026-12-17T19:41:25+00:00",
+  "updated": "2026-12-17T19:41:25+00:00"
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin – Dashboard Studio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%239b1c24'/><rect x='3' y='8' width='2' height='5' fill='white'/><rect x='7' y='5' width='2' height='8' fill='white'/><rect x='11' y='3' width='2' height='10' fill='%234fc1ff'/></svg>">
+  <link rel="stylesheet" href="vendor/codicon.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="titlebar">
+    <div class="brand"><span class="logo"><i class="codicon codicon-graph" style="font-size:13px"></i></span>Dashboard Studio <small>· Editor</small></div>
+    <button class="btn" id="btnNew"><i class="codicon codicon-new-file"></i>Neuer Report</button>
+    <button class="btn" id="btnImport"><i class="codicon codicon-cloud-download"></i>Import</button>
+    <button class="btn" id="btnExport"><i class="codicon codicon-cloud-upload"></i>Export</button>
+    <span class="spacer"></span>
+    <button class="btn" id="btnUndo" title="Rückgängig (Strg+Z)"><i class="codicon codicon-discard"></i></button>
+    <button class="btn" id="btnAddData"><i class="codicon codicon-database"></i>Datenquelle hinzufügen</button>
+    <a class="btn" id="btnView" href="index.html" title="Report auf der Startseite ansehen"><i class="codicon codicon-open-preview"></i>Ansehen</a>
+    <button class="btn primary" id="btnSave" title="Speichern (Strg+S)"><i class="codicon codicon-save"></i>Speichern</button>
+  </header>
+
+  <div class="workbench">
+    <nav class="activitybar">
+      <a href="index.html" id="navView" title="Dashboard"><i class="codicon codicon-dashboard"></i>Dashboard</a>
+      <a href="admin.html" class="active" title="Admin"><i class="codicon codicon-layout"></i>Editor</a>
+      <button id="navSources" title="Datenquellen verwalten"><i class="codicon codicon-database"></i>Daten</button>
+      <button class="soon" title="KI-Agenten – in Vorbereitung" onclick="DS.ui.toast('KI-Agenten folgen in einer späteren Version.')"><i class="codicon codicon-hubot"></i>KI</button>
+    </nav>
+
+    <!-- Explorer -->
+    <aside class="sidebar" id="explorer">
+      <div class="sidebar-title">Bibliothek</div>
+
+      <div class="section" id="secReports">
+        <div class="section-head"><i class="codicon codicon-chevron-down chev"></i>Reports
+          <span class="actions">
+            <button class="btn icon" data-act="new" title="Neuer Report"><i class="codicon codicon-new-file"></i></button>
+            <button class="btn icon" data-act="import" title="Importieren"><i class="codicon codicon-cloud-download"></i></button>
+          </span></div>
+        <div class="section-body" id="reportList"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-head"><i class="codicon codicon-chevron-down chev"></i>Widgets</div>
+        <div class="section-body">
+          <p class="hint" style="padding:0 12px 0 22px;margin:0 0 6px">Auf die Arbeitsfläche ziehen oder klicken.</p>
+          <div class="palette" id="palette"></div>
+        </div>
+      </div>
+
+      <div class="section" id="secSettings">
+        <div class="section-head"><i class="codicon codicon-chevron-down chev"></i>Report-Einstellungen</div>
+        <div class="section-body" style="padding:6px 12px 10px 22px" id="reportSettings"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-head"><i class="codicon codicon-chevron-down chev"></i>Datenquellen
+          <span class="actions"><button class="btn icon" data-act="add-source" title="Datenquelle hinzufügen"><i class="codicon codicon-add"></i></button></span></div>
+        <div class="section-body" id="sourceList"></div>
+      </div>
+    </aside>
+
+    <!-- Eigenschaften (öffnet bei Klick auf ein Widget) -->
+    <aside class="props closed" id="props">
+      <div class="sidebar-title"><span id="propsTitle">Eigenschaften</span>
+        <button class="btn icon" id="propsClose" title="Schließen (Esc)"><i class="codicon codicon-close"></i></button></div>
+      <div class="props-body" id="propsBody"></div>
+      <div class="props-footer">
+        <button class="btn outline" id="propsDup"><i class="codicon codicon-copy"></i>Duplizieren</button>
+        <span style="flex:1"></span>
+        <button class="btn outline danger" id="propsDel"><i class="codicon codicon-trash"></i>Löschen</button>
+      </div>
+    </aside>
+
+    <main class="editor">
+      <div class="tabs">
+        <div class="tab" id="tab"><i class="codicon codicon-graph"></i><span id="tabName">–</span><span class="dot">Ungespeichert</span></div>
+        <div class="tab-tools"><span class="hint" style="margin:0" id="tabHint">Widget anklicken für Optionen · ziehen zum Verschieben · Ecke ziehen für Größe</span></div>
+      </div>
+      <div class="canvas-wrap" id="canvasWrap">
+        <div id="reportArea">
+          <div class="report-header"><h1 id="reportTitle"></h1><p id="reportDesc"></p></div>
+          <div class="grid editing" id="grid"></div>
+        </div>
+        <div class="empty-state hidden" id="emptyState">
+          <i class="codicon codicon-layout"></i>
+          <h2>Noch kein Report</h2>
+          <p>Erstelle einen neuen Report oder importiere eine Report-Datei.</p>
+          <div class="row" style="flex:none"><button class="btn primary" onclick="document.getElementById('btnNew').click()"><i class="codicon codicon-add"></i>Neuer Report</button></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="statusbar">
+    <span class="item" id="stReport"></span>
+    <span class="item" id="stWidgets"></span>
+    <span class="item" id="stSel"></span>
+    <span class="spacer"></span>
+    <span class="item" id="stSaved"></span>
+    <span class="item">Strg+S speichern</span>
+  </footer>
+
+  <script src="vendor/chart.umd.min.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/widgets.js"></script>
+  <script src="js/sources.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

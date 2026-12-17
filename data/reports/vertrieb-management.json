@@ -1,0 +1,303 @@
+{
+  "id": "vertrieb-management",
+  "name": "Vertrieb – Management-Übersicht",
+  "description": "Umsatz, Gewinn und Lizenzen von NordByte Software",
+  "settings": {
+    "refreshSeconds": 60
+  },
+  "filters": [
+    {
+      "id": "f1",
+      "column": "Produkt",
+      "label": "Produkt"
+    },
+    {
+      "id": "f2",
+      "column": "Kategorie",
+      "label": "Kategorie"
+    },
+    {
+      "id": "f3",
+      "column": "Region",
+      "label": "Region"
+    },
+    {
+      "id": "f4",
+      "column": "Kundentyp",
+      "label": "Kundentyp"
+    }
+  ],
+  "widgets": [
+    {
+      "id": "w020",
+      "type": "kpi",
+      "title": "Umsatz 2026",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_sales",
+      "options": {
+        "measure": "Umsatz",
+        "agg": "sum",
+        "format": "currency",
+        "decimals": 0,
+        "trendColumn": "Datum",
+        "trendGroup": "month",
+        "target": 9000000
+      },
+      "filters": [
+        {
+          "column": "Datum",
+          "op": ">=",
+          "value": "2026-01-01"
+        }
+      ],
+      "style": {
+        "variant": "accent",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true,
+        "accentBar": true,
+        "color": "#b02a35"
+      }
+    },
+    {
+      "id": "w021",
+      "type": "kpi",
+      "title": "Gewinn 2026",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_sales",
+      "options": {
+        "measure": "Gewinn",
+        "agg": "sum",
+        "format": "currency",
+        "decimals": 0,
+        "trendColumn": "Datum",
+        "trendGroup": "month"
+      },
+      "filters": [
+        {
+          "column": "Datum",
+          "op": ">=",
+          "value": "2026-01-01"
+        }
+      ],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true,
+        "accentBar": true,
+        "color": "#4fc1ff"
+      }
+    },
+    {
+      "id": "w022",
+      "type": "kpi",
+      "title": "Aufträge 2026",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_sales",
+      "options": {
+        "measure": "",
+        "agg": "count",
+        "trendColumn": "Datum",
+        "trendGroup": "month"
+      },
+      "filters": [
+        {
+          "column": "Datum",
+          "op": ">=",
+          "value": "2026-01-01"
+        }
+      ],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w023",
+      "type": "kpi",
+      "title": "Enterprise-Umsatz (gesamt)",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_sales",
+      "options": {
+        "measure": "Umsatz",
+        "agg": "sum",
+        "format": "compact",
+        "prefix": "€ "
+      },
+      "filters": [
+        {
+          "column": "Kundentyp",
+          "op": "=",
+          "value": "Enterprise"
+        }
+      ],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true,
+        "color": "#4ec9b0"
+      }
+    },
+    {
+      "id": "w024",
+      "type": "bar",
+      "title": "Monatsumsatz nach Kategorie",
+      "w": 8,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Datum",
+        "dateGroup": "month",
+        "measures": [
+          "Umsatz"
+        ],
+        "seriesBy": "Kategorie",
+        "agg": "sum",
+        "stacked": true,
+        "format": "currency"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w025",
+      "type": "doughnut",
+      "title": "Umsatzanteil Kategorie",
+      "w": 4,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Kategorie",
+        "measure": "Umsatz",
+        "agg": "sum",
+        "sort": "value-desc",
+        "format": "currency"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w026",
+      "type": "hbar",
+      "title": "Umsatz nach Region",
+      "w": 4,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Region",
+        "measures": [
+          "Umsatz"
+        ],
+        "agg": "sum",
+        "sort": "value-desc",
+        "format": "currency"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w027",
+      "type": "bar",
+      "title": "Jahresvergleich Umsatz",
+      "w": 4,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Datum",
+        "dateGroup": "year",
+        "measures": [
+          "Umsatz",
+          "Gewinn"
+        ],
+        "agg": "sum",
+        "format": "currency",
+        "ignorePeriod": true
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w028",
+      "type": "pie",
+      "title": "Lizenzmodell",
+      "w": 4,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Lizenztyp",
+        "measure": "Umsatz",
+        "agg": "sum",
+        "sort": "value-desc",
+        "format": "currency"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w029",
+      "type": "table",
+      "title": "Produkt-Performance",
+      "w": 12,
+      "h": 5,
+      "source": "src_demo_sales",
+      "options": {
+        "mode": "grouped",
+        "dimension": "Produkt",
+        "measures": [
+          "Umsatz",
+          "Gewinn",
+          "Lizenzen",
+          "Bewertung"
+        ],
+        "agg": "sum",
+        "sort": "value-desc",
+        "format": "number",
+        "decimals": 0,
+        "dataBars": true
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "created": "2026-12-17T19:41:25+00:00",
+  "updated": "2026-12-17T19:41:25+00:00"
+}

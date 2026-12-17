@@ -1,0 +1,1877 @@
+Ticket-ID,Datum,Produkt,Kategorie,Thema,Priorität,Kanal,Status,Region,Erstreaktion Std,Lösungszeit Std,Zufriedenheit
+T-6876,2026-12-16,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,Telefon,Offen,Nord,0.68,,
+T-6875,2026-12-16,CloudVault Backup,Sicherheit,Installation,Hoch,E-Mail,Gelöst,West,2.89,4.6,4
+T-6874,2026-12-16,TaskPilot Pro,Produktivität,Installation,Hoch,E-Mail,Gelöst,Süd,3.51,7.5,4
+T-6873,2026-12-15,CloudVault Backup,Sicherheit,Installation,Mittel,Chat,Gelöst,Nord,0.40,10.9,5
+T-6872,2026-12-15,PixelForge Studio,Kreativ,Fehler / Bug,Hoch,E-Mail,Offen,Süd,3.07,,
+T-6871,2026-12-14,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,Telefon,Offen,Ost,2.84,,
+T-6870,2026-12-14,TaskPilot Pro,Produktivität,Installation,Mittel,E-Mail,Offen,West,2.30,,
+T-6869,2026-12-14,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,E-Mail,Offen,Nord,1.73,,
+T-6868,2026-12-14,ShieldGuard Antivirus,Sicherheit,Abrechnung,Niedrig,Chat,Gelöst,Süd,1.26,36.2,2
+T-6867,2026-12-13,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Offen,Schweiz,3.93,,
+T-6866,2026-12-13,TaskPilot Pro,Produktivität,Abrechnung,Niedrig,Telefon,In Bearbeitung,West,0.95,,
+T-6865,2026-12-13,PixelForge Studio,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,Süd,1.12,4.5,4
+T-6864,2026-12-12,TaskPilot Pro,Produktivität,Abrechnung,Niedrig,Telefon,Gelöst,Süd,1.92,20.2,4
+T-6863,2026-12-11,TaskPilot Pro,Produktivität,Abrechnung,Mittel,E-Mail,Gelöst,Österreich,0.23,21.0,4
+T-6862,2026-12-11,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,E-Mail,Gelöst,West,2.01,15.0,2
+T-6861,2026-12-11,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,Schweiz,0.74,16.9,3
+T-6860,2026-12-11,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,In Bearbeitung,Schweiz,2.94,,
+T-6859,2026-12-10,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Nord,2.22,5.5,3
+T-6858,2026-12-09,CloudVault Backup,Sicherheit,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Süd,3.17,31.0,3
+T-6857,2026-12-09,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Süd,2.40,4.4,4
+T-6856,2026-12-09,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Mittel,Chat,Gelöst,Süd,0.82,14.0,4
+T-6855,2026-12-08,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,3.54,10.6,3
+T-6854,2026-12-08,ShieldGuard Antivirus,Sicherheit,Abrechnung,Niedrig,E-Mail,Gelöst,Süd,3.76,34.5,2
+T-6853,2026-12-08,DataLens Analytics,Business,Installation,Mittel,Telefon,Gelöst,Ost,0.52,14.8,4
+T-6852,2026-12-08,CodeNest IDE,Entwicklung,Abrechnung,Mittel,Chat,Gelöst,Nord,1.12,8.6,4
+T-6851,2026-12-07,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,0.21,18.9,3
+T-6850,2026-12-07,CodeNest IDE,Entwicklung,Installation,Hoch,Telefon,Gelöst,Süd,3.05,3.3,4
+T-6849,2026-12-07,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Süd,0.28,6.1,5
+T-6848,2026-12-07,PixelForge Studio,Kreativ,Installation,Mittel,Chat,Gelöst,West,0.20,19.3,5
+T-6847,2026-12-06,ShieldGuard Antivirus,Sicherheit,Abrechnung,Niedrig,Chat,Gelöst,West,1.82,12.0,3
+T-6846,2026-12-06,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Nord,1.04,30.1,2
+T-6845,2026-12-05,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,Telefon,Gelöst,West,3.00,6.0,4
+T-6844,2026-12-05,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,Chat,Gelöst,Nord,0.73,3.0,5
+T-6843,2026-12-04,OfficeFlow Suite,Produktivität,Datenwiederherstellung,Hoch,Chat,Gelöst,Österreich,1.55,2.5,5
+T-6842,2026-12-04,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,1.81,7.5,3
+T-6841,2026-12-04,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Ost,0.47,3.7,3
+T-6840,2026-12-03,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,Telefon,Gelöst,Süd,0.87,2.7,3
+T-6839,2026-12-03,CodeNest IDE,Entwicklung,Abrechnung,Mittel,Chat,Gelöst,Nord,0.22,5.7,4
+T-6838,2026-12-03,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Österreich,0.84,10.9,4
+T-6837,2026-12-03,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,1.25,5.7,5
+T-6836,2026-12-02,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Österreich,2.18,15.7,4
+T-6835,2026-12-02,PixelForge Studio,Kreativ,Feature-Wunsch,Mittel,E-Mail,Gelöst,Ost,1.25,11.6,4
+T-6834,2026-12-02,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,West,1.93,36.3,4
+T-6833,2026-12-02,SoundWave DAW,Kreativ,Datenwiederherstellung,Mittel,Telefon,Gelöst,Süd,0.73,10.6,4
+T-6832,2026-12-01,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,2.21,7.2,5
+T-6831,2026-12-01,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Chat,Gelöst,Ost,1.01,21.9,5
+T-6830,2026-11-30,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,2.04,24.0,3
+T-6829,2026-11-30,CodeNest IDE,Entwicklung,Installation,Mittel,Chat,Gelöst,Süd,0.22,16.7,5
+T-6828,2026-11-30,CloudVault Backup,Sicherheit,Abrechnung,Mittel,Chat,Gelöst,Ost,0.64,7.3,5
+T-6827,2026-11-30,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,Chat,Gelöst,Ost,0.37,7.6,5
+T-6826,2026-11-29,SoundWave DAW,Kreativ,Installation,Niedrig,Chat,Gelöst,Süd,2.00,21.1,1
+T-6825,2026-11-29,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,Chat,Gelöst,Süd,0.46,38.6,3
+T-6824,2026-11-28,CloudVault Backup,Sicherheit,Installation,Kritisch,E-Mail,Gelöst,Ost,3.15,3.1,5
+T-6823,2026-11-28,CodeNest IDE,Entwicklung,Abrechnung,Kritisch,E-Mail,Gelöst,West,0.17,1.9,4
+T-6822,2026-11-27,ShieldGuard Antivirus,Sicherheit,Datenwiederherstellung,Niedrig,Chat,Gelöst,Österreich,1.68,17.4,5
+T-6821,2026-11-27,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,1.48,21.9,3
+T-6820,2026-11-27,SoundWave DAW,Kreativ,Installation,Kritisch,E-Mail,Gelöst,Österreich,1.32,3.0,5
+T-6819,2026-11-27,TaskPilot Pro,Produktivität,Abrechnung,Kritisch,Telefon,Gelöst,Österreich,1.46,2.0,4
+T-6818,2026-11-26,PixelForge Studio,Kreativ,Datenwiederherstellung,Niedrig,Chat,Gelöst,Süd,0.71,39.8,5
+T-6817,2026-11-26,ShieldGuard Antivirus,Sicherheit,Abrechnung,Mittel,Chat,Gelöst,Süd,0.43,18.8,5
+T-6816,2026-11-25,DataLens Analytics,Business,Fehler / Bug,Niedrig,Chat,Gelöst,Süd,0.16,27.3,3
+T-6815,2026-11-25,OfficeFlow Suite,Produktivität,Feature-Wunsch,Niedrig,Telefon,Gelöst,Österreich,3.25,9.6,5
+T-6814,2026-11-25,PixelForge Studio,Kreativ,Fehler / Bug,Hoch,Chat,Gelöst,Nord,1.71,5.2,4
+T-6813,2026-11-25,OfficeFlow Suite,Produktivität,Installation,Kritisch,E-Mail,Gelöst,West,0.75,0.9,5
+T-6812,2026-11-24,PixelForge Studio,Kreativ,Feature-Wunsch,Hoch,Telefon,Gelöst,Ost,1.94,6.5,5
+T-6811,2026-11-24,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Ost,1.18,32.8,3
+T-6810,2026-11-23,DataLens Analytics,Business,Installation,Mittel,Telefon,Gelöst,Nord,2.76,11.1,3
+T-6809,2026-11-23,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Kritisch,Telefon,Gelöst,Süd,2.47,2.5,3
+T-6808,2026-11-23,SoundWave DAW,Kreativ,Installation,Niedrig,E-Mail,Gelöst,Österreich,2.11,35.4,4
+T-6807,2026-11-23,PixelForge Studio,Kreativ,Abrechnung,Niedrig,Telefon,Gelöst,Nord,0.38,18.4,4
+T-6806,2026-11-22,OfficeFlow Suite,Produktivität,Abrechnung,Niedrig,Telefon,Gelöst,Ost,1.45,20.2,4
+T-6805,2026-11-22,ShieldGuard Antivirus,Sicherheit,Abrechnung,Hoch,Chat,Gelöst,Ost,1.05,3.3,4
+T-6804,2026-11-22,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,1.61,17.2,2
+T-6803,2026-11-21,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Nord,1.00,3.4,5
+T-6802,2026-11-21,TaskPilot Pro,Produktivität,Datenwiederherstellung,Mittel,Chat,Gelöst,Süd,1.65,20.1,3
+T-6801,2026-11-20,CodeNest IDE,Entwicklung,Feature-Wunsch,Hoch,Chat,Gelöst,West,1.02,6.2,4
+T-6800,2026-11-20,DataLens Analytics,Business,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,1.96,7.3,4
+T-6799,2026-11-20,CloudVault Backup,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Schweiz,1.49,11.1,4
+T-6798,2026-11-19,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Schweiz,1.43,29.5,4
+T-6797,2026-11-19,DataLens Analytics,Business,Abrechnung,Hoch,E-Mail,Gelöst,West,3.84,6.6,4
+T-6796,2026-11-19,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,0.95,4.4,5
+T-6795,2026-11-19,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Österreich,3.83,11.8,4
+T-6794,2026-11-18,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Ost,0.36,7.3,4
+T-6793,2026-11-18,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,Schweiz,2.20,23.3,4
+T-6792,2026-11-18,CodeNest IDE,Entwicklung,Installation,Mittel,E-Mail,Gelöst,Nord,2.09,7.4,5
+T-6791,2026-11-18,TaskPilot Pro,Produktivität,Abrechnung,Mittel,E-Mail,Gelöst,Süd,3.03,4.8,5
+T-6790,2026-11-18,TaskPilot Pro,Produktivität,Abrechnung,Mittel,E-Mail,Gelöst,West,1.89,22.3,4
+T-6789,2026-11-17,DataLens Analytics,Business,Fehler / Bug,Kritisch,E-Mail,Gelöst,Schweiz,1.45,1.4,5
+T-6788,2026-11-17,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,Österreich,1.39,7.6,4
+T-6787,2026-11-17,ShieldGuard Antivirus,Sicherheit,Datenwiederherstellung,Mittel,Chat,Gelöst,Nord,1.86,10.9,4
+T-6786,2026-11-16,CloudVault Backup,Sicherheit,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Süd,3.67,11.4,4
+T-6785,2026-11-16,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Chat,Gelöst,Süd,1.53,35.6,3
+T-6784,2026-11-16,OfficeFlow Suite,Produktivität,Datenwiederherstellung,Mittel,E-Mail,Gelöst,West,2.60,15.1,5
+T-6783,2026-11-15,DataLens Analytics,Business,Installation,Niedrig,Chat,Gelöst,Österreich,1.12,43.9,4
+T-6782,2026-11-15,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,0.68,24.4,3
+T-6781,2026-11-14,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,3.08,16.6,3
+T-6780,2026-11-13,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Ost,3.32,3.3,5
+T-6779,2026-11-13,TaskPilot Pro,Produktivität,Datenwiederherstellung,Mittel,Chat,Gelöst,Schweiz,1.93,14.6,5
+T-6778,2026-11-13,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Süd,3.61,34.0,3
+T-6777,2026-11-12,CloudVault Backup,Sicherheit,Abrechnung,Mittel,Chat,Gelöst,Ost,1.80,15.7,4
+T-6776,2026-11-12,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,Ost,0.31,11.5,4
+T-6775,2026-11-11,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,Österreich,2.17,11.9,4
+T-6774,2026-11-11,CodeNest IDE,Entwicklung,Abrechnung,Hoch,Chat,Gelöst,Ost,1.79,3.8,5
+T-6773,2026-11-10,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,1.12,6.8,5
+T-6772,2026-11-10,TaskPilot Pro,Produktivität,Abrechnung,Mittel,E-Mail,Gelöst,Nord,2.78,3.4,4
+T-6771,2026-11-10,OfficeFlow Suite,Produktivität,Fehler / Bug,Kritisch,Telefon,Gelöst,Süd,2.14,2.5,4
+T-6770,2026-11-09,CloudVault Backup,Sicherheit,Abrechnung,Kritisch,Telefon,Gelöst,Schweiz,0.84,0.8,4
+T-6769,2026-11-09,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,E-Mail,Gelöst,Nord,1.69,12.3,4
+T-6768,2026-11-09,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,3.98,23.8,3
+T-6767,2026-11-08,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Nord,1.65,11.8,4
+T-6766,2026-11-07,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,West,1.18,8.0,4
+T-6765,2026-11-06,DataLens Analytics,Business,Abrechnung,Hoch,E-Mail,Gelöst,West,3.19,4.8,4
+T-6764,2026-11-06,SoundWave DAW,Kreativ,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,West,3.91,22.0,5
+T-6763,2026-11-05,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Österreich,0.78,8.7,4
+T-6762,2026-11-05,OfficeFlow Suite,Produktivität,Installation,Mittel,Chat,Gelöst,Österreich,1.31,15.6,4
+T-6761,2026-11-05,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,1.88,22.4,3
+T-6760,2026-11-04,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Nord,2.30,11.0,5
+T-6759,2026-11-04,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,3.49,10.8,5
+T-6758,2026-11-03,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,Süd,1.59,19.2,5
+T-6757,2026-11-03,PixelForge Studio,Kreativ,Installation,Mittel,Telefon,Gelöst,Süd,2.84,11.5,5
+T-6756,2026-11-03,SoundWave DAW,Kreativ,Abrechnung,Niedrig,Chat,Gelöst,West,1.47,21.3,5
+T-6755,2026-11-03,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Ost,0.25,5.1,4
+T-6754,2026-11-02,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,Telefon,Gelöst,Österreich,3.40,15.0,3
+T-6753,2026-11-02,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Ost,2.52,21.7,3
+T-6752,2026-11-02,DataLens Analytics,Business,Datenwiederherstellung,Niedrig,Telefon,Gelöst,Süd,3.84,13.8,3
+T-6751,2026-11-01,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,3.23,25.2,4
+T-6750,2026-10-31,OfficeFlow Suite,Produktivität,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Süd,3.67,12.3,4
+T-6749,2026-10-31,DataLens Analytics,Business,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Österreich,2.94,12.8,3
+T-6748,2026-10-31,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,Chat,Gelöst,Ost,0.39,40.1,3
+T-6747,2026-10-30,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,1.27,17.9,4
+T-6746,2026-10-30,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Schweiz,1.17,10.8,5
+T-6745,2026-10-30,OfficeFlow Suite,Produktivität,Fehler / Bug,Kritisch,Telefon,Gelöst,West,2.48,2.5,4
+T-6744,2026-10-29,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Nord,3.63,3.6,5
+T-6743,2026-10-29,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Ost,3.20,17.4,3
+T-6742,2026-10-29,TaskPilot Pro,Produktivität,Installation,Mittel,E-Mail,Gelöst,West,2.86,20.7,5
+T-6741,2026-10-29,CloudVault Backup,Sicherheit,Installation,Hoch,Chat,Gelöst,Süd,1.16,2.6,3
+T-6740,2026-10-28,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,Telefon,Gelöst,Ost,3.82,8.8,3
+T-6739,2026-10-28,OfficeFlow Suite,Produktivität,Abrechnung,Hoch,Chat,Gelöst,Österreich,1.07,2.7,5
+T-6738,2026-10-27,SoundWave DAW,Kreativ,Installation,Mittel,Chat,Gelöst,Süd,0.06,15.6,4
+T-6737,2026-10-27,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,E-Mail,Gelöst,Nord,3.22,27.2,5
+T-6736,2026-10-27,TaskPilot Pro,Produktivität,Feature-Wunsch,Mittel,Telefon,Gelöst,Österreich,1.29,4.1,5
+T-6735,2026-10-26,OfficeFlow Suite,Produktivität,Installation,Niedrig,E-Mail,Gelöst,Österreich,3.74,15.6,4
+T-6734,2026-10-26,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,E-Mail,Gelöst,West,3.61,6.5,5
+T-6733,2026-10-26,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Österreich,3.51,28.9,3
+T-6732,2026-10-26,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Mittel,Chat,Gelöst,Nord,1.49,17.0,3
+T-6731,2026-10-26,OfficeFlow Suite,Produktivität,Feature-Wunsch,Niedrig,Telefon,Gelöst,West,2.55,22.1,4
+T-6730,2026-10-25,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Nord,1.90,4.5,4
+T-6729,2026-10-24,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,1.16,19.0,4
+T-6728,2026-10-24,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,E-Mail,Gelöst,Ost,0.51,10.7,5
+T-6727,2026-10-23,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,0.87,2.0,4
+T-6726,2026-10-23,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,E-Mail,Gelöst,Süd,0.72,21.7,4
+T-6725,2026-10-23,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,West,3.24,18.1,3
+T-6724,2026-10-22,CloudVault Backup,Sicherheit,Fehler / Bug,Kritisch,Chat,Gelöst,Österreich,1.41,1.7,4
+T-6723,2026-10-22,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,Nord,3.59,7.2,4
+T-6722,2026-10-22,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,Ost,1.16,6.7,5
+T-6721,2026-10-21,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,West,0.97,19.0,4
+T-6720,2026-10-21,DataLens Analytics,Business,Fehler / Bug,Mittel,Chat,Gelöst,Österreich,0.60,7.9,4
+T-6719,2026-10-21,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Schweiz,3.10,15.6,3
+T-6718,2026-10-21,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,3.43,18.4,3
+T-6717,2026-10-20,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Ost,0.20,4.2,4
+T-6716,2026-10-20,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,E-Mail,Gelöst,Nord,1.50,18.1,3
+T-6715,2026-10-20,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Ost,3.73,17.7,4
+T-6714,2026-10-19,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,Chat,Gelöst,Ost,0.09,34.7,3
+T-6713,2026-10-19,TaskPilot Pro,Produktivität,Installation,Kritisch,E-Mail,Gelöst,West,0.81,0.8,5
+T-6712,2026-10-19,DataLens Analytics,Business,Installation,Hoch,Chat,Gelöst,Nord,0.50,3.2,5
+T-6711,2026-10-18,CodeNest IDE,Entwicklung,Installation,Mittel,Telefon,Gelöst,Ost,1.30,10.7,4
+T-6710,2026-10-18,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Chat,Gelöst,West,1.39,14.7,4
+T-6709,2026-10-18,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Nord,1.64,7.6,5
+T-6708,2026-10-18,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,0.27,9.9,4
+T-6707,2026-10-16,CodeNest IDE,Entwicklung,Installation,Kritisch,E-Mail,Gelöst,Ost,0.61,1.8,5
+T-6706,2026-10-16,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Süd,0.48,4.8,4
+T-6705,2026-10-16,PixelForge Studio,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,West,0.79,1.7,4
+T-6704,2026-10-15,DataLens Analytics,Business,Installation,Niedrig,Chat,Gelöst,West,0.85,33.9,4
+T-6703,2026-10-15,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,Chat,Gelöst,West,0.66,5.3,5
+T-6702,2026-10-15,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,2.44,34.4,3
+T-6701,2026-10-14,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,West,1.49,44.1,3
+T-6700,2026-10-14,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,West,1.79,35.9,4
+T-6699,2026-10-14,DataLens Analytics,Business,Abrechnung,Mittel,Chat,Gelöst,Schweiz,1.96,15.5,3
+T-6698,2026-10-14,OfficeFlow Suite,Produktivität,Installation,Mittel,Chat,Gelöst,Süd,1.91,3.4,4
+T-6697,2026-10-14,DataLens Analytics,Business,Fehler / Bug,Hoch,E-Mail,Gelöst,Nord,0.77,7.8,4
+T-6696,2026-10-13,CodeNest IDE,Entwicklung,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Süd,0.18,21.8,3
+T-6695,2026-10-13,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Ost,1.12,24.0,4
+T-6694,2026-10-13,TaskPilot Pro,Produktivität,Installation,Niedrig,Chat,Gelöst,Ost,0.46,9.2,5
+T-6693,2026-10-13,SoundWave DAW,Kreativ,Installation,Mittel,Telefon,Gelöst,West,2.54,11.1,4
+T-6692,2026-10-12,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Österreich,0.84,19.3,4
+T-6691,2026-10-12,TaskPilot Pro,Produktivität,Installation,Mittel,E-Mail,Gelöst,Süd,3.41,21.4,4
+T-6690,2026-10-11,TaskPilot Pro,Produktivität,Fehler / Bug,Kritisch,E-Mail,Gelöst,Nord,1.93,1.9,3
+T-6689,2026-10-11,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Telefon,Gelöst,West,3.20,11.5,4
+T-6688,2026-10-09,PixelForge Studio,Kreativ,Installation,Hoch,E-Mail,Gelöst,Süd,0.69,7.0,5
+T-6687,2026-10-09,TaskPilot Pro,Produktivität,Abrechnung,Mittel,Telefon,Gelöst,Nord,3.93,13.3,5
+T-6686,2026-10-09,PixelForge Studio,Kreativ,Abrechnung,Mittel,Telefon,Gelöst,Schweiz,2.54,16.1,4
+T-6685,2026-10-09,SoundWave DAW,Kreativ,Abrechnung,Mittel,Telefon,Gelöst,Nord,0.82,13.8,4
+T-6684,2026-10-09,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,E-Mail,Gelöst,Ost,2.84,4.4,5
+T-6683,2026-10-08,SoundWave DAW,Kreativ,Installation,Hoch,E-Mail,Gelöst,West,3.80,3.9,5
+T-6682,2026-10-08,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Ost,1.59,5.0,5
+T-6681,2026-10-08,DataLens Analytics,Business,Installation,Niedrig,E-Mail,Gelöst,Schweiz,3.38,40.5,3
+T-6680,2026-10-08,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Schweiz,1.20,11.9,5
+T-6679,2026-10-08,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Chat,Gelöst,Süd,1.72,30.5,3
+T-6678,2026-10-07,TaskPilot Pro,Produktivität,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Nord,1.86,5.3,4
+T-6677,2026-10-06,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,1.01,7.2,4
+T-6676,2026-10-06,PixelForge Studio,Kreativ,Fehler / Bug,Kritisch,Chat,Gelöst,Österreich,0.98,3.6,3
+T-6675,2026-10-06,PixelForge Studio,Kreativ,Installation,Hoch,E-Mail,Gelöst,Schweiz,2.77,8.6,4
+T-6674,2026-10-06,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,0.63,11.6,4
+T-6673,2026-10-05,SoundWave DAW,Kreativ,Installation,Niedrig,Chat,Gelöst,Nord,0.27,7.0,5
+T-6672,2026-10-05,SoundWave DAW,Kreativ,Installation,Niedrig,Chat,Gelöst,West,1.77,14.2,3
+T-6671,2026-10-05,CodeNest IDE,Entwicklung,Fehler / Bug,Kritisch,E-Mail,Gelöst,Nord,0.98,1.0,5
+T-6670,2026-10-05,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,West,0.28,19.7,3
+T-6669,2026-10-04,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,Süd,0.93,16.1,3
+T-6668,2026-10-04,SoundWave DAW,Kreativ,Installation,Mittel,Chat,Gelöst,West,1.67,7.7,5
+T-6667,2026-10-04,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,Ost,1.38,25.3,4
+T-6666,2026-10-03,DataLens Analytics,Business,Datenwiederherstellung,Mittel,E-Mail,Gelöst,West,3.30,4.9,4
+T-6665,2026-10-03,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,0.21,14.5,3
+T-6664,2026-10-02,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Nord,1.40,16.0,5
+T-6663,2026-10-02,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Süd,1.32,1.3,4
+T-6662,2026-10-02,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,West,3.81,6.5,5
+T-6661,2026-10-02,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,E-Mail,Gelöst,West,1.92,11.0,4
+T-6660,2026-10-01,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Nord,1.09,24.8,4
+T-6659,2026-10-01,DataLens Analytics,Business,Abrechnung,Mittel,Chat,Gelöst,Nord,0.28,4.9,4
+T-6658,2026-10-01,CodeNest IDE,Entwicklung,Abrechnung,Mittel,Chat,Gelöst,Süd,1.36,16.0,4
+T-6657,2026-09-30,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,3.09,12.5,4
+T-6656,2026-09-30,OfficeFlow Suite,Produktivität,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Süd,0.75,15.2,3
+T-6655,2026-09-30,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,Chat,Gelöst,West,1.27,3.9,4
+T-6654,2026-09-29,OfficeFlow Suite,Produktivität,Installation,Niedrig,Telefon,Gelöst,Süd,2.86,18.0,4
+T-6653,2026-09-29,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Süd,1.86,40.1,3
+T-6652,2026-09-29,DataLens Analytics,Business,Abrechnung,Niedrig,Telefon,Gelöst,West,1.71,9.7,3
+T-6651,2026-09-29,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Ost,3.88,16.6,3
+T-6650,2026-09-28,TaskPilot Pro,Produktivität,Abrechnung,Mittel,E-Mail,Gelöst,Ost,0.11,20.0,4
+T-6649,2026-09-28,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Chat,Gelöst,Österreich,1.17,4.3,4
+T-6648,2026-09-28,SoundWave DAW,Kreativ,Abrechnung,Niedrig,Chat,Gelöst,Schweiz,0.32,44.1,3
+T-6647,2026-09-27,CloudVault Backup,Sicherheit,Installation,Niedrig,Chat,Gelöst,Süd,0.56,14.2,4
+T-6646,2026-09-27,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,Chat,Gelöst,Süd,0.69,5.8,4
+T-6645,2026-09-25,SoundWave DAW,Kreativ,Installation,Niedrig,E-Mail,Gelöst,Schweiz,2.75,25.7,3
+T-6644,2026-09-24,OfficeFlow Suite,Produktivität,Installation,Mittel,E-Mail,Gelöst,Ost,2.96,13.0,4
+T-6643,2026-09-24,PixelForge Studio,Kreativ,Installation,Niedrig,E-Mail,Gelöst,Süd,2.81,34.3,3
+T-6642,2026-09-24,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Kritisch,Chat,Gelöst,Ost,1.10,3.2,5
+T-6641,2026-09-24,DataLens Analytics,Business,Installation,Niedrig,E-Mail,Gelöst,Ost,0.61,24.9,5
+T-6640,2026-09-24,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Österreich,3.63,21.1,3
+T-6639,2026-09-23,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Ost,2.43,5.8,4
+T-6638,2026-09-23,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Kritisch,Telefon,Gelöst,Österreich,0.58,2.8,4
+T-6637,2026-09-23,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,2.32,13.4,3
+T-6636,2026-09-22,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,Ost,2.53,7.1,4
+T-6635,2026-09-22,PixelForge Studio,Kreativ,Datenwiederherstellung,Hoch,Chat,Gelöst,West,1.57,4.7,5
+T-6634,2026-09-22,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,Chat,Gelöst,Süd,0.74,8.5,5
+T-6633,2026-09-22,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,2.85,35.3,3
+T-6632,2026-09-21,SoundWave DAW,Kreativ,Fehler / Bug,Mittel,E-Mail,Gelöst,Ost,0.78,7.4,4
+T-6631,2026-09-21,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,Chat,Gelöst,Nord,0.20,5.2,5
+T-6630,2026-09-21,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Süd,2.62,7.8,3
+T-6629,2026-09-21,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Schweiz,1.71,12.7,5
+T-6628,2026-09-20,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,0.63,21.5,3
+T-6627,2026-09-20,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,Telefon,Gelöst,Ost,1.90,1.9,4
+T-6626,2026-09-19,TaskPilot Pro,Produktivität,Datenwiederherstellung,Kritisch,E-Mail,Gelöst,Ost,0.86,0.9,5
+T-6625,2026-09-19,DataLens Analytics,Business,Abrechnung,Mittel,Telefon,Gelöst,West,2.34,17.4,3
+T-6624,2026-09-18,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,0.35,36.1,3
+T-6623,2026-09-18,TaskPilot Pro,Produktivität,Fehler / Bug,Kritisch,Chat,Gelöst,Österreich,0.34,0.9,3
+T-6622,2026-09-18,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,Chat,Gelöst,West,1.15,36.2,3
+T-6621,2026-09-17,DataLens Analytics,Business,Datenwiederherstellung,Mittel,Telefon,Gelöst,Süd,0.39,12.7,4
+T-6620,2026-09-17,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,West,1.06,31.1,4
+T-6619,2026-09-16,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Mittel,Telefon,Gelöst,West,0.83,5.7,4
+T-6618,2026-09-15,CloudVault Backup,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Nord,1.53,20.3,4
+T-6617,2026-09-15,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,2.60,21.4,4
+T-6616,2026-09-15,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,West,2.48,21.3,3
+T-6615,2026-09-15,TaskPilot Pro,Produktivität,Abrechnung,Mittel,Telefon,Gelöst,West,1.71,16.5,4
+T-6614,2026-09-14,CloudVault Backup,Sicherheit,Installation,Niedrig,Chat,Gelöst,Nord,0.66,9.8,4
+T-6613,2026-09-14,CloudVault Backup,Sicherheit,Feature-Wunsch,Mittel,E-Mail,Gelöst,Schweiz,1.05,17.2,3
+T-6612,2026-09-14,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,1.26,20.8,4
+T-6611,2026-09-14,CloudVault Backup,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Österreich,2.67,14.0,5
+T-6610,2026-09-13,OfficeFlow Suite,Produktivität,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Süd,3.28,44.6,3
+T-6609,2026-09-13,TaskPilot Pro,Produktivität,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Süd,0.65,24.7,3
+T-6608,2026-09-12,CloudVault Backup,Sicherheit,Installation,Hoch,E-Mail,Gelöst,Nord,3.34,4.6,5
+T-6607,2026-09-11,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Österreich,3.98,25.9,4
+T-6606,2026-09-11,SoundWave DAW,Kreativ,Installation,Mittel,Chat,Gelöst,West,1.25,17.6,5
+T-6605,2026-09-11,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,Ost,1.02,43.5,2
+T-6604,2026-09-11,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Österreich,0.43,13.0,5
+T-6603,2026-09-11,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Nord,2.12,6.2,4
+T-6602,2026-09-10,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,West,3.83,13.7,4
+T-6601,2026-09-10,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Kritisch,Telefon,Gelöst,Nord,0.65,0.6,4
+T-6600,2026-09-09,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Nord,2.02,4.9,5
+T-6599,2026-09-08,DataLens Analytics,Business,Installation,Mittel,E-Mail,Gelöst,Süd,3.54,5.0,5
+T-6598,2026-09-08,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,2.49,7.2,5
+T-6597,2026-09-08,CloudVault Backup,Sicherheit,Feature-Wunsch,Mittel,E-Mail,Gelöst,Süd,0.56,16.2,4
+T-6596,2026-09-08,SoundWave DAW,Kreativ,Installation,Kritisch,E-Mail,Gelöst,Nord,2.34,2.3,5
+T-6595,2026-09-07,SoundWave DAW,Kreativ,Installation,Niedrig,E-Mail,Gelöst,Süd,2.68,19.6,5
+T-6594,2026-09-07,ShieldGuard Antivirus,Sicherheit,Abrechnung,Niedrig,E-Mail,Gelöst,Süd,2.99,42.1,3
+T-6593,2026-09-07,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,1.69,16.7,5
+T-6592,2026-09-06,PixelForge Studio,Kreativ,Installation,Mittel,E-Mail,Gelöst,West,1.84,17.9,4
+T-6591,2026-09-05,CloudVault Backup,Sicherheit,Installation,Niedrig,Chat,Gelöst,Süd,1.87,19.9,5
+T-6590,2026-09-05,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,Chat,Gelöst,Schweiz,1.24,11.5,5
+T-6589,2026-09-04,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,2.35,45.4,3
+T-6588,2026-09-04,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,0.53,24.2,3
+T-6587,2026-09-04,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,0.78,4.6,5
+T-6586,2026-09-03,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,1.31,2.1,4
+T-6585,2026-09-03,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Nord,1.77,2.3,5
+T-6584,2026-09-02,OfficeFlow Suite,Produktivität,Fehler / Bug,Hoch,Chat,Gelöst,Nord,1.26,4.7,3
+T-6583,2026-09-02,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,2.70,20.1,2
+T-6582,2026-09-02,DataLens Analytics,Business,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,1.72,6.5,5
+T-6581,2026-09-02,TaskPilot Pro,Produktivität,Feature-Wunsch,Kritisch,Telefon,Gelöst,Süd,1.16,2.8,4
+T-6580,2026-09-01,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Schweiz,3.53,5.7,5
+T-6579,2026-08-31,DataLens Analytics,Business,Abrechnung,Kritisch,Chat,Gelöst,Schweiz,0.88,0.9,4
+T-6578,2026-08-31,PixelForge Studio,Kreativ,Installation,Mittel,E-Mail,Gelöst,Ost,1.15,22.4,5
+T-6577,2026-08-31,CodeNest IDE,Entwicklung,Installation,Mittel,Chat,Gelöst,Ost,1.85,17.4,4
+T-6576,2026-08-31,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Schweiz,1.92,4.6,3
+T-6575,2026-08-30,OfficeFlow Suite,Produktivität,Installation,Mittel,Telefon,Gelöst,Österreich,2.57,14.4,4
+T-6574,2026-08-30,DataLens Analytics,Business,Lizenz & Aktivierung,Kritisch,E-Mail,Gelöst,Schweiz,1.07,1.1,5
+T-6573,2026-08-29,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Kritisch,Telefon,Gelöst,Österreich,0.67,0.7,5
+T-6572,2026-08-29,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Ost,1.72,31.7,4
+T-6571,2026-08-29,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Österreich,1.84,1.8,4
+T-6570,2026-08-28,SoundWave DAW,Kreativ,Installation,Mittel,Chat,Gelöst,Süd,1.86,15.5,5
+T-6569,2026-08-28,PixelForge Studio,Kreativ,Installation,Mittel,Chat,Gelöst,Ost,1.21,8.2,5
+T-6568,2026-08-28,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Ost,0.98,21.1,4
+T-6567,2026-08-28,OfficeFlow Suite,Produktivität,Feature-Wunsch,Hoch,E-Mail,Gelöst,Süd,1.51,4.1,5
+T-6566,2026-08-27,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,Chat,Gelöst,Süd,0.78,23.0,4
+T-6565,2026-08-27,DataLens Analytics,Business,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,0.14,10.7,2
+T-6564,2026-08-27,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,0.28,15.4,5
+T-6563,2026-08-27,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,Telefon,Gelöst,West,1.55,13.6,3
+T-6562,2026-08-27,SoundWave DAW,Kreativ,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Nord,1.30,23.6,4
+T-6561,2026-08-26,PixelForge Studio,Kreativ,Abrechnung,Mittel,Telefon,Gelöst,West,2.25,11.7,4
+T-6560,2026-08-26,SoundWave DAW,Kreativ,Installation,Hoch,Chat,Gelöst,Süd,0.34,5.9,5
+T-6559,2026-08-26,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,1.03,28.6,3
+T-6558,2026-08-25,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,2.36,46.6,2
+T-6557,2026-08-25,CodeNest IDE,Entwicklung,Abrechnung,Kritisch,Chat,Gelöst,Österreich,1.22,2.5,5
+T-6556,2026-08-25,CloudVault Backup,Sicherheit,Installation,Hoch,Telefon,Gelöst,West,3.25,4.1,4
+T-6555,2026-08-24,DataLens Analytics,Business,Fehler / Bug,Mittel,Chat,Gelöst,Österreich,0.89,16.2,3
+T-6554,2026-08-24,CloudVault Backup,Sicherheit,Fehler / Bug,Hoch,E-Mail,Gelöst,Süd,1.79,1.9,3
+T-6553,2026-08-24,DataLens Analytics,Business,Datenwiederherstellung,Niedrig,Chat,Gelöst,Nord,0.78,14.0,4
+T-6552,2026-08-24,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Kritisch,E-Mail,Gelöst,Süd,0.60,1.2,3
+T-6551,2026-08-24,DataLens Analytics,Business,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Nord,0.71,5.8,5
+T-6550,2026-08-23,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,Telefon,Gelöst,Ost,3.43,3.4,3
+T-6549,2026-08-23,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,3.57,12.7,4
+T-6548,2026-08-23,DataLens Analytics,Business,Fehler / Bug,Mittel,Chat,Gelöst,Süd,0.67,8.6,4
+T-6547,2026-08-22,CodeNest IDE,Entwicklung,Installation,Niedrig,Chat,Gelöst,Österreich,1.69,21.0,5
+T-6546,2026-08-22,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,E-Mail,Gelöst,Süd,3.74,24.7,4
+T-6545,2026-08-22,CodeNest IDE,Entwicklung,Installation,Mittel,Telefon,Gelöst,Ost,0.73,12.3,4
+T-6544,2026-08-21,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,1.25,38.4,3
+T-6543,2026-08-21,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,E-Mail,Gelöst,Süd,3.02,19.7,3
+T-6542,2026-08-21,DataLens Analytics,Business,Datenwiederherstellung,Mittel,Telefon,Gelöst,Nord,1.32,18.3,3
+T-6541,2026-08-21,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Niedrig,Chat,Gelöst,Süd,1.83,39.1,4
+T-6540,2026-08-21,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,Ost,1.31,18.0,3
+T-6539,2026-08-21,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Österreich,1.54,4.1,4
+T-6538,2026-08-20,ShieldGuard Antivirus,Sicherheit,Abrechnung,Hoch,E-Mail,Gelöst,Süd,1.27,2.4,5
+T-6537,2026-08-20,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,0.58,7.4,4
+T-6536,2026-08-20,CloudVault Backup,Sicherheit,Installation,Mittel,Telefon,Gelöst,Ost,0.56,4.8,4
+T-6535,2026-08-20,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Süd,0.11,7.6,5
+T-6534,2026-08-20,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,3.93,24.8,2
+T-6533,2026-08-19,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Ost,1.83,19.4,4
+T-6532,2026-08-19,ShieldGuard Antivirus,Sicherheit,Abrechnung,Mittel,E-Mail,Gelöst,Ost,0.70,15.1,2
+T-6531,2026-08-19,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Mittel,E-Mail,Gelöst,Süd,0.91,7.6,5
+T-6530,2026-08-19,TaskPilot Pro,Produktivität,Fehler / Bug,Kritisch,E-Mail,Gelöst,Süd,2.14,2.7,5
+T-6529,2026-08-18,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,West,3.33,6.5,3
+T-6528,2026-08-18,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Österreich,0.46,45.2,2
+T-6527,2026-08-17,OfficeFlow Suite,Produktivität,Abrechnung,Niedrig,E-Mail,Gelöst,Süd,1.84,14.3,3
+T-6526,2026-08-17,CloudVault Backup,Sicherheit,Fehler / Bug,Hoch,Chat,Gelöst,Süd,1.59,6.2,3
+T-6525,2026-08-16,DataLens Analytics,Business,Installation,Niedrig,E-Mail,Gelöst,Nord,1.77,37.7,3
+T-6524,2026-08-16,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Nord,1.94,39.0,3
+T-6523,2026-08-16,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,West,0.33,12.5,5
+T-6522,2026-08-16,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,Chat,Gelöst,Schweiz,0.66,8.1,4
+T-6521,2026-08-16,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,0.74,25.0,4
+T-6520,2026-08-15,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,Nord,1.22,6.0,4
+T-6519,2026-08-15,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Kritisch,Chat,Gelöst,Österreich,0.77,2.2,4
+T-6518,2026-08-15,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,West,1.94,11.6,4
+T-6517,2026-08-14,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,Chat,Gelöst,Süd,1.00,21.2,3
+T-6516,2026-08-14,CodeNest IDE,Entwicklung,Datenwiederherstellung,Kritisch,E-Mail,Gelöst,Süd,3.35,3.7,4
+T-6515,2026-08-13,CloudVault Backup,Sicherheit,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,West,0.14,34.8,3
+T-6514,2026-08-13,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Süd,0.59,29.8,3
+T-6513,2026-08-13,TaskPilot Pro,Produktivität,Feature-Wunsch,Hoch,Chat,Gelöst,Ost,0.98,7.1,5
+T-6512,2026-08-13,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,Nord,2.33,18.9,4
+T-6511,2026-08-12,CloudVault Backup,Sicherheit,Feature-Wunsch,Mittel,Chat,Gelöst,Süd,1.85,20.3,3
+T-6510,2026-08-12,TaskPilot Pro,Produktivität,Installation,Mittel,E-Mail,Gelöst,Nord,1.47,5.4,5
+T-6509,2026-08-11,SoundWave DAW,Kreativ,Installation,Hoch,Telefon,Gelöst,West,3.28,4.5,4
+T-6508,2026-08-11,DataLens Analytics,Business,Feature-Wunsch,Hoch,Telefon,Gelöst,Süd,1.02,5.4,3
+T-6507,2026-08-11,CodeNest IDE,Entwicklung,Installation,Niedrig,Telefon,Gelöst,Ost,0.62,21.3,3
+T-6506,2026-08-10,CloudVault Backup,Sicherheit,Feature-Wunsch,Mittel,Chat,Gelöst,Schweiz,1.47,24.0,4
+T-6505,2026-08-10,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Telefon,Gelöst,Ost,3.06,16.7,3
+T-6504,2026-08-10,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,1.31,32.2,3
+T-6503,2026-08-10,CodeNest IDE,Entwicklung,Abrechnung,Hoch,E-Mail,Gelöst,Nord,2.89,9.2,4
+T-6502,2026-08-09,SoundWave DAW,Kreativ,Datenwiederherstellung,Niedrig,Telefon,Gelöst,Nord,2.35,32.6,4
+T-6501,2026-08-08,DataLens Analytics,Business,Feature-Wunsch,Mittel,Chat,Gelöst,Ost,1.74,10.0,5
+T-6500,2026-08-08,SoundWave DAW,Kreativ,Abrechnung,Kritisch,Chat,Gelöst,Ost,0.28,3.9,5
+T-6499,2026-08-07,PixelForge Studio,Kreativ,Abrechnung,Mittel,Chat,Gelöst,Schweiz,1.90,6.7,5
+T-6498,2026-08-07,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,2.22,20.2,4
+T-6497,2026-08-07,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,E-Mail,Gelöst,Schweiz,1.15,1.5,4
+T-6496,2026-08-07,SoundWave DAW,Kreativ,Installation,Hoch,E-Mail,Gelöst,Nord,1.96,2.7,4
+T-6495,2026-08-06,PixelForge Studio,Kreativ,Installation,Niedrig,E-Mail,Gelöst,Schweiz,2.96,10.3,4
+T-6494,2026-08-06,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,3.26,22.1,3
+T-6493,2026-08-05,DataLens Analytics,Business,Datenwiederherstellung,Hoch,Chat,Gelöst,Österreich,0.82,9.1,4
+T-6492,2026-08-05,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Ost,3.44,4.1,3
+T-6491,2026-08-04,CloudVault Backup,Sicherheit,Datenwiederherstellung,Hoch,E-Mail,Gelöst,Schweiz,2.40,6.6,3
+T-6490,2026-08-04,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Mittel,Chat,Gelöst,West,0.62,5.3,4
+T-6489,2026-08-03,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,Österreich,0.64,14.6,4
+T-6488,2026-08-03,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,West,3.74,14.1,5
+T-6487,2026-08-03,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,Chat,Gelöst,Schweiz,1.64,23.5,3
+T-6486,2026-08-03,TaskPilot Pro,Produktivität,Feature-Wunsch,Niedrig,Telefon,Gelöst,West,2.97,13.3,4
+T-6485,2026-08-03,DataLens Analytics,Business,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,0.54,20.3,4
+T-6484,2026-08-02,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Telefon,Gelöst,Österreich,1.10,10.5,5
+T-6483,2026-08-02,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Süd,0.15,8.2,4
+T-6482,2026-08-02,CloudVault Backup,Sicherheit,Feature-Wunsch,Mittel,Chat,Gelöst,Süd,1.89,24.7,4
+T-6481,2026-08-01,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,Telefon,Gelöst,Österreich,1.13,13.1,3
+T-6480,2026-08-01,CloudVault Backup,Sicherheit,Abrechnung,Mittel,Telefon,Gelöst,Nord,1.30,7.4,5
+T-6479,2026-08-01,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,0.87,10.5,4
+T-6478,2026-08-01,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,Telefon,Gelöst,Süd,0.36,3.1,4
+T-6477,2026-08-01,PixelForge Studio,Kreativ,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Süd,1.39,6.2,3
+T-6476,2026-07-31,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,0.66,9.0,3
+T-6475,2026-07-31,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,1.82,16.4,5
+T-6474,2026-07-31,CloudVault Backup,Sicherheit,Fehler / Bug,Kritisch,E-Mail,Gelöst,Nord,0.95,1.0,5
+T-6473,2026-07-30,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Ost,0.96,13.4,5
+T-6472,2026-07-29,ShieldGuard Antivirus,Sicherheit,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Nord,2.12,5.5,4
+T-6471,2026-07-29,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,3.16,10.6,5
+T-6470,2026-07-29,CloudVault Backup,Sicherheit,Installation,Niedrig,Chat,Gelöst,West,1.81,39.4,2
+T-6469,2026-07-28,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,3.50,30.5,3
+T-6468,2026-07-28,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,3.15,6.2,3
+T-6467,2026-07-27,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Nord,1.50,9.5,4
+T-6466,2026-07-27,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,West,1.96,6.3,4
+T-6465,2026-07-26,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,West,1.30,16.2,3
+T-6464,2026-07-25,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Nord,2.78,21.9,4
+T-6463,2026-07-25,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,3.39,5.8,4
+T-6462,2026-07-24,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Süd,2.63,46.7,1
+T-6461,2026-07-24,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,2.10,8.4,4
+T-6460,2026-07-24,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,2.60,9.6,5
+T-6459,2026-07-23,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Nord,2.00,21.3,4
+T-6458,2026-07-23,PixelForge Studio,Kreativ,Installation,Mittel,Telefon,Gelöst,Süd,1.04,18.3,4
+T-6457,2026-07-23,SoundWave DAW,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,Süd,0.92,16.2,3
+T-6456,2026-07-23,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,Chat,Gelöst,West,1.49,9.3,4
+T-6455,2026-07-22,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,1.35,9.8,4
+T-6454,2026-07-22,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Österreich,3.27,18.7,5
+T-6453,2026-07-21,TaskPilot Pro,Produktivität,Abrechnung,Mittel,E-Mail,Gelöst,Nord,3.48,18.5,4
+T-6452,2026-07-21,PixelForge Studio,Kreativ,Abrechnung,Niedrig,Chat,Gelöst,Ost,1.40,22.7,5
+T-6451,2026-07-20,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,Ost,3.05,3.9,4
+T-6450,2026-07-20,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,Telefon,Gelöst,Nord,1.17,14.8,3
+T-6449,2026-07-20,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Mittel,E-Mail,Gelöst,West,1.56,21.7,5
+T-6448,2026-07-20,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,Nord,1.59,5.7,4
+T-6447,2026-07-19,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Ost,2.68,6.3,5
+T-6446,2026-07-19,CloudVault Backup,Sicherheit,Abrechnung,Mittel,Chat,Gelöst,Ost,0.44,20.8,3
+T-6445,2026-07-18,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,Telefon,Gelöst,Österreich,1.19,5.8,3
+T-6444,2026-07-17,SoundWave DAW,Kreativ,Fehler / Bug,Mittel,Chat,Gelöst,Ost,0.68,5.0,4
+T-6443,2026-07-17,SoundWave DAW,Kreativ,Installation,Niedrig,E-Mail,Gelöst,West,1.43,29.8,4
+T-6442,2026-07-17,PixelForge Studio,Kreativ,Installation,Hoch,E-Mail,Gelöst,Ost,2.01,4.2,4
+T-6441,2026-07-16,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,Telefon,Gelöst,Ost,1.51,9.8,4
+T-6440,2026-07-16,TaskPilot Pro,Produktivität,Datenwiederherstellung,Mittel,Telefon,Gelöst,Österreich,0.90,5.6,4
+T-6439,2026-07-16,PixelForge Studio,Kreativ,Feature-Wunsch,Hoch,E-Mail,Gelöst,West,3.59,6.9,5
+T-6438,2026-07-15,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Ost,0.79,3.7,3
+T-6437,2026-07-15,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,2.91,15.2,4
+T-6436,2026-07-15,PixelForge Studio,Kreativ,Installation,Niedrig,Chat,Gelöst,Ost,0.28,31.8,2
+T-6435,2026-07-14,DataLens Analytics,Business,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,1.44,13.8,3
+T-6434,2026-07-14,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,West,1.40,4.0,5
+T-6433,2026-07-13,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,2.27,28.6,3
+T-6432,2026-07-13,OfficeFlow Suite,Produktivität,Abrechnung,Hoch,E-Mail,Gelöst,Nord,2.86,5.4,4
+T-6431,2026-07-13,PixelForge Studio,Kreativ,Abrechnung,Mittel,Telefon,Gelöst,Ost,0.88,14.7,4
+T-6430,2026-07-12,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,3.59,41.8,4
+T-6429,2026-07-12,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Österreich,1.21,8.5,4
+T-6428,2026-07-12,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,Telefon,Gelöst,West,0.98,6.4,4
+T-6427,2026-07-11,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,1.71,23.0,3
+T-6426,2026-07-11,ShieldGuard Antivirus,Sicherheit,Abrechnung,Niedrig,Chat,Gelöst,Nord,0.63,42.0,4
+T-6425,2026-07-11,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,0.18,20.3,5
+T-6424,2026-07-10,OfficeFlow Suite,Produktivität,Feature-Wunsch,Niedrig,Chat,Gelöst,Süd,1.77,9.2,5
+T-6423,2026-07-10,PixelForge Studio,Kreativ,Installation,Niedrig,E-Mail,Gelöst,West,0.54,29.3,4
+T-6422,2026-07-10,DataLens Analytics,Business,Installation,Niedrig,E-Mail,Gelöst,Süd,0.52,45.0,2
+T-6421,2026-07-09,CodeNest IDE,Entwicklung,Installation,Hoch,Chat,Gelöst,West,0.76,4.6,4
+T-6420,2026-07-09,SoundWave DAW,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,West,3.38,18.9,3
+T-6419,2026-07-09,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,Chat,Gelöst,West,0.76,31.4,3
+T-6418,2026-07-08,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,0.95,14.5,5
+T-6417,2026-07-08,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Schweiz,1.50,4.5,3
+T-6416,2026-07-07,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,0.22,43.7,4
+T-6415,2026-07-07,SoundWave DAW,Kreativ,Abrechnung,Mittel,E-Mail,Gelöst,Schweiz,3.22,14.6,4
+T-6414,2026-07-07,CloudVault Backup,Sicherheit,Installation,Hoch,Chat,Gelöst,Süd,1.55,8.0,4
+T-6413,2026-07-07,TaskPilot Pro,Produktivität,Installation,Niedrig,E-Mail,Gelöst,Schweiz,0.78,27.4,3
+T-6412,2026-07-06,TaskPilot Pro,Produktivität,Feature-Wunsch,Mittel,Telefon,Gelöst,Österreich,1.06,8.4,3
+T-6411,2026-07-06,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Schweiz,1.98,8.5,4
+T-6410,2026-07-06,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Ost,1.10,12.6,5
+T-6409,2026-07-06,OfficeFlow Suite,Produktivität,Abrechnung,Mittel,Chat,Gelöst,Österreich,0.36,4.2,4
+T-6408,2026-07-05,PixelForge Studio,Kreativ,Installation,Hoch,Telefon,Gelöst,Ost,1.00,4.8,5
+T-6407,2026-07-05,OfficeFlow Suite,Produktivität,Abrechnung,Mittel,E-Mail,Gelöst,West,2.26,23.2,4
+T-6406,2026-07-04,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,1.07,17.7,4
+T-6405,2026-07-04,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Nord,3.85,16.7,5
+T-6404,2026-07-03,PixelForge Studio,Kreativ,Installation,Niedrig,Chat,Gelöst,Süd,0.53,24.1,5
+T-6403,2026-07-03,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Schweiz,1.38,13.9,3
+T-6402,2026-07-03,DataLens Analytics,Business,Installation,Mittel,Telefon,Gelöst,Schweiz,3.19,13.7,4
+T-6401,2026-07-03,OfficeFlow Suite,Produktivität,Abrechnung,Niedrig,E-Mail,Gelöst,Ost,3.89,40.6,2
+T-6400,2026-07-02,DataLens Analytics,Business,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Nord,3.51,13.1,4
+T-6399,2026-07-02,PixelForge Studio,Kreativ,Installation,Niedrig,E-Mail,Gelöst,Schweiz,3.11,22.5,2
+T-6398,2026-07-02,CodeNest IDE,Entwicklung,Abrechnung,Niedrig,Chat,Gelöst,Süd,1.99,9.9,5
+T-6397,2026-07-01,ShieldGuard Antivirus,Sicherheit,Abrechnung,Mittel,E-Mail,Gelöst,West,2.12,21.0,4
+T-6396,2026-06-30,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,Telefon,Gelöst,Ost,3.64,31.0,3
+T-6395,2026-06-30,CodeNest IDE,Entwicklung,Installation,Mittel,Chat,Gelöst,West,1.96,8.4,4
+T-6394,2026-06-30,DataLens Analytics,Business,Abrechnung,Hoch,E-Mail,Gelöst,Ost,3.68,5.5,5
+T-6393,2026-06-30,SoundWave DAW,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,Nord,1.57,11.7,4
+T-6392,2026-06-29,DataLens Analytics,Business,Fehler / Bug,Hoch,Chat,Gelöst,West,1.21,1.8,4
+T-6391,2026-06-29,DataLens Analytics,Business,Abrechnung,Hoch,E-Mail,Gelöst,Nord,0.28,6.4,4
+T-6390,2026-06-28,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,West,0.94,13.9,4
+T-6389,2026-06-28,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,Nord,2.86,17.0,4
+T-6388,2026-06-26,SoundWave DAW,Kreativ,Datenwiederherstellung,Mittel,Telefon,Gelöst,Österreich,2.92,6.4,4
+T-6387,2026-06-26,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,Chat,Gelöst,Süd,0.16,1.9,5
+T-6386,2026-06-26,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Schweiz,0.58,7.5,4
+T-6385,2026-06-25,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,0.45,42.1,2
+T-6384,2026-06-24,CloudVault Backup,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Österreich,2.53,23.2,3
+T-6383,2026-06-24,OfficeFlow Suite,Produktivität,Abrechnung,Mittel,E-Mail,Gelöst,West,2.29,19.5,3
+T-6382,2026-06-24,DataLens Analytics,Business,Fehler / Bug,Hoch,E-Mail,Gelöst,Ost,2.23,2.2,5
+T-6381,2026-06-24,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Österreich,0.06,20.6,3
+T-6380,2026-06-23,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Österreich,3.46,3.8,5
+T-6379,2026-06-23,TaskPilot Pro,Produktivität,Feature-Wunsch,Niedrig,Chat,Gelöst,West,1.19,40.1,3
+T-6378,2026-06-21,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,1.24,11.4,3
+T-6377,2026-06-20,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,1.12,6.4,5
+T-6376,2026-06-19,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,West,2.17,15.9,4
+T-6375,2026-06-19,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,2.99,13.0,4
+T-6374,2026-06-19,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,Telefon,Gelöst,Nord,0.82,24.0,4
+T-6373,2026-06-18,TaskPilot Pro,Produktivität,Installation,Hoch,Telefon,Gelöst,Süd,3.66,4.9,3
+T-6372,2026-06-18,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,2.65,27.0,2
+T-6371,2026-06-18,TaskPilot Pro,Produktivität,Installation,Niedrig,Chat,Gelöst,Nord,1.94,24.6,4
+T-6370,2026-06-18,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,0.75,21.6,4
+T-6369,2026-06-18,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,West,3.65,5.5,5
+T-6368,2026-06-17,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,3.35,7.4,5
+T-6367,2026-06-17,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Süd,1.69,19.2,3
+T-6366,2026-06-17,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Ost,3.05,9.4,5
+T-6365,2026-06-17,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,3.47,19.8,4
+T-6364,2026-06-16,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,E-Mail,Gelöst,West,0.70,20.5,4
+T-6363,2026-06-16,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,Nord,1.39,35.8,3
+T-6362,2026-06-16,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,0.39,8.6,4
+T-6361,2026-06-16,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Nord,3.29,35.7,3
+T-6360,2026-06-16,CodeNest IDE,Entwicklung,Installation,Hoch,Chat,Gelöst,Schweiz,1.57,4.3,5
+T-6359,2026-06-15,CloudVault Backup,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Nord,1.53,5.7,5
+T-6358,2026-06-15,DataLens Analytics,Business,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Nord,0.18,19.2,4
+T-6357,2026-06-15,PixelForge Studio,Kreativ,Installation,Hoch,Chat,Gelöst,Schweiz,0.75,5.6,4
+T-6356,2026-06-14,SoundWave DAW,Kreativ,Fehler / Bug,Kritisch,E-Mail,Gelöst,Schweiz,0.66,2.6,4
+T-6355,2026-06-13,DataLens Analytics,Business,Installation,Niedrig,E-Mail,Gelöst,Nord,1.94,48.5,3
+T-6354,2026-06-12,CloudVault Backup,Sicherheit,Feature-Wunsch,Niedrig,Telefon,Gelöst,Schweiz,2.39,16.6,3
+T-6353,2026-06-12,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,1.17,16.8,4
+T-6352,2026-06-12,TaskPilot Pro,Produktivität,Datenwiederherstellung,Mittel,E-Mail,Gelöst,West,0.11,7.9,5
+T-6351,2026-06-11,PixelForge Studio,Kreativ,Installation,Hoch,Telefon,Gelöst,West,0.20,7.2,4
+T-6350,2026-06-11,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,E-Mail,Gelöst,Schweiz,2.30,45.9,2
+T-6349,2026-06-10,DataLens Analytics,Business,Abrechnung,Hoch,E-Mail,Gelöst,Nord,1.30,2.9,4
+T-6348,2026-06-10,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,Chat,Gelöst,Süd,0.55,3.8,4
+T-6347,2026-06-10,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,West,1.61,24.2,2
+T-6346,2026-06-10,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Kritisch,Chat,Gelöst,West,0.73,3.7,4
+T-6345,2026-06-09,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Schweiz,0.49,21.3,4
+T-6344,2026-06-09,PixelForge Studio,Kreativ,Datenwiederherstellung,Niedrig,Telefon,Gelöst,Nord,3.67,21.9,3
+T-6343,2026-06-09,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Schweiz,1.81,45.9,2
+T-6342,2026-06-08,OfficeFlow Suite,Produktivität,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Schweiz,1.96,9.6,4
+T-6341,2026-06-08,PixelForge Studio,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,Schweiz,0.80,5.4,4
+T-6340,2026-06-08,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Nord,2.32,2.3,5
+T-6339,2026-06-07,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,3.13,27.3,3
+T-6338,2026-06-07,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Ost,3.13,8.1,5
+T-6337,2026-06-06,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,0.99,30.5,4
+T-6336,2026-06-06,OfficeFlow Suite,Produktivität,Fehler / Bug,Hoch,Chat,Gelöst,West,1.52,2.7,5
+T-6335,2026-06-05,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,1.11,23.0,4
+T-6334,2026-06-05,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Süd,1.85,5.3,3
+T-6333,2026-06-04,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,Chat,Gelöst,Österreich,0.62,12.7,3
+T-6332,2026-06-04,DataLens Analytics,Business,Fehler / Bug,Niedrig,Chat,Gelöst,West,1.19,42.5,2
+T-6331,2026-06-04,OfficeFlow Suite,Produktivität,Installation,Niedrig,Telefon,Gelöst,Schweiz,3.68,17.1,4
+T-6330,2026-06-03,SoundWave DAW,Kreativ,Abrechnung,Mittel,Telefon,Gelöst,Süd,3.05,4.9,4
+T-6329,2026-06-03,PixelForge Studio,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,West,1.21,5.2,4
+T-6328,2026-06-03,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,0.13,47.3,2
+T-6327,2026-06-03,PixelForge Studio,Kreativ,Installation,Niedrig,Telefon,Gelöst,Süd,2.00,32.4,2
+T-6326,2026-06-02,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,E-Mail,Gelöst,Süd,0.55,3.2,4
+T-6325,2026-06-02,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,0.33,44.6,3
+T-6324,2026-06-02,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,Telefon,Gelöst,Süd,3.16,16.8,5
+T-6323,2026-06-01,DataLens Analytics,Business,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,1.25,19.6,4
+T-6322,2026-06-01,DataLens Analytics,Business,Fehler / Bug,Niedrig,E-Mail,Gelöst,Österreich,3.06,11.5,3
+T-6321,2026-05-31,PixelForge Studio,Kreativ,Installation,Niedrig,E-Mail,Gelöst,Süd,1.03,41.4,4
+T-6320,2026-05-31,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Schweiz,3.34,18.9,4
+T-6319,2026-05-31,OfficeFlow Suite,Produktivität,Installation,Mittel,Chat,Gelöst,West,0.53,13.1,4
+T-6318,2026-05-31,DataLens Analytics,Business,Installation,Niedrig,E-Mail,Gelöst,Österreich,2.71,18.5,3
+T-6317,2026-05-30,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,Chat,Gelöst,Österreich,1.24,2.4,4
+T-6316,2026-05-30,CodeNest IDE,Entwicklung,Abrechnung,Mittel,Telefon,Gelöst,Nord,3.50,11.7,4
+T-6315,2026-05-30,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Mittel,E-Mail,Gelöst,West,2.91,14.4,3
+T-6314,2026-05-30,SoundWave DAW,Kreativ,Installation,Kritisch,Chat,Gelöst,Österreich,1.22,3.1,4
+T-6313,2026-05-29,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,3.07,46.1,2
+T-6312,2026-05-29,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Nord,0.59,32.3,3
+T-6311,2026-05-29,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,Telefon,Gelöst,West,1.56,4.6,5
+T-6310,2026-05-29,DataLens Analytics,Business,Abrechnung,Mittel,E-Mail,Gelöst,West,2.80,25.7,2
+T-6309,2026-05-29,OfficeFlow Suite,Produktivität,Installation,Mittel,Telefon,Gelöst,West,1.58,12.2,5
+T-6308,2026-05-28,SoundWave DAW,Kreativ,Feature-Wunsch,Kritisch,Chat,Gelöst,West,0.89,0.9,4
+T-6307,2026-05-28,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,Chat,Gelöst,West,1.67,9.7,5
+T-6306,2026-05-28,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Österreich,0.70,20.0,4
+T-6305,2026-05-27,TaskPilot Pro,Produktivität,Feature-Wunsch,Hoch,Telefon,Gelöst,Schweiz,2.21,2.2,5
+T-6304,2026-05-27,SoundWave DAW,Kreativ,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,2.89,17.3,3
+T-6303,2026-05-27,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,West,2.85,4.2,3
+T-6302,2026-05-27,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,E-Mail,Gelöst,Süd,1.37,1.4,4
+T-6301,2026-05-26,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,3.42,45.0,2
+T-6300,2026-05-26,TaskPilot Pro,Produktivität,Installation,Kritisch,Chat,Gelöst,West,0.72,0.7,4
+T-6299,2026-05-25,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,1.44,34.5,2
+T-6298,2026-05-25,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,Österreich,2.76,14.5,2
+T-6297,2026-05-25,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,West,2.95,12.9,4
+T-6296,2026-05-24,TaskPilot Pro,Produktivität,Feature-Wunsch,Niedrig,Chat,Gelöst,Nord,0.97,32.0,4
+T-6295,2026-05-23,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Österreich,3.38,26.2,4
+T-6294,2026-05-23,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,0.97,7.6,4
+T-6293,2026-05-22,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,1.91,37.5,3
+T-6292,2026-05-22,ShieldGuard Antivirus,Sicherheit,Abrechnung,Niedrig,E-Mail,Gelöst,West,2.80,42.8,4
+T-6291,2026-05-21,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,3.83,18.0,4
+T-6290,2026-05-21,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Österreich,3.51,31.9,4
+T-6289,2026-05-20,CloudVault Backup,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Ost,2.44,22.5,4
+T-6288,2026-05-20,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Ost,2.69,11.8,4
+T-6287,2026-05-20,TaskPilot Pro,Produktivität,Abrechnung,Hoch,Telefon,Gelöst,Süd,2.15,2.1,5
+T-6286,2026-05-20,OfficeFlow Suite,Produktivität,Installation,Niedrig,E-Mail,Gelöst,Österreich,1.81,15.7,3
+T-6285,2026-05-19,CloudVault Backup,Sicherheit,Installation,Kritisch,Chat,Gelöst,Nord,1.70,3.2,3
+T-6284,2026-05-19,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Schweiz,1.93,16.5,3
+T-6283,2026-05-18,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,0.86,2.9,5
+T-6282,2026-05-18,OfficeFlow Suite,Produktivität,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Süd,0.80,4.2,4
+T-6281,2026-05-17,CloudVault Backup,Sicherheit,Datenwiederherstellung,Hoch,E-Mail,Gelöst,West,1.91,5.1,4
+T-6280,2026-05-17,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,Österreich,2.42,34.4,3
+T-6279,2026-05-16,ShieldGuard Antivirus,Sicherheit,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Ost,1.17,48.2,3
+T-6278,2026-05-16,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Österreich,1.08,11.5,4
+T-6277,2026-05-15,SoundWave DAW,Kreativ,Abrechnung,Hoch,Chat,Gelöst,Nord,0.08,9.7,5
+T-6276,2026-05-15,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Süd,0.06,30.5,3
+T-6275,2026-05-15,PixelForge Studio,Kreativ,Installation,Mittel,E-Mail,Gelöst,Ost,3.81,18.2,4
+T-6274,2026-05-14,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,1.93,7.6,3
+T-6273,2026-05-14,PixelForge Studio,Kreativ,Fehler / Bug,Kritisch,E-Mail,Gelöst,Nord,0.30,1.3,4
+T-6272,2026-05-14,DataLens Analytics,Business,Abrechnung,Hoch,E-Mail,Gelöst,Süd,2.90,4.7,4
+T-6271,2026-05-13,CodeNest IDE,Entwicklung,Installation,Mittel,Chat,Gelöst,West,1.80,6.8,5
+T-6270,2026-05-13,DataLens Analytics,Business,Installation,Niedrig,Chat,Gelöst,West,1.23,21.7,4
+T-6269,2026-05-12,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Kritisch,Chat,Gelöst,Ost,0.50,1.2,5
+T-6268,2026-05-12,CodeNest IDE,Entwicklung,Installation,Mittel,E-Mail,Gelöst,Ost,3.14,10.4,4
+T-6267,2026-05-11,TaskPilot Pro,Produktivität,Abrechnung,Mittel,E-Mail,Gelöst,Ost,1.33,17.6,4
+T-6266,2026-05-11,CodeNest IDE,Entwicklung,Feature-Wunsch,Niedrig,Chat,Gelöst,Nord,0.99,17.2,3
+T-6265,2026-05-11,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,Chat,Gelöst,Schweiz,1.11,22.6,2
+T-6264,2026-05-11,PixelForge Studio,Kreativ,Abrechnung,Mittel,Telefon,Gelöst,Schweiz,0.36,14.2,2
+T-6263,2026-05-11,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Österreich,0.49,17.1,3
+T-6262,2026-05-11,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Ost,1.92,16.9,3
+T-6261,2026-05-10,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Chat,Gelöst,Ost,1.93,23.8,3
+T-6260,2026-05-09,SoundWave DAW,Kreativ,Installation,Niedrig,Telefon,Gelöst,Süd,3.45,18.3,4
+T-6259,2026-05-08,DataLens Analytics,Business,Feature-Wunsch,Niedrig,Chat,Gelöst,West,1.59,8.7,4
+T-6258,2026-05-08,PixelForge Studio,Kreativ,Installation,Kritisch,Chat,Gelöst,Österreich,1.14,3.6,5
+T-6257,2026-05-08,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Niedrig,Chat,Gelöst,Österreich,0.60,19.5,3
+T-6256,2026-05-08,TaskPilot Pro,Produktivität,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Nord,2.81,28.6,4
+T-6255,2026-05-07,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,Österreich,2.73,9.6,3
+T-6254,2026-05-07,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,Telefon,Gelöst,West,0.12,4.3,4
+T-6253,2026-05-07,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,2.99,6.4,4
+T-6252,2026-05-06,CloudVault Backup,Sicherheit,Fehler / Bug,Kritisch,E-Mail,Gelöst,Nord,0.19,3.6,4
+T-6251,2026-05-06,DataLens Analytics,Business,Abrechnung,Mittel,E-Mail,Gelöst,West,2.61,22.4,3
+T-6250,2026-05-06,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Süd,3.22,9.5,3
+T-6249,2026-05-06,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Kritisch,E-Mail,Gelöst,Schweiz,1.91,3.3,4
+T-6248,2026-05-05,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,Chat,Gelöst,Süd,1.91,12.7,4
+T-6247,2026-05-05,CodeNest IDE,Entwicklung,Feature-Wunsch,Mittel,E-Mail,Gelöst,Süd,1.49,24.7,5
+T-6246,2026-05-05,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Schweiz,2.50,14.0,4
+T-6245,2026-05-04,SoundWave DAW,Kreativ,Abrechnung,Niedrig,E-Mail,Gelöst,West,2.34,24.8,4
+T-6244,2026-05-04,SoundWave DAW,Kreativ,Installation,Niedrig,E-Mail,Gelöst,West,2.70,8.9,3
+T-6243,2026-05-04,CloudVault Backup,Sicherheit,Installation,Hoch,Telefon,Gelöst,Ost,1.44,3.9,5
+T-6242,2026-05-03,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Chat,Gelöst,Nord,0.87,9.9,3
+T-6241,2026-05-03,CloudVault Backup,Sicherheit,Abrechnung,Mittel,Chat,Gelöst,Österreich,0.81,15.5,3
+T-6240,2026-05-03,PixelForge Studio,Kreativ,Abrechnung,Niedrig,Telefon,Gelöst,Österreich,2.36,22.6,3
+T-6239,2026-05-02,TaskPilot Pro,Produktivität,Installation,Hoch,E-Mail,Gelöst,West,2.38,2.4,5
+T-6238,2026-05-02,SoundWave DAW,Kreativ,Fehler / Bug,Mittel,E-Mail,Gelöst,West,0.32,19.3,4
+T-6237,2026-05-01,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,2.40,25.0,3
+T-6236,2026-05-01,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Österreich,0.98,43.6,3
+T-6235,2026-05-01,OfficeFlow Suite,Produktivität,Fehler / Bug,Hoch,Chat,Gelöst,Süd,1.61,4.3,4
+T-6234,2026-04-30,CloudVault Backup,Sicherheit,Abrechnung,Hoch,E-Mail,Gelöst,Nord,3.62,3.6,3
+T-6233,2026-04-30,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,Chat,Gelöst,Österreich,1.13,49.4,1
+T-6232,2026-04-30,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Telefon,Gelöst,Österreich,3.95,10.2,3
+T-6231,2026-04-29,TaskPilot Pro,Produktivität,Feature-Wunsch,Kritisch,Telefon,Gelöst,West,0.90,0.9,5
+T-6230,2026-04-29,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,1.99,14.6,4
+T-6229,2026-04-29,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,1.16,3.9,5
+T-6228,2026-04-28,SoundWave DAW,Kreativ,Abrechnung,Niedrig,E-Mail,Gelöst,Nord,3.87,47.0,2
+T-6227,2026-04-28,CodeNest IDE,Entwicklung,Fehler / Bug,Kritisch,E-Mail,Gelöst,Schweiz,0.86,1.2,5
+T-6226,2026-04-28,DataLens Analytics,Business,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Ost,2.33,31.1,3
+T-6225,2026-04-27,CodeNest IDE,Entwicklung,Feature-Wunsch,Niedrig,Telefon,Gelöst,Süd,2.93,24.5,4
+T-6224,2026-04-27,TaskPilot Pro,Produktivität,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Ost,0.65,28.0,3
+T-6223,2026-04-26,OfficeFlow Suite,Produktivität,Abrechnung,Niedrig,Chat,Gelöst,Schweiz,0.46,37.5,4
+T-6222,2026-04-26,CloudVault Backup,Sicherheit,Installation,Mittel,Chat,Gelöst,Süd,2.00,5.2,4
+T-6221,2026-04-25,DataLens Analytics,Business,Installation,Niedrig,Chat,Gelöst,Ost,1.97,38.8,3
+T-6220,2026-04-25,DataLens Analytics,Business,Fehler / Bug,Niedrig,Chat,Gelöst,Süd,0.63,15.9,4
+T-6219,2026-04-25,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,0.22,11.3,3
+T-6218,2026-04-24,TaskPilot Pro,Produktivität,Abrechnung,Hoch,Telefon,Gelöst,Ost,2.10,2.3,5
+T-6217,2026-04-24,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,Nord,2.75,10.0,5
+T-6216,2026-04-24,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Nord,3.42,33.4,3
+T-6215,2026-04-23,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,0.51,8.8,4
+T-6214,2026-04-23,ShieldGuard Antivirus,Sicherheit,Datenwiederherstellung,Mittel,Telefon,Gelöst,Nord,0.82,10.0,4
+T-6213,2026-04-23,SoundWave DAW,Kreativ,Feature-Wunsch,Hoch,Chat,Gelöst,Schweiz,1.26,4.5,4
+T-6212,2026-04-22,OfficeFlow Suite,Produktivität,Abrechnung,Hoch,E-Mail,Gelöst,Süd,3.45,7.5,5
+T-6211,2026-04-22,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Schweiz,0.83,32.4,4
+T-6210,2026-04-21,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,Österreich,0.93,7.3,3
+T-6209,2026-04-21,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,Süd,3.33,19.4,3
+T-6208,2026-04-21,DataLens Analytics,Business,Abrechnung,Mittel,Chat,Gelöst,Österreich,1.58,7.7,5
+T-6207,2026-04-21,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Österreich,1.64,37.7,4
+T-6206,2026-04-20,OfficeFlow Suite,Produktivität,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Österreich,1.63,40.9,2
+T-6205,2026-04-20,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Telefon,Gelöst,Nord,0.82,14.8,4
+T-6204,2026-04-19,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,E-Mail,Gelöst,West,0.60,26.9,3
+T-6203,2026-04-17,TaskPilot Pro,Produktivität,Feature-Wunsch,Mittel,E-Mail,Gelöst,Nord,3.29,22.4,3
+T-6202,2026-04-17,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,Chat,Gelöst,West,1.03,8.2,4
+T-6201,2026-04-16,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Ost,0.94,12.9,2
+T-6200,2026-04-16,DataLens Analytics,Business,Fehler / Bug,Hoch,E-Mail,Gelöst,Ost,2.77,2.8,4
+T-6199,2026-04-16,CodeNest IDE,Entwicklung,Abrechnung,Niedrig,Telefon,Gelöst,Ost,2.56,21.6,3
+T-6198,2026-04-16,CodeNest IDE,Entwicklung,Installation,Niedrig,Telefon,Gelöst,Nord,0.44,20.1,4
+T-6197,2026-04-15,CodeNest IDE,Entwicklung,Abrechnung,Mittel,E-Mail,Gelöst,West,2.80,18.1,4
+T-6196,2026-04-15,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,1.41,25.8,3
+T-6195,2026-04-15,CloudVault Backup,Sicherheit,Installation,Hoch,E-Mail,Gelöst,Österreich,2.35,8.7,3
+T-6194,2026-04-14,CloudVault Backup,Sicherheit,Installation,Mittel,E-Mail,Gelöst,West,1.20,27.1,3
+T-6193,2026-04-14,CloudVault Backup,Sicherheit,Installation,Niedrig,Telefon,Gelöst,Österreich,3.91,17.2,3
+T-6192,2026-04-14,PixelForge Studio,Kreativ,Fehler / Bug,Hoch,Telefon,Gelöst,Süd,2.01,3.6,3
+T-6191,2026-04-14,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,3.70,13.3,4
+T-6190,2026-04-13,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Chat,Gelöst,West,0.38,21.8,4
+T-6189,2026-04-13,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Chat,Gelöst,Nord,0.39,20.9,3
+T-6188,2026-04-13,SoundWave DAW,Kreativ,Fehler / Bug,Kritisch,Telefon,Gelöst,Nord,0.46,0.5,3
+T-6187,2026-04-13,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Schweiz,3.29,9.7,4
+T-6186,2026-04-12,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,West,2.67,5.7,4
+T-6185,2026-04-12,CodeNest IDE,Entwicklung,Datenwiederherstellung,Hoch,Chat,Gelöst,Ost,0.21,7.1,5
+T-6184,2026-04-12,SoundWave DAW,Kreativ,Abrechnung,Mittel,Chat,Gelöst,Süd,0.97,4.5,4
+T-6183,2026-04-11,TaskPilot Pro,Produktivität,Installation,Mittel,E-Mail,Gelöst,Nord,1.93,17.5,4
+T-6182,2026-04-11,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,2.92,48.1,3
+T-6181,2026-04-11,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Chat,Gelöst,West,1.12,9.9,4
+T-6180,2026-04-10,PixelForge Studio,Kreativ,Installation,Niedrig,Telefon,Gelöst,West,0.92,10.6,5
+T-6179,2026-04-10,DataLens Analytics,Business,Abrechnung,Mittel,E-Mail,Gelöst,Schweiz,0.77,5.2,5
+T-6178,2026-04-09,TaskPilot Pro,Produktivität,Installation,Mittel,E-Mail,Gelöst,Schweiz,2.17,24.6,3
+T-6177,2026-04-09,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,3.74,13.1,5
+T-6176,2026-04-09,SoundWave DAW,Kreativ,Installation,Mittel,Telefon,Gelöst,Schweiz,1.09,10.8,5
+T-6175,2026-04-08,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Kritisch,Chat,Gelöst,Nord,1.02,1.4,5
+T-6174,2026-04-07,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,Chat,Gelöst,Süd,0.85,27.8,3
+T-6173,2026-04-07,CloudVault Backup,Sicherheit,Installation,Niedrig,Telefon,Gelöst,Nord,3.79,10.0,4
+T-6172,2026-04-06,DataLens Analytics,Business,Installation,Hoch,E-Mail,Gelöst,Nord,1.69,1.7,5
+T-6171,2026-04-06,CodeNest IDE,Entwicklung,Abrechnung,Kritisch,Telefon,Gelöst,Süd,0.95,1.9,4
+T-6170,2026-04-04,ShieldGuard Antivirus,Sicherheit,Abrechnung,Niedrig,Chat,Gelöst,Süd,0.73,25.7,4
+T-6169,2026-04-04,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Österreich,1.62,14.1,5
+T-6168,2026-04-03,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,Schweiz,1.70,3.9,4
+T-6167,2026-04-03,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,0.26,32.2,4
+T-6166,2026-04-03,SoundWave DAW,Kreativ,Installation,Hoch,E-Mail,Gelöst,Nord,3.15,5.3,5
+T-6165,2026-04-02,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Hoch,Chat,Gelöst,West,0.35,4.0,4
+T-6164,2026-04-02,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,West,1.43,12.4,4
+T-6163,2026-04-02,CodeNest IDE,Entwicklung,Installation,Hoch,E-Mail,Gelöst,West,0.78,2.7,5
+T-6162,2026-04-02,CloudVault Backup,Sicherheit,Installation,Niedrig,Chat,Gelöst,Schweiz,0.46,21.9,3
+T-6161,2026-04-02,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,West,1.45,22.8,3
+T-6160,2026-04-01,OfficeFlow Suite,Produktivität,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Süd,3.19,21.5,3
+T-6159,2026-04-01,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,West,2.60,26.6,3
+T-6158,2026-04-01,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Süd,2.12,20.7,3
+T-6157,2026-03-31,SoundWave DAW,Kreativ,Abrechnung,Hoch,Chat,Gelöst,Nord,0.18,2.4,4
+T-6156,2026-03-31,SoundWave DAW,Kreativ,Datenwiederherstellung,Mittel,Telefon,Gelöst,Nord,1.77,10.0,4
+T-6155,2026-03-31,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,2.08,13.9,4
+T-6154,2026-03-31,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,Österreich,1.78,5.3,4
+T-6153,2026-03-31,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,1.31,8.6,5
+T-6152,2026-03-30,DataLens Analytics,Business,Fehler / Bug,Mittel,E-Mail,Gelöst,West,1.42,13.3,4
+T-6151,2026-03-30,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,0.56,15.8,3
+T-6150,2026-03-30,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,Chat,Gelöst,Nord,0.18,30.4,3
+T-6149,2026-03-30,DataLens Analytics,Business,Abrechnung,Mittel,Chat,Gelöst,Österreich,0.65,11.0,4
+T-6148,2026-03-29,TaskPilot Pro,Produktivität,Installation,Hoch,E-Mail,Gelöst,Süd,0.93,4.1,3
+T-6147,2026-03-29,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,E-Mail,Gelöst,Süd,2.93,12.7,4
+T-6146,2026-03-28,OfficeFlow Suite,Produktivität,Fehler / Bug,Kritisch,E-Mail,Gelöst,Ost,1.27,1.3,4
+T-6145,2026-03-28,CloudVault Backup,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Nord,0.54,4.7,4
+T-6144,2026-03-28,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,Chat,Gelöst,West,0.38,8.4,4
+T-6143,2026-03-27,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,2.63,8.1,3
+T-6142,2026-03-27,CloudVault Backup,Sicherheit,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,West,1.92,20.6,4
+T-6141,2026-03-27,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,West,0.62,16.5,4
+T-6140,2026-03-27,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,Süd,0.43,20.7,3
+T-6139,2026-03-27,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,0.35,8.9,5
+T-6138,2026-03-26,PixelForge Studio,Kreativ,Installation,Mittel,Telefon,Gelöst,Süd,0.52,12.0,5
+T-6137,2026-03-26,CodeNest IDE,Entwicklung,Feature-Wunsch,Kritisch,E-Mail,Gelöst,Süd,2.65,3.5,4
+T-6136,2026-03-26,PixelForge Studio,Kreativ,Abrechnung,Mittel,Chat,Gelöst,Nord,0.09,7.8,3
+T-6135,2026-03-26,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,0.87,6.0,4
+T-6134,2026-03-25,TaskPilot Pro,Produktivität,Abrechnung,Niedrig,E-Mail,Gelöst,Süd,1.32,11.1,4
+T-6133,2026-03-25,CodeNest IDE,Entwicklung,Installation,Hoch,Chat,Gelöst,West,1.82,9.6,5
+T-6132,2026-03-24,PixelForge Studio,Kreativ,Installation,Kritisch,Chat,Gelöst,Schweiz,0.90,0.9,4
+T-6131,2026-03-24,CodeNest IDE,Entwicklung,Abrechnung,Hoch,Telefon,Gelöst,Süd,2.14,2.1,4
+T-6130,2026-03-24,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,West,0.72,45.3,2
+T-6129,2026-03-24,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Ost,2.00,6.0,4
+T-6128,2026-03-24,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Süd,0.65,42.6,4
+T-6127,2026-03-23,PixelForge Studio,Kreativ,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Süd,2.54,32.9,2
+T-6126,2026-03-23,DataLens Analytics,Business,Fehler / Bug,Hoch,Telefon,Gelöst,Nord,0.40,1.5,4
+T-6125,2026-03-23,ShieldGuard Antivirus,Sicherheit,Abrechnung,Hoch,E-Mail,Gelöst,Ost,1.61,7.4,4
+T-6124,2026-03-22,CodeNest IDE,Entwicklung,Abrechnung,Niedrig,E-Mail,Gelöst,Ost,1.08,45.0,2
+T-6123,2026-03-22,CodeNest IDE,Entwicklung,Feature-Wunsch,Niedrig,E-Mail,Gelöst,West,1.40,12.8,3
+T-6122,2026-03-22,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,3.91,49.9,3
+T-6121,2026-03-22,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Österreich,0.67,32.5,4
+T-6120,2026-03-21,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,Chat,Gelöst,West,1.35,7.5,4
+T-6119,2026-03-21,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Österreich,1.18,5.8,5
+T-6118,2026-03-20,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Ost,0.67,37.9,3
+T-6117,2026-03-20,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,1.89,18.3,4
+T-6116,2026-03-20,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,West,1.13,40.6,3
+T-6115,2026-03-19,PixelForge Studio,Kreativ,Abrechnung,Hoch,Telefon,Gelöst,Schweiz,2.89,3.2,4
+T-6114,2026-03-19,DataLens Analytics,Business,Fehler / Bug,Niedrig,Telefon,Gelöst,West,2.68,22.5,3
+T-6113,2026-03-19,PixelForge Studio,Kreativ,Datenwiederherstellung,Hoch,E-Mail,Gelöst,Süd,2.89,5.9,5
+T-6112,2026-03-18,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,Schweiz,3.48,10.0,4
+T-6111,2026-03-18,OfficeFlow Suite,Produktivität,Installation,Hoch,Chat,Gelöst,West,1.16,4.7,3
+T-6110,2026-03-18,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Ost,3.05,11.7,4
+T-6109,2026-03-18,DataLens Analytics,Business,Fehler / Bug,Niedrig,Telefon,Gelöst,Schweiz,1.49,16.4,2
+T-6108,2026-03-18,DataLens Analytics,Business,Fehler / Bug,Mittel,Telefon,Gelöst,Österreich,0.17,14.4,3
+T-6107,2026-03-17,SoundWave DAW,Kreativ,Abrechnung,Kritisch,Telefon,Gelöst,Ost,1.44,1.4,5
+T-6106,2026-03-17,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,3.79,19.2,3
+T-6105,2026-03-17,DataLens Analytics,Business,Fehler / Bug,Mittel,Chat,Gelöst,Nord,1.70,10.7,3
+T-6104,2026-03-17,CodeNest IDE,Entwicklung,Feature-Wunsch,Niedrig,Telefon,Gelöst,Süd,3.05,5.8,5
+T-6103,2026-03-16,CodeNest IDE,Entwicklung,Feature-Wunsch,Hoch,Telefon,Gelöst,Ost,2.57,3.1,5
+T-6102,2026-03-16,DataLens Analytics,Business,Fehler / Bug,Mittel,E-Mail,Gelöst,Ost,1.34,12.8,5
+T-6101,2026-03-16,CodeNest IDE,Entwicklung,Installation,Mittel,Chat,Gelöst,Österreich,1.21,26.9,3
+T-6100,2026-03-15,PixelForge Studio,Kreativ,Abrechnung,Niedrig,Telefon,Gelöst,West,2.34,16.9,4
+T-6099,2026-03-14,TaskPilot Pro,Produktivität,Installation,Hoch,Telefon,Gelöst,Nord,1.04,2.5,3
+T-6098,2026-03-14,TaskPilot Pro,Produktivität,Feature-Wunsch,Niedrig,Telefon,Gelöst,Nord,2.13,28.2,3
+T-6097,2026-03-13,DataLens Analytics,Business,Installation,Mittel,Chat,Gelöst,Nord,1.90,21.1,5
+T-6096,2026-03-13,DataLens Analytics,Business,Abrechnung,Kritisch,Chat,Gelöst,Süd,0.73,2.0,4
+T-6095,2026-03-13,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,3.68,21.9,5
+T-6094,2026-03-12,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,0.28,40.2,2
+T-6093,2026-03-12,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Telefon,Gelöst,Süd,3.19,14.4,5
+T-6092,2026-03-12,OfficeFlow Suite,Produktivität,Abrechnung,Niedrig,Telefon,Gelöst,Nord,0.65,24.8,4
+T-6091,2026-03-11,TaskPilot Pro,Produktivität,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Nord,0.64,25.6,3
+T-6090,2026-03-11,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Nord,1.04,25.3,4
+T-6089,2026-03-10,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,Chat,Gelöst,Süd,1.95,23.0,4
+T-6088,2026-03-10,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Österreich,3.24,48.5,2
+T-6087,2026-03-10,CodeNest IDE,Entwicklung,Installation,Hoch,E-Mail,Gelöst,Nord,2.67,5.3,5
+T-6086,2026-03-10,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,Chat,Gelöst,West,1.71,37.1,3
+T-6085,2026-03-10,DataLens Analytics,Business,Abrechnung,Niedrig,E-Mail,Gelöst,Süd,1.27,22.2,3
+T-6084,2026-03-09,DataLens Analytics,Business,Installation,Niedrig,E-Mail,Gelöst,Süd,1.51,17.1,3
+T-6083,2026-03-09,PixelForge Studio,Kreativ,Feature-Wunsch,Niedrig,Telefon,Gelöst,Nord,2.26,18.5,4
+T-6082,2026-03-09,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,E-Mail,Gelöst,Ost,1.77,5.7,4
+T-6081,2026-03-08,CodeNest IDE,Entwicklung,Feature-Wunsch,Mittel,E-Mail,Gelöst,Nord,0.36,8.1,5
+T-6080,2026-03-08,CodeNest IDE,Entwicklung,Abrechnung,Niedrig,E-Mail,Gelöst,Nord,3.29,12.9,4
+T-6079,2026-03-07,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,2.52,29.7,3
+T-6078,2026-03-07,OfficeFlow Suite,Produktivität,Installation,Niedrig,Chat,Gelöst,Süd,1.24,23.3,3
+T-6077,2026-03-06,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Nord,1.75,19.6,4
+T-6076,2026-03-06,CloudVault Backup,Sicherheit,Feature-Wunsch,Mittel,Telefon,Gelöst,West,2.32,4.2,5
+T-6075,2026-03-05,OfficeFlow Suite,Produktivität,Installation,Niedrig,Chat,Gelöst,West,1.46,36.9,2
+T-6074,2026-03-05,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,Chat,Gelöst,Süd,0.83,9.0,4
+T-6073,2026-03-05,CloudVault Backup,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Nord,2.92,15.2,5
+T-6072,2026-03-05,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,Chat,Gelöst,Österreich,0.84,4.5,5
+T-6071,2026-03-04,PixelForge Studio,Kreativ,Feature-Wunsch,Niedrig,Chat,Gelöst,Österreich,0.65,29.1,3
+T-6070,2026-03-04,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,1.10,20.9,3
+T-6069,2026-03-03,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Ost,0.13,31.4,4
+T-6068,2026-03-03,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Chat,Gelöst,Österreich,0.66,17.0,5
+T-6067,2026-03-03,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,Chat,Gelöst,Süd,1.57,6.1,4
+T-6066,2026-03-02,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,Österreich,2.92,9.2,3
+T-6065,2026-03-02,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,Telefon,Gelöst,West,2.29,4.1,5
+T-6064,2026-03-01,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Österreich,1.11,18.7,3
+T-6063,2026-02-28,CloudVault Backup,Sicherheit,Datenwiederherstellung,Mittel,Chat,Gelöst,Süd,0.75,12.5,5
+T-6062,2026-02-27,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,Süd,1.11,20.1,5
+T-6061,2026-02-27,PixelForge Studio,Kreativ,Abrechnung,Hoch,Chat,Gelöst,Süd,1.83,5.3,4
+T-6060,2026-02-27,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,Chat,Gelöst,West,0.30,4.0,5
+T-6059,2026-02-26,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Schweiz,0.98,3.8,5
+T-6058,2026-02-26,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,Telefon,Gelöst,West,2.13,14.7,4
+T-6057,2026-02-26,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,Telefon,Gelöst,Ost,1.38,25.3,3
+T-6056,2026-02-25,PixelForge Studio,Kreativ,Abrechnung,Niedrig,Telefon,Gelöst,Ost,0.41,18.6,5
+T-6055,2026-02-25,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,1.51,27.2,4
+T-6054,2026-02-24,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Schweiz,2.79,10.5,5
+T-6053,2026-02-24,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Ost,3.34,44.7,3
+T-6052,2026-02-23,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,Süd,0.93,13.3,5
+T-6051,2026-02-23,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,E-Mail,Gelöst,Österreich,1.34,1.7,3
+T-6050,2026-02-23,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,Chat,Gelöst,Ost,0.17,8.9,5
+T-6049,2026-02-23,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,Chat,Gelöst,Österreich,0.10,48.2,2
+T-6048,2026-02-23,CodeNest IDE,Entwicklung,Fehler / Bug,Kritisch,Chat,Gelöst,West,1.52,1.9,4
+T-6047,2026-02-21,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,3.66,30.6,3
+T-6046,2026-02-20,SoundWave DAW,Kreativ,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Süd,0.27,47.7,3
+T-6045,2026-02-20,TaskPilot Pro,Produktivität,Abrechnung,Kritisch,E-Mail,Gelöst,Österreich,2.70,2.7,5
+T-6044,2026-02-20,DataLens Analytics,Business,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,1.99,10.5,4
+T-6043,2026-02-19,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Süd,1.51,25.3,2
+T-6042,2026-02-19,TaskPilot Pro,Produktivität,Installation,Hoch,E-Mail,Gelöst,West,0.26,7.2,5
+T-6041,2026-02-19,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,Chat,Gelöst,West,0.87,20.9,4
+T-6040,2026-02-18,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Süd,1.89,34.9,3
+T-6039,2026-02-17,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Ost,0.36,11.5,5
+T-6038,2026-02-17,CodeNest IDE,Entwicklung,Installation,Hoch,E-Mail,Gelöst,Süd,3.75,5.9,4
+T-6037,2026-02-17,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Ost,1.09,17.0,3
+T-6036,2026-02-16,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,Chat,Gelöst,Süd,0.69,4.7,5
+T-6035,2026-02-16,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,E-Mail,Gelöst,Ost,3.40,40.5,3
+T-6034,2026-02-16,ShieldGuard Antivirus,Sicherheit,Datenwiederherstellung,Mittel,Telefon,Gelöst,West,2.21,20.4,3
+T-6033,2026-02-15,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,0.95,9.9,5
+T-6032,2026-02-13,SoundWave DAW,Kreativ,Abrechnung,Niedrig,Chat,Gelöst,Ost,0.85,46.0,2
+T-6031,2026-02-13,DataLens Analytics,Business,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,3.79,22.7,3
+T-6030,2026-02-13,TaskPilot Pro,Produktivität,Feature-Wunsch,Mittel,E-Mail,Gelöst,Ost,0.65,27.2,3
+T-6029,2026-02-12,CodeNest IDE,Entwicklung,Installation,Hoch,E-Mail,Gelöst,Süd,2.44,3.9,4
+T-6028,2026-02-12,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,0.54,21.0,2
+T-6027,2026-02-12,TaskPilot Pro,Produktivität,Abrechnung,Niedrig,E-Mail,Gelöst,Österreich,3.64,18.1,4
+T-6026,2026-02-11,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Nord,2.02,6.3,5
+T-6025,2026-02-11,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,West,2.04,11.9,5
+T-6024,2026-02-11,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,E-Mail,Gelöst,Schweiz,3.20,8.8,5
+T-6023,2026-02-10,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Telefon,Gelöst,Süd,0.33,20.2,3
+T-6022,2026-02-10,OfficeFlow Suite,Produktivität,Abrechnung,Niedrig,Telefon,Gelöst,West,3.58,17.6,5
+T-6021,2026-02-10,SoundWave DAW,Kreativ,Datenwiederherstellung,Kritisch,Telefon,Gelöst,Süd,1.25,1.2,5
+T-6020,2026-02-10,OfficeFlow Suite,Produktivität,Installation,Mittel,Chat,Gelöst,Süd,0.98,27.1,4
+T-6019,2026-02-09,CloudVault Backup,Sicherheit,Abrechnung,Hoch,Chat,Gelöst,Süd,1.24,6.4,4
+T-6018,2026-02-09,TaskPilot Pro,Produktivität,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Ost,2.37,13.6,4
+T-6017,2026-02-09,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,0.15,16.9,4
+T-6016,2026-02-09,CodeNest IDE,Entwicklung,Datenwiederherstellung,Kritisch,Telefon,Gelöst,Nord,1.32,3.1,5
+T-6015,2026-02-09,TaskPilot Pro,Produktivität,Installation,Niedrig,E-Mail,Gelöst,West,2.40,35.7,2
+T-6014,2026-02-07,DataLens Analytics,Business,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,West,1.63,1.6,5
+T-6013,2026-02-06,CloudVault Backup,Sicherheit,Feature-Wunsch,Niedrig,Telefon,Gelöst,Nord,3.88,25.9,3
+T-6012,2026-02-06,TaskPilot Pro,Produktivität,Installation,Mittel,Telefon,Gelöst,Ost,1.71,11.6,5
+T-6011,2026-02-06,OfficeFlow Suite,Produktivität,Datenwiederherstellung,Hoch,E-Mail,Gelöst,West,2.73,3.9,3
+T-6010,2026-02-06,CodeNest IDE,Entwicklung,Installation,Mittel,Telefon,Gelöst,West,1.73,4.0,4
+T-6009,2026-02-06,TaskPilot Pro,Produktivität,Installation,Mittel,Telefon,Gelöst,Süd,3.27,5.7,5
+T-6008,2026-02-05,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,1.07,8.3,3
+T-6007,2026-02-05,PixelForge Studio,Kreativ,Installation,Mittel,E-Mail,Gelöst,Ost,0.95,12.6,4
+T-6006,2026-02-05,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Österreich,2.09,15.9,4
+T-6005,2026-02-05,TaskPilot Pro,Produktivität,Installation,Hoch,E-Mail,Gelöst,West,1.94,3.9,5
+T-6004,2026-02-04,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,3.81,5.4,4
+T-6003,2026-02-04,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,Schweiz,1.05,8.1,4
+T-6002,2026-02-03,SoundWave DAW,Kreativ,Installation,Mittel,Telefon,Gelöst,Süd,0.69,7.6,4
+T-6001,2026-02-02,DataLens Analytics,Business,Installation,Hoch,E-Mail,Gelöst,Nord,3.19,7.9,4
+T-6000,2026-02-02,DataLens Analytics,Business,Fehler / Bug,Niedrig,Telefon,Gelöst,West,2.90,26.5,3
+T-5999,2026-02-02,DataLens Analytics,Business,Abrechnung,Mittel,E-Mail,Gelöst,Schweiz,3.50,5.7,4
+T-5998,2026-02-02,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,0.49,27.0,4
+T-5997,2026-01-31,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,West,1.86,15.4,3
+T-5996,2026-01-31,SoundWave DAW,Kreativ,Installation,Hoch,E-Mail,Gelöst,Nord,0.13,3.3,5
+T-5995,2026-01-31,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Nord,1.75,51.1,3
+T-5994,2026-01-30,CloudVault Backup,Sicherheit,Feature-Wunsch,Mittel,E-Mail,Gelöst,Nord,1.54,9.0,5
+T-5993,2026-01-30,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,Schweiz,0.56,25.1,4
+T-5992,2026-01-30,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,0.61,19.5,3
+T-5991,2026-01-30,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Süd,1.13,8.9,4
+T-5990,2026-01-29,DataLens Analytics,Business,Installation,Hoch,E-Mail,Gelöst,West,1.54,1.5,5
+T-5989,2026-01-29,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Süd,2.72,28.4,4
+T-5988,2026-01-29,CodeNest IDE,Entwicklung,Abrechnung,Niedrig,Chat,Gelöst,Schweiz,0.08,53.3,2
+T-5987,2026-01-28,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Nord,0.76,15.0,4
+T-5986,2026-01-28,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,1.30,30.7,4
+T-5985,2026-01-28,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Chat,Gelöst,Ost,0.62,6.6,3
+T-5984,2026-01-27,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,1.92,26.3,4
+T-5983,2026-01-27,SoundWave DAW,Kreativ,Abrechnung,Hoch,E-Mail,Gelöst,West,1.81,5.6,4
+T-5982,2026-01-27,TaskPilot Pro,Produktivität,Installation,Hoch,Chat,Gelöst,Nord,1.98,3.7,5
+T-5981,2026-01-27,SoundWave DAW,Kreativ,Abrechnung,Niedrig,E-Mail,Gelöst,West,3.75,38.4,4
+T-5980,2026-01-25,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,0.46,9.8,5
+T-5979,2026-01-24,OfficeFlow Suite,Produktivität,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,West,3.92,19.8,4
+T-5978,2026-01-24,SoundWave DAW,Kreativ,Installation,Niedrig,Telefon,Gelöst,Ost,1.23,11.4,3
+T-5977,2026-01-23,CloudVault Backup,Sicherheit,Feature-Wunsch,Mittel,Telefon,Gelöst,Schweiz,3.33,20.2,2
+T-5976,2026-01-23,TaskPilot Pro,Produktivität,Feature-Wunsch,Hoch,E-Mail,Gelöst,West,0.66,5.3,3
+T-5975,2026-01-23,TaskPilot Pro,Produktivität,Abrechnung,Mittel,Chat,Gelöst,Nord,0.25,25.9,4
+T-5974,2026-01-22,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,Ost,2.68,35.4,2
+T-5973,2026-01-22,SoundWave DAW,Kreativ,Abrechnung,Niedrig,Chat,Gelöst,West,0.76,41.5,4
+T-5972,2026-01-22,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,West,1.92,5.7,4
+T-5971,2026-01-22,CodeNest IDE,Entwicklung,Installation,Mittel,E-Mail,Gelöst,West,3.57,4.0,5
+T-5970,2026-01-22,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,Chat,Gelöst,Schweiz,0.72,53.1,2
+T-5969,2026-01-21,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,0.18,37.6,2
+T-5968,2026-01-21,SoundWave DAW,Kreativ,Installation,Niedrig,Telefon,Gelöst,West,2.89,30.7,4
+T-5967,2026-01-21,CloudVault Backup,Sicherheit,Installation,Kritisch,Chat,Gelöst,Süd,1.37,1.4,4
+T-5966,2026-01-20,CloudVault Backup,Sicherheit,Fehler / Bug,Hoch,Chat,Gelöst,Österreich,0.49,6.8,5
+T-5965,2026-01-20,TaskPilot Pro,Produktivität,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Österreich,0.70,23.0,4
+T-5964,2026-01-20,TaskPilot Pro,Produktivität,Abrechnung,Hoch,E-Mail,Gelöst,Österreich,3.42,10.6,5
+T-5963,2026-01-20,OfficeFlow Suite,Produktivität,Installation,Hoch,E-Mail,Gelöst,Nord,0.21,8.1,4
+T-5962,2026-01-19,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,0.97,15.9,4
+T-5961,2026-01-19,TaskPilot Pro,Produktivität,Feature-Wunsch,Niedrig,Chat,Gelöst,Schweiz,0.64,15.8,3
+T-5960,2026-01-18,CloudVault Backup,Sicherheit,Fehler / Bug,Hoch,E-Mail,Gelöst,Österreich,1.24,6.9,3
+T-5959,2026-01-18,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Ost,1.93,37.1,3
+T-5958,2026-01-17,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Süd,0.31,3.2,4
+T-5957,2026-01-16,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,West,0.94,42.3,4
+T-5956,2026-01-16,DataLens Analytics,Business,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Süd,2.13,41.5,2
+T-5955,2026-01-16,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,Telefon,Gelöst,Nord,3.90,17.2,3
+T-5954,2026-01-15,CodeNest IDE,Entwicklung,Installation,Niedrig,Chat,Gelöst,Süd,0.57,35.4,2
+T-5953,2026-01-15,TaskPilot Pro,Produktivität,Installation,Niedrig,E-Mail,Gelöst,Ost,0.61,18.1,3
+T-5952,2026-01-15,OfficeFlow Suite,Produktivität,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Nord,1.26,43.1,2
+T-5951,2026-01-14,TaskPilot Pro,Produktivität,Abrechnung,Kritisch,E-Mail,Gelöst,Süd,0.72,2.2,5
+T-5950,2026-01-14,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,0.23,23.7,3
+T-5949,2026-01-14,PixelForge Studio,Kreativ,Installation,Niedrig,E-Mail,Gelöst,Österreich,0.49,27.3,2
+T-5948,2026-01-14,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,1.04,9.3,3
+T-5947,2026-01-13,ShieldGuard Antivirus,Sicherheit,Abrechnung,Mittel,Chat,Gelöst,Schweiz,0.68,19.9,5
+T-5946,2026-01-13,CloudVault Backup,Sicherheit,Feature-Wunsch,Niedrig,Chat,Gelöst,Ost,0.81,22.0,3
+T-5945,2026-01-13,DataLens Analytics,Business,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Süd,1.23,18.2,4
+T-5944,2026-01-13,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,1.07,9.1,5
+T-5943,2026-01-12,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,West,1.62,33.6,2
+T-5942,2026-01-12,DataLens Analytics,Business,Fehler / Bug,Mittel,E-Mail,Gelöst,West,1.55,9.9,4
+T-5941,2026-01-12,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Österreich,1.73,5.2,3
+T-5940,2026-01-11,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Schweiz,2.66,17.9,4
+T-5939,2026-01-10,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Österreich,3.23,9.8,5
+T-5938,2026-01-10,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,2.92,10.5,3
+T-5937,2026-01-10,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,Chat,Gelöst,Ost,0.56,20.5,4
+T-5936,2026-01-09,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,Süd,3.83,41.0,4
+T-5935,2026-01-09,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Schweiz,1.12,18.6,3
+T-5934,2026-01-09,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,3.84,28.8,4
+T-5933,2026-01-09,CodeNest IDE,Entwicklung,Datenwiederherstellung,Niedrig,Chat,Gelöst,Süd,0.50,29.9,4
+T-5932,2026-01-08,CloudVault Backup,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Schweiz,1.10,6.4,5
+T-5931,2026-01-08,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,West,2.43,9.1,5
+T-5930,2026-01-08,ShieldGuard Antivirus,Sicherheit,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Nord,0.40,46.4,3
+T-5929,2026-01-07,SoundWave DAW,Kreativ,Installation,Niedrig,Chat,Gelöst,Nord,1.19,19.6,3
+T-5928,2026-01-07,CodeNest IDE,Entwicklung,Installation,Mittel,Chat,Gelöst,West,0.52,9.1,4
+T-5927,2026-01-06,SoundWave DAW,Kreativ,Abrechnung,Kritisch,E-Mail,Gelöst,Süd,1.86,1.9,3
+T-5926,2026-01-06,SoundWave DAW,Kreativ,Installation,Mittel,Telefon,Gelöst,Süd,1.28,17.0,5
+T-5925,2026-01-05,CodeNest IDE,Entwicklung,Abrechnung,Hoch,E-Mail,Gelöst,Nord,2.08,2.1,3
+T-5924,2026-01-05,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,E-Mail,Gelöst,West,1.84,4.4,4
+T-5923,2026-01-05,CodeNest IDE,Entwicklung,Feature-Wunsch,Mittel,Telefon,Gelöst,Süd,3.87,10.1,5
+T-5922,2026-01-05,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,West,0.42,12.9,4
+T-5921,2026-01-03,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,Telefon,Gelöst,Ost,1.72,7.1,5
+T-5920,2026-01-03,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,E-Mail,Gelöst,Schweiz,2.23,9.1,3
+T-5919,2026-01-03,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,Telefon,Gelöst,Nord,0.42,6.1,3
+T-5918,2026-01-02,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,0.50,31.9,4
+T-5917,2026-01-02,TaskPilot Pro,Produktivität,Feature-Wunsch,Mittel,Chat,Gelöst,Süd,1.72,20.1,4
+T-5916,2026-01-01,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Schweiz,0.88,25.4,3
+T-5915,2026-01-01,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,0.61,31.2,3
+T-5914,2026-01-01,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,3.41,23.9,3
+T-5913,2025-12-31,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Schweiz,1.31,12.3,3
+T-5912,2025-12-31,SoundWave DAW,Kreativ,Installation,Mittel,Chat,Gelöst,Süd,1.76,27.4,3
+T-5911,2025-12-31,OfficeFlow Suite,Produktivität,Datenwiederherstellung,Hoch,Chat,Gelöst,Süd,1.92,10.2,5
+T-5910,2025-12-30,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,Schweiz,1.07,48.1,2
+T-5909,2025-12-30,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Ost,1.13,1.6,5
+T-5908,2025-12-30,CloudVault Backup,Sicherheit,Fehler / Bug,Kritisch,E-Mail,Gelöst,Süd,3.34,3.7,5
+T-5907,2025-12-30,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Süd,2.78,7.5,4
+T-5906,2025-12-29,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Österreich,2.79,28.0,4
+T-5905,2025-12-29,CodeNest IDE,Entwicklung,Installation,Hoch,E-Mail,Gelöst,Süd,3.63,8.0,3
+T-5904,2025-12-29,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,West,0.61,53.4,2
+T-5903,2025-12-29,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,0.60,6.5,4
+T-5902,2025-12-28,DataLens Analytics,Business,Installation,Niedrig,Telefon,Gelöst,Ost,2.05,30.1,3
+T-5901,2025-12-28,SoundWave DAW,Kreativ,Installation,Hoch,Chat,Gelöst,Nord,0.68,4.5,5
+T-5900,2025-12-28,TaskPilot Pro,Produktivität,Datenwiederherstellung,Hoch,Chat,Gelöst,Schweiz,0.21,7.7,4
+T-5899,2025-12-28,CloudVault Backup,Sicherheit,Fehler / Bug,Kritisch,E-Mail,Gelöst,Österreich,0.19,2.7,4
+T-5898,2025-12-27,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Nord,1.19,16.1,4
+T-5897,2025-12-27,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,West,0.29,45.4,2
+T-5896,2025-12-27,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,Chat,Gelöst,Ost,1.25,50.4,2
+T-5895,2025-12-26,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,West,3.31,29.4,4
+T-5894,2025-12-26,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,0.68,22.8,3
+T-5893,2025-12-25,CloudVault Backup,Sicherheit,Datenwiederherstellung,Hoch,Chat,Gelöst,Nord,1.64,4.0,4
+T-5892,2025-12-25,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Telefon,Gelöst,West,3.41,9.7,3
+T-5891,2025-12-24,DataLens Analytics,Business,Installation,Mittel,Telefon,Gelöst,West,2.00,18.4,4
+T-5890,2025-12-24,SoundWave DAW,Kreativ,Abrechnung,Niedrig,Chat,Gelöst,Nord,0.65,17.6,3
+T-5889,2025-12-24,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,E-Mail,Gelöst,Ost,3.34,20.6,4
+T-5888,2025-12-23,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Schweiz,3.90,30.2,3
+T-5887,2025-12-23,CodeNest IDE,Entwicklung,Abrechnung,Mittel,E-Mail,Gelöst,West,1.58,8.1,5
+T-5886,2025-12-23,TaskPilot Pro,Produktivität,Installation,Hoch,E-Mail,Gelöst,Österreich,0.34,5.8,3
+T-5885,2025-12-22,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,West,2.97,36.1,3
+T-5884,2025-12-22,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,Telefon,Gelöst,Nord,1.06,6.5,4
+T-5883,2025-12-22,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,Nord,0.15,3.8,4
+T-5882,2025-12-21,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,1.34,27.0,4
+T-5881,2025-12-21,TaskPilot Pro,Produktivität,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Nord,1.25,36.5,2
+T-5880,2025-12-21,TaskPilot Pro,Produktivität,Installation,Hoch,Telefon,Gelöst,Nord,2.96,4.9,4
+T-5879,2025-12-20,ShieldGuard Antivirus,Sicherheit,Abrechnung,Niedrig,Chat,Gelöst,Schweiz,1.16,20.2,4
+T-5878,2025-12-20,CodeNest IDE,Entwicklung,Feature-Wunsch,Kritisch,Chat,Gelöst,Österreich,0.71,4.2,4
+T-5877,2025-12-19,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,0.49,33.9,3
+T-5876,2025-12-19,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,Chat,Gelöst,Österreich,1.28,26.3,3
+T-5875,2025-12-18,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Nord,2.36,7.6,4
+T-5874,2025-12-18,OfficeFlow Suite,Produktivität,Fehler / Bug,Hoch,Chat,Gelöst,Ost,1.00,9.8,4
+T-5873,2025-12-18,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,E-Mail,Gelöst,Österreich,0.59,3.9,3
+T-5872,2025-12-17,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,West,1.80,8.5,2
+T-5871,2025-12-17,CodeNest IDE,Entwicklung,Installation,Hoch,E-Mail,Gelöst,Süd,1.99,7.9,4
+T-5870,2025-12-17,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Österreich,2.88,28.9,3
+T-5869,2025-12-16,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Chat,Gelöst,West,0.40,26.9,4
+T-5868,2025-12-16,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,3.41,28.9,2
+T-5867,2025-12-16,TaskPilot Pro,Produktivität,Datenwiederherstellung,Mittel,Chat,Gelöst,Nord,0.48,28.8,4
+T-5866,2025-12-15,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,Chat,Gelöst,Schweiz,0.25,17.2,4
+T-5865,2025-12-15,DataLens Analytics,Business,Installation,Hoch,E-Mail,Gelöst,Süd,2.27,7.8,3
+T-5864,2025-12-15,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,E-Mail,Gelöst,West,1.98,11.6,5
+T-5863,2025-12-14,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,West,0.52,42.7,3
+T-5862,2025-12-14,DataLens Analytics,Business,Fehler / Bug,Hoch,Telefon,Gelöst,Nord,2.83,2.9,3
+T-5861,2025-12-13,TaskPilot Pro,Produktivität,Installation,Hoch,E-Mail,Gelöst,Ost,2.16,6.9,4
+T-5860,2025-12-13,TaskPilot Pro,Produktivität,Abrechnung,Niedrig,Telefon,Gelöst,Schweiz,0.33,26.0,3
+T-5859,2025-12-12,DataLens Analytics,Business,Abrechnung,Mittel,Chat,Gelöst,Ost,0.22,23.3,3
+T-5858,2025-12-12,PixelForge Studio,Kreativ,Abrechnung,Mittel,E-Mail,Gelöst,Ost,3.28,13.9,5
+T-5857,2025-12-12,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Kritisch,Chat,Gelöst,West,1.39,3.4,4
+T-5856,2025-12-11,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,3.65,22.0,5
+T-5855,2025-12-11,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,Telefon,Gelöst,West,0.48,18.4,2
+T-5854,2025-12-11,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Nord,2.74,4.9,5
+T-5853,2025-12-10,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,Chat,Gelöst,Süd,1.27,6.2,3
+T-5852,2025-12-10,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,3.35,29.3,4
+T-5851,2025-12-09,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Süd,2.24,18.1,3
+T-5850,2025-12-09,CodeNest IDE,Entwicklung,Abrechnung,Hoch,Chat,Gelöst,Süd,0.89,6.5,5
+T-5849,2025-12-09,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,2.65,7.8,4
+T-5848,2025-12-08,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Chat,Gelöst,Süd,0.94,12.0,5
+T-5847,2025-12-07,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,Telefon,Gelöst,Nord,0.59,29.9,4
+T-5846,2025-12-07,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,E-Mail,Gelöst,Nord,1.53,3.1,3
+T-5845,2025-12-07,OfficeFlow Suite,Produktivität,Fehler / Bug,Hoch,Chat,Gelöst,West,1.29,4.0,5
+T-5844,2025-12-07,SoundWave DAW,Kreativ,Installation,Mittel,Telefon,Gelöst,Ost,3.83,21.7,4
+T-5843,2025-12-06,PixelForge Studio,Kreativ,Installation,Niedrig,Chat,Gelöst,West,1.65,46.4,3
+T-5842,2025-12-06,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Schweiz,2.87,33.3,3
+T-5841,2025-12-06,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Ost,1.63,4.6,5
+T-5840,2025-12-05,PixelForge Studio,Kreativ,Abrechnung,Mittel,E-Mail,Gelöst,Österreich,0.86,25.3,4
+T-5839,2025-12-05,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,E-Mail,Gelöst,Süd,2.89,9.3,3
+T-5838,2025-12-05,TaskPilot Pro,Produktivität,Feature-Wunsch,Hoch,Telefon,Gelöst,Nord,3.35,8.1,3
+T-5837,2025-12-04,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,1.65,42.3,2
+T-5836,2025-12-04,CloudVault Backup,Sicherheit,Abrechnung,Hoch,E-Mail,Gelöst,Süd,2.20,7.6,4
+T-5835,2025-12-04,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,West,2.93,6.3,4
+T-5834,2025-12-03,DataLens Analytics,Business,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,0.25,33.4,3
+T-5833,2025-12-03,TaskPilot Pro,Produktivität,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Süd,3.84,5.2,4
+T-5832,2025-12-03,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,3.97,7.3,4
+T-5831,2025-12-02,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,0.12,9.4,4
+T-5830,2025-12-02,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,3.82,54.7,2
+T-5829,2025-12-01,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,Telefon,Gelöst,Nord,2.64,37.9,3
+T-5828,2025-12-01,CloudVault Backup,Sicherheit,Datenwiederherstellung,Mittel,Chat,Gelöst,Süd,0.91,12.8,4
+T-5827,2025-11-30,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,Telefon,Gelöst,Schweiz,1.72,1.7,3
+T-5826,2025-11-29,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,1.00,43.7,2
+T-5825,2025-11-29,OfficeFlow Suite,Produktivität,Abrechnung,Hoch,E-Mail,Gelöst,West,0.41,6.1,4
+T-5824,2025-11-28,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Süd,0.13,30.5,2
+T-5823,2025-11-28,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Süd,3.93,7.5,4
+T-5822,2025-11-28,OfficeFlow Suite,Produktivität,Installation,Mittel,Telefon,Gelöst,Schweiz,3.93,15.7,5
+T-5821,2025-11-27,TaskPilot Pro,Produktivität,Installation,Niedrig,E-Mail,Gelöst,West,1.84,12.3,3
+T-5820,2025-11-27,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Ost,1.35,11.3,4
+T-5819,2025-11-27,ShieldGuard Antivirus,Sicherheit,Abrechnung,Mittel,Chat,Gelöst,Ost,1.60,23.6,3
+T-5818,2025-11-26,SoundWave DAW,Kreativ,Installation,Hoch,Chat,Gelöst,West,1.72,7.3,4
+T-5817,2025-11-26,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,Österreich,0.16,39.4,2
+T-5816,2025-11-26,OfficeFlow Suite,Produktivität,Fehler / Bug,Hoch,E-Mail,Gelöst,West,1.79,1.8,4
+T-5815,2025-11-26,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Österreich,1.40,5.7,5
+T-5814,2025-11-25,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,1.46,28.0,3
+T-5813,2025-11-25,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Nord,0.81,28.2,3
+T-5812,2025-11-24,DataLens Analytics,Business,Installation,Mittel,Chat,Gelöst,Österreich,1.18,4.4,5
+T-5811,2025-11-24,SoundWave DAW,Kreativ,Fehler / Bug,Kritisch,Chat,Gelöst,West,0.46,3.5,5
+T-5810,2025-11-24,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Nord,0.30,45.0,3
+T-5809,2025-11-24,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,0.10,10.1,4
+T-5808,2025-11-24,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,Ost,3.79,20.0,4
+T-5807,2025-11-23,CodeNest IDE,Entwicklung,Fehler / Bug,Kritisch,Chat,Gelöst,Süd,0.84,0.8,3
+T-5806,2025-11-23,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Ost,1.03,37.2,3
+T-5805,2025-11-23,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,Telefon,Gelöst,Nord,1.40,23.9,4
+T-5804,2025-11-22,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,Ost,0.11,29.7,2
+T-5803,2025-11-22,SoundWave DAW,Kreativ,Installation,Niedrig,E-Mail,Gelöst,Österreich,2.60,49.6,4
+T-5802,2025-11-22,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,Nord,3.60,12.9,5
+T-5801,2025-11-22,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Nord,1.87,10.9,5
+T-5800,2025-11-21,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Kritisch,E-Mail,Gelöst,Süd,1.51,4.2,4
+T-5799,2025-11-21,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,2.59,22.0,5
+T-5798,2025-11-21,ShieldGuard Antivirus,Sicherheit,Abrechnung,Mittel,E-Mail,Gelöst,Nord,1.20,22.7,3
+T-5797,2025-11-20,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,E-Mail,Gelöst,Österreich,1.72,25.7,5
+T-5796,2025-11-20,OfficeFlow Suite,Produktivität,Abrechnung,Niedrig,E-Mail,Gelöst,Schweiz,2.50,19.0,3
+T-5795,2025-11-20,ShieldGuard Antivirus,Sicherheit,Datenwiederherstellung,Niedrig,Telefon,Gelöst,Ost,3.28,23.0,4
+T-5794,2025-11-20,DataLens Analytics,Business,Feature-Wunsch,Niedrig,E-Mail,Gelöst,West,3.23,29.5,3
+T-5793,2025-11-19,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Süd,0.62,18.1,5
+T-5792,2025-11-19,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,E-Mail,Gelöst,West,2.15,24.6,3
+T-5791,2025-11-19,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,Chat,Gelöst,Österreich,1.20,33.2,4
+T-5790,2025-11-18,DataLens Analytics,Business,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,0.11,25.9,4
+T-5789,2025-11-18,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,E-Mail,Gelöst,Österreich,3.23,53.9,3
+T-5788,2025-11-18,SoundWave DAW,Kreativ,Abrechnung,Mittel,E-Mail,Gelöst,West,3.32,19.7,3
+T-5787,2025-11-17,OfficeFlow Suite,Produktivität,Abrechnung,Mittel,Telefon,Gelöst,Süd,3.00,5.3,5
+T-5786,2025-11-17,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Schweiz,0.19,17.6,3
+T-5785,2025-11-17,DataLens Analytics,Business,Fehler / Bug,Mittel,E-Mail,Gelöst,West,1.98,10.3,4
+T-5784,2025-11-16,ShieldGuard Antivirus,Sicherheit,Abrechnung,Mittel,E-Mail,Gelöst,Schweiz,2.49,12.3,5
+T-5783,2025-11-16,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,Chat,Gelöst,West,0.42,1.8,3
+T-5782,2025-11-16,DataLens Analytics,Business,Installation,Niedrig,Chat,Gelöst,West,0.09,36.4,3
+T-5781,2025-11-16,PixelForge Studio,Kreativ,Installation,Niedrig,Telefon,Gelöst,Schweiz,2.23,14.3,4
+T-5780,2025-11-15,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,West,3.63,6.1,5
+T-5779,2025-11-15,CloudVault Backup,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Nord,2.29,22.0,3
+T-5778,2025-11-14,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,0.60,27.1,3
+T-5777,2025-11-14,CodeNest IDE,Entwicklung,Abrechnung,Mittel,E-Mail,Gelöst,Süd,3.95,27.5,3
+T-5776,2025-11-14,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,1.19,17.4,4
+T-5775,2025-11-14,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,Schweiz,2.33,21.8,3
+T-5774,2025-11-13,CodeNest IDE,Entwicklung,Abrechnung,Niedrig,E-Mail,Gelöst,Ost,0.74,8.8,5
+T-5773,2025-11-13,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,2.37,27.9,3
+T-5772,2025-11-13,ShieldGuard Antivirus,Sicherheit,Abrechnung,Mittel,Chat,Gelöst,Nord,1.45,23.2,4
+T-5771,2025-11-13,TaskPilot Pro,Produktivität,Fehler / Bug,Kritisch,E-Mail,Gelöst,Schweiz,1.03,1.0,3
+T-5770,2025-11-12,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Nord,2.15,17.7,3
+T-5769,2025-11-12,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Österreich,3.15,26.9,4
+T-5768,2025-11-11,PixelForge Studio,Kreativ,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Ost,3.98,9.1,4
+T-5767,2025-11-11,CloudVault Backup,Sicherheit,Installation,Niedrig,Chat,Gelöst,Süd,1.31,50.7,3
+T-5766,2025-11-11,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Süd,1.15,13.5,5
+T-5765,2025-11-10,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,0.18,11.5,3
+T-5764,2025-11-10,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,Chat,Gelöst,Nord,1.64,18.1,4
+T-5763,2025-11-10,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,0.71,17.6,4
+T-5762,2025-11-10,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,Telefon,Gelöst,Süd,2.27,10.0,4
+T-5761,2025-11-09,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Österreich,1.40,17.2,4
+T-5760,2025-11-09,TaskPilot Pro,Produktivität,Installation,Niedrig,E-Mail,Gelöst,Süd,2.80,8.6,5
+T-5759,2025-11-09,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,E-Mail,Gelöst,Österreich,3.24,26.0,4
+T-5758,2025-11-08,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Österreich,3.08,4.6,5
+T-5757,2025-11-08,SoundWave DAW,Kreativ,Fehler / Bug,Kritisch,Chat,Gelöst,Ost,1.36,3.3,4
+T-5756,2025-11-08,OfficeFlow Suite,Produktivität,Fehler / Bug,Hoch,E-Mail,Gelöst,Süd,1.35,10.6,3
+T-5755,2025-11-07,OfficeFlow Suite,Produktivität,Abrechnung,Niedrig,Telefon,Gelöst,Ost,0.23,30.3,3
+T-5754,2025-11-07,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,Telefon,Gelöst,Österreich,3.92,22.5,3
+T-5753,2025-11-07,CloudVault Backup,Sicherheit,Installation,Niedrig,Chat,Gelöst,Süd,0.78,47.4,3
+T-5752,2025-11-06,CloudVault Backup,Sicherheit,Abrechnung,Mittel,E-Mail,Gelöst,Süd,3.83,25.6,2
+T-5751,2025-11-05,SoundWave DAW,Kreativ,Datenwiederherstellung,Mittel,Telefon,Gelöst,Süd,3.85,20.7,4
+T-5750,2025-11-05,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,3.27,29.5,4
+T-5749,2025-11-05,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,Telefon,Gelöst,Nord,1.37,3.9,4
+T-5748,2025-11-04,DataLens Analytics,Business,Fehler / Bug,Mittel,Chat,Gelöst,West,0.62,24.9,3
+T-5747,2025-11-04,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,West,0.64,10.1,4
+T-5746,2025-11-03,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,Telefon,Gelöst,Schweiz,3.15,10.3,3
+T-5745,2025-11-03,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Österreich,0.96,8.3,4
+T-5744,2025-11-02,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,West,1.69,30.7,2
+T-5743,2025-11-02,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,West,3.21,24.8,4
+T-5742,2025-11-01,DataLens Analytics,Business,Installation,Mittel,E-Mail,Gelöst,Süd,2.06,15.6,5
+T-5741,2025-11-01,DataLens Analytics,Business,Feature-Wunsch,Mittel,Telefon,Gelöst,Nord,3.56,8.0,2
+T-5740,2025-11-01,CloudVault Backup,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Süd,3.98,16.8,4
+T-5739,2025-10-31,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Süd,1.52,9.2,5
+T-5738,2025-10-31,ShieldGuard Antivirus,Sicherheit,Installation,Kritisch,Chat,Gelöst,Nord,0.81,0.8,5
+T-5737,2025-10-31,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,3.33,12.3,3
+T-5736,2025-10-30,ShieldGuard Antivirus,Sicherheit,Datenwiederherstellung,Kritisch,Chat,Gelöst,Österreich,1.93,4.3,4
+T-5735,2025-10-29,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Chat,Gelöst,West,1.29,15.6,3
+T-5734,2025-10-29,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,1.40,10.6,4
+T-5733,2025-10-29,CodeNest IDE,Entwicklung,Abrechnung,Hoch,Chat,Gelöst,Süd,1.05,1.7,5
+T-5732,2025-10-28,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,Nord,0.35,5.4,4
+T-5731,2025-10-28,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,Telefon,Gelöst,West,0.91,1.9,5
+T-5730,2025-10-28,ShieldGuard Antivirus,Sicherheit,Datenwiederherstellung,Mittel,E-Mail,Gelöst,West,3.71,26.9,4
+T-5729,2025-10-27,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,1.01,14.5,4
+T-5728,2025-10-27,PixelForge Studio,Kreativ,Abrechnung,Mittel,Telefon,Gelöst,West,3.13,9.0,5
+T-5727,2025-10-27,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,1.86,11.8,3
+T-5726,2025-10-27,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,3.08,52.8,3
+T-5725,2025-10-26,TaskPilot Pro,Produktivität,Installation,Kritisch,E-Mail,Gelöst,Ost,1.79,1.8,4
+T-5724,2025-10-25,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Nord,0.57,29.3,4
+T-5723,2025-10-25,PixelForge Studio,Kreativ,Installation,Niedrig,Chat,Gelöst,Schweiz,1.04,25.5,4
+T-5722,2025-10-25,SoundWave DAW,Kreativ,Installation,Mittel,Chat,Gelöst,West,1.07,23.0,5
+T-5721,2025-10-24,SoundWave DAW,Kreativ,Datenwiederherstellung,Hoch,Chat,Gelöst,West,1.57,10.7,5
+T-5720,2025-10-24,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,3.32,13.6,5
+T-5719,2025-10-24,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Süd,0.10,21.7,3
+T-5718,2025-10-24,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Süd,0.57,23.4,4
+T-5717,2025-10-23,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Nord,1.09,30.3,3
+T-5716,2025-10-23,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Österreich,1.15,6.8,4
+T-5715,2025-10-22,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Kritisch,Telefon,Gelöst,Ost,1.84,1.8,5
+T-5714,2025-10-22,CodeNest IDE,Entwicklung,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Süd,3.58,17.0,5
+T-5713,2025-10-21,PixelForge Studio,Kreativ,Feature-Wunsch,Mittel,Chat,Gelöst,Süd,0.69,29.8,4
+T-5712,2025-10-21,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Ost,0.99,16.5,4
+T-5711,2025-10-21,SoundWave DAW,Kreativ,Abrechnung,Mittel,E-Mail,Gelöst,West,3.67,12.3,3
+T-5710,2025-10-20,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,2.61,9.5,4
+T-5709,2025-10-20,CloudVault Backup,Sicherheit,Datenwiederherstellung,Hoch,E-Mail,Gelöst,Schweiz,3.78,8.4,5
+T-5708,2025-10-19,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,0.24,26.1,4
+T-5707,2025-10-17,PixelForge Studio,Kreativ,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Österreich,1.95,28.8,3
+T-5706,2025-10-17,CodeNest IDE,Entwicklung,Feature-Wunsch,Niedrig,Telefon,Gelöst,Österreich,2.21,23.7,5
+T-5705,2025-10-17,OfficeFlow Suite,Produktivität,Installation,Niedrig,Chat,Gelöst,Schweiz,1.23,17.8,3
+T-5704,2025-10-17,DataLens Analytics,Business,Fehler / Bug,Hoch,E-Mail,Gelöst,West,3.46,7.1,2
+T-5703,2025-10-16,TaskPilot Pro,Produktivität,Abrechnung,Niedrig,E-Mail,Gelöst,Süd,0.65,40.8,4
+T-5702,2025-10-16,DataLens Analytics,Business,Feature-Wunsch,Mittel,E-Mail,Gelöst,West,0.13,15.4,4
+T-5701,2025-10-15,CodeNest IDE,Entwicklung,Feature-Wunsch,Hoch,E-Mail,Gelöst,West,3.33,9.3,4
+T-5700,2025-10-15,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Ost,1.48,4.8,5
+T-5699,2025-10-15,CodeNest IDE,Entwicklung,Feature-Wunsch,Mittel,E-Mail,Gelöst,Schweiz,3.36,23.0,4
+T-5698,2025-10-14,DataLens Analytics,Business,Feature-Wunsch,Mittel,Telefon,Gelöst,Süd,2.68,11.4,5
+T-5697,2025-10-14,CodeNest IDE,Entwicklung,Installation,Niedrig,Chat,Gelöst,Ost,0.25,37.7,2
+T-5696,2025-10-14,CloudVault Backup,Sicherheit,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Nord,1.15,24.3,4
+T-5695,2025-10-13,CloudVault Backup,Sicherheit,Datenwiederherstellung,Mittel,Telefon,Gelöst,West,3.71,9.9,4
+T-5694,2025-10-13,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,Nord,1.09,52.7,2
+T-5693,2025-10-13,CloudVault Backup,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Ost,2.02,22.2,3
+T-5692,2025-10-12,OfficeFlow Suite,Produktivität,Installation,Mittel,E-Mail,Gelöst,Nord,2.62,12.6,4
+T-5691,2025-10-12,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,Telefon,Gelöst,Nord,2.55,31.1,3
+T-5690,2025-10-11,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,Chat,Gelöst,Nord,0.64,8.7,3
+T-5689,2025-10-10,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,1.54,9.8,4
+T-5688,2025-10-10,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Österreich,3.86,14.8,4
+T-5687,2025-10-09,DataLens Analytics,Business,Lizenz & Aktivierung,Kritisch,Chat,Gelöst,Österreich,1.79,2.6,4
+T-5686,2025-10-09,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Nord,3.83,5.3,4
+T-5685,2025-10-09,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,Chat,Gelöst,West,0.43,4.3,4
+T-5684,2025-10-09,TaskPilot Pro,Produktivität,Feature-Wunsch,Mittel,Telefon,Gelöst,Österreich,1.66,12.4,4
+T-5683,2025-10-09,OfficeFlow Suite,Produktivität,Installation,Mittel,E-Mail,Gelöst,Schweiz,1.44,16.1,4
+T-5682,2025-10-08,PixelForge Studio,Kreativ,Installation,Niedrig,Telefon,Gelöst,Schweiz,2.14,9.7,4
+T-5681,2025-10-08,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,E-Mail,Gelöst,West,2.62,3.1,4
+T-5680,2025-10-07,CodeNest IDE,Entwicklung,Abrechnung,Niedrig,Chat,Gelöst,West,1.69,45.6,3
+T-5679,2025-10-07,CloudVault Backup,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Süd,0.57,10.5,5
+T-5678,2025-10-06,PixelForge Studio,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,Süd,1.67,1.7,3
+T-5677,2025-10-06,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,3.82,14.2,4
+T-5676,2025-10-04,DataLens Analytics,Business,Abrechnung,Niedrig,E-Mail,Gelöst,Süd,2.59,23.0,4
+T-5675,2025-10-04,DataLens Analytics,Business,Installation,Niedrig,E-Mail,Gelöst,West,3.47,37.0,3
+T-5674,2025-10-03,SoundWave DAW,Kreativ,Abrechnung,Niedrig,Telefon,Gelöst,Österreich,2.70,23.8,5
+T-5673,2025-10-03,PixelForge Studio,Kreativ,Installation,Kritisch,Chat,Gelöst,Nord,0.68,2.4,5
+T-5672,2025-10-02,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,Chat,Gelöst,Österreich,1.40,52.0,2
+T-5671,2025-10-02,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,2.57,12.9,4
+T-5670,2025-10-01,DataLens Analytics,Business,Feature-Wunsch,Niedrig,Chat,Gelöst,Süd,0.81,8.0,5
+T-5669,2025-10-01,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,0.22,9.4,3
+T-5668,2025-10-01,CodeNest IDE,Entwicklung,Feature-Wunsch,Niedrig,Chat,Gelöst,West,0.82,49.2,3
+T-5667,2025-10-01,DataLens Analytics,Business,Installation,Hoch,E-Mail,Gelöst,Schweiz,0.98,7.2,5
+T-5666,2025-10-01,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,0.61,9.0,4
+T-5665,2025-09-30,CodeNest IDE,Entwicklung,Abrechnung,Niedrig,E-Mail,Gelöst,West,2.15,19.9,5
+T-5664,2025-09-30,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,0.62,18.3,5
+T-5663,2025-09-29,SoundWave DAW,Kreativ,Installation,Niedrig,Telefon,Gelöst,Nord,0.51,38.9,3
+T-5662,2025-09-28,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,1.92,35.3,2
+T-5661,2025-09-28,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Süd,1.94,2.0,4
+T-5660,2025-09-27,OfficeFlow Suite,Produktivität,Installation,Mittel,Telefon,Gelöst,West,2.77,18.5,5
+T-5659,2025-09-27,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,Schweiz,2.87,46.9,4
+T-5658,2025-09-27,DataLens Analytics,Business,Fehler / Bug,Niedrig,Chat,Gelöst,Österreich,0.46,32.8,3
+T-5657,2025-09-27,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,1.66,7.2,5
+T-5656,2025-09-25,OfficeFlow Suite,Produktivität,Installation,Kritisch,Chat,Gelöst,West,1.54,2.8,5
+T-5655,2025-09-25,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,2.23,34.9,3
+T-5654,2025-09-25,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,Ost,1.27,21.4,3
+T-5653,2025-09-24,TaskPilot Pro,Produktivität,Installation,Mittel,Chat,Gelöst,Süd,1.51,14.0,3
+T-5652,2025-09-24,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,3.90,26.7,3
+T-5651,2025-09-24,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,Chat,Gelöst,Schweiz,0.19,21.4,3
+T-5650,2025-09-23,OfficeFlow Suite,Produktivität,Installation,Mittel,Chat,Gelöst,Österreich,1.14,7.4,4
+T-5649,2025-09-23,CodeNest IDE,Entwicklung,Datenwiederherstellung,Mittel,Telefon,Gelöst,Ost,3.34,18.4,3
+T-5648,2025-09-23,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,E-Mail,Gelöst,Nord,0.70,13.5,3
+T-5647,2025-09-23,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Ost,1.70,9.0,3
+T-5646,2025-09-23,PixelForge Studio,Kreativ,Datenwiederherstellung,Mittel,Telefon,Gelöst,Schweiz,3.13,19.0,4
+T-5645,2025-09-23,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,3.41,16.8,4
+T-5644,2025-09-22,TaskPilot Pro,Produktivität,Feature-Wunsch,Mittel,Chat,Gelöst,Nord,1.49,15.3,5
+T-5643,2025-09-20,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Schweiz,1.76,49.4,2
+T-5642,2025-09-20,TaskPilot Pro,Produktivität,Installation,Mittel,Chat,Gelöst,Süd,0.17,26.7,4
+T-5641,2025-09-19,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,3.32,18.5,5
+T-5640,2025-09-19,PixelForge Studio,Kreativ,Abrechnung,Mittel,Chat,Gelöst,Schweiz,1.74,27.4,4
+T-5639,2025-09-19,TaskPilot Pro,Produktivität,Installation,Mittel,E-Mail,Gelöst,Nord,1.82,13.4,5
+T-5638,2025-09-18,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,West,2.12,9.2,4
+T-5637,2025-09-18,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Österreich,1.43,27.7,3
+T-5636,2025-09-18,TaskPilot Pro,Produktivität,Installation,Niedrig,E-Mail,Gelöst,Österreich,3.19,44.8,3
+T-5635,2025-09-17,CloudVault Backup,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Ost,2.76,23.8,4
+T-5634,2025-09-17,DataLens Analytics,Business,Datenwiederherstellung,Hoch,E-Mail,Gelöst,Süd,2.07,10.6,4
+T-5633,2025-09-17,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,West,0.92,30.0,3
+T-5632,2025-09-17,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Österreich,1.32,10.6,4
+T-5631,2025-09-16,CloudVault Backup,Sicherheit,Fehler / Bug,Hoch,E-Mail,Gelöst,Süd,1.51,6.6,4
+T-5630,2025-09-16,PixelForge Studio,Kreativ,Datenwiederherstellung,Hoch,Telefon,Gelöst,Ost,3.03,4.5,5
+T-5629,2025-09-16,CloudVault Backup,Sicherheit,Installation,Kritisch,E-Mail,Gelöst,Süd,3.03,3.0,5
+T-5628,2025-09-15,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Süd,3.86,8.0,5
+T-5627,2025-09-15,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Nord,0.40,20.4,4
+T-5626,2025-09-15,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Ost,1.53,4.4,4
+T-5625,2025-09-13,ShieldGuard Antivirus,Sicherheit,Datenwiederherstellung,Mittel,E-Mail,Gelöst,West,1.09,22.2,4
+T-5624,2025-09-13,TaskPilot Pro,Produktivität,Abrechnung,Niedrig,Telefon,Gelöst,Süd,3.88,21.2,4
+T-5623,2025-09-13,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Ost,0.50,10.9,4
+T-5622,2025-09-13,CodeNest IDE,Entwicklung,Fehler / Bug,Kritisch,E-Mail,Gelöst,Süd,2.41,2.4,4
+T-5621,2025-09-13,TaskPilot Pro,Produktivität,Datenwiederherstellung,Mittel,Chat,Gelöst,West,1.69,15.7,2
+T-5620,2025-09-12,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,West,0.71,11.0,3
+T-5619,2025-09-12,OfficeFlow Suite,Produktivität,Installation,Hoch,Chat,Gelöst,Ost,0.56,4.6,4
+T-5618,2025-09-12,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Chat,Gelöst,Österreich,0.52,6.2,3
+T-5617,2025-09-12,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Österreich,2.20,19.4,3
+T-5616,2025-09-11,DataLens Analytics,Business,Fehler / Bug,Hoch,E-Mail,Gelöst,Süd,0.32,4.0,5
+T-5615,2025-09-11,CodeNest IDE,Entwicklung,Installation,Niedrig,Chat,Gelöst,Süd,1.52,55.2,2
+T-5614,2025-09-11,DataLens Analytics,Business,Lizenz & Aktivierung,Hoch,Chat,Gelöst,West,1.54,2.5,5
+T-5613,2025-09-11,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Kritisch,E-Mail,Gelöst,Ost,0.86,4.0,5
+T-5612,2025-09-10,DataLens Analytics,Business,Installation,Mittel,E-Mail,Gelöst,Ost,0.24,25.0,3
+T-5611,2025-09-10,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Schweiz,0.79,18.0,3
+T-5610,2025-09-09,ShieldGuard Antivirus,Sicherheit,Abrechnung,Mittel,E-Mail,Gelöst,Nord,3.63,16.7,4
+T-5609,2025-09-09,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,3.73,38.1,2
+T-5608,2025-09-08,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,West,2.31,16.0,3
+T-5607,2025-09-08,OfficeFlow Suite,Produktivität,Installation,Mittel,E-Mail,Gelöst,West,3.43,7.4,4
+T-5606,2025-09-08,CloudVault Backup,Sicherheit,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Süd,0.31,27.8,3
+T-5605,2025-09-08,CodeNest IDE,Entwicklung,Feature-Wunsch,Mittel,Chat,Gelöst,Österreich,0.27,5.9,3
+T-5604,2025-09-07,OfficeFlow Suite,Produktivität,Abrechnung,Niedrig,Chat,Gelöst,Ost,1.90,51.6,3
+T-5603,2025-09-06,SoundWave DAW,Kreativ,Fehler / Bug,Mittel,E-Mail,Gelöst,West,3.37,14.2,4
+T-5602,2025-09-06,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,3.07,27.5,2
+T-5601,2025-09-05,CloudVault Backup,Sicherheit,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,West,2.13,8.0,3
+T-5600,2025-09-05,SoundWave DAW,Kreativ,Feature-Wunsch,Hoch,Telefon,Gelöst,West,2.93,4.2,4
+T-5599,2025-09-04,PixelForge Studio,Kreativ,Datenwiederherstellung,Hoch,E-Mail,Gelöst,Süd,1.58,3.4,4
+T-5598,2025-09-04,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Ost,1.40,6.7,5
+T-5597,2025-09-04,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,0.40,45.1,1
+T-5596,2025-09-04,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,1.79,40.7,3
+T-5595,2025-09-03,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,0.92,4.4,4
+T-5594,2025-09-03,SoundWave DAW,Kreativ,Datenwiederherstellung,Kritisch,Chat,Gelöst,Süd,0.20,1.2,3
+T-5593,2025-09-03,TaskPilot Pro,Produktivität,Datenwiederherstellung,Hoch,Chat,Gelöst,Süd,0.56,3.3,4
+T-5592,2025-09-03,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,2.67,19.2,3
+T-5591,2025-09-02,OfficeFlow Suite,Produktivität,Installation,Mittel,Telefon,Gelöst,Süd,2.96,3.7,4
+T-5590,2025-09-02,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Ost,1.46,45.4,4
+T-5589,2025-09-02,ShieldGuard Antivirus,Sicherheit,Abrechnung,Niedrig,Telefon,Gelöst,Nord,1.60,41.9,3
+T-5588,2025-09-01,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,Chat,Gelöst,West,1.47,53.0,2
+T-5587,2025-09-01,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,2.63,8.0,3
+T-5586,2025-09-01,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,Telefon,Gelöst,Ost,1.91,13.7,5
+T-5585,2025-09-01,SoundWave DAW,Kreativ,Installation,Niedrig,E-Mail,Gelöst,West,0.27,9.0,5
+T-5584,2025-08-30,PixelForge Studio,Kreativ,Abrechnung,Niedrig,E-Mail,Gelöst,Süd,2.50,32.8,4
+T-5583,2025-08-30,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,E-Mail,Gelöst,Schweiz,1.84,57.0,1
+T-5582,2025-08-29,SoundWave DAW,Kreativ,Abrechnung,Niedrig,Chat,Gelöst,West,1.71,22.2,4
+T-5581,2025-08-29,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,3.23,8.2,4
+T-5580,2025-08-28,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Schweiz,3.93,42.1,2
+T-5579,2025-08-28,DataLens Analytics,Business,Installation,Mittel,E-Mail,Gelöst,Österreich,1.62,26.6,3
+T-5578,2025-08-28,ShieldGuard Antivirus,Sicherheit,Datenwiederherstellung,Mittel,Chat,Gelöst,Nord,1.34,16.1,5
+T-5577,2025-08-27,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,2.98,24.9,3
+T-5576,2025-08-27,TaskPilot Pro,Produktivität,Installation,Mittel,Telefon,Gelöst,Österreich,3.51,17.6,4
+T-5575,2025-08-26,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,2.62,26.7,3
+T-5574,2025-08-26,DataLens Analytics,Business,Fehler / Bug,Niedrig,Chat,Gelöst,West,1.29,35.9,2
+T-5573,2025-08-26,PixelForge Studio,Kreativ,Installation,Mittel,Telefon,Gelöst,Nord,1.30,6.9,4
+T-5572,2025-08-26,DataLens Analytics,Business,Fehler / Bug,Hoch,Telefon,Gelöst,Österreich,2.79,5.9,4
+T-5571,2025-08-25,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,E-Mail,Gelöst,Süd,2.63,11.1,4
+T-5570,2025-08-25,DataLens Analytics,Business,Fehler / Bug,Niedrig,E-Mail,Gelöst,Österreich,0.32,21.3,4
+T-5569,2025-08-24,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,Telefon,Gelöst,Ost,0.99,6.8,4
+T-5568,2025-08-23,DataLens Analytics,Business,Installation,Hoch,Chat,Gelöst,Nord,1.20,4.5,5
+T-5567,2025-08-22,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,0.59,7.7,4
+T-5566,2025-08-22,TaskPilot Pro,Produktivität,Abrechnung,Hoch,E-Mail,Gelöst,West,3.94,7.6,4
+T-5565,2025-08-21,CloudVault Backup,Sicherheit,Abrechnung,Hoch,Telefon,Gelöst,Süd,2.80,2.8,5
+T-5564,2025-08-20,CodeNest IDE,Entwicklung,Datenwiederherstellung,Hoch,Telefon,Gelöst,Schweiz,2.18,2.2,4
+T-5563,2025-08-20,SoundWave DAW,Kreativ,Fehler / Bug,Kritisch,Telefon,Gelöst,Österreich,2.69,2.7,5
+T-5562,2025-08-20,DataLens Analytics,Business,Fehler / Bug,Mittel,E-Mail,Gelöst,West,3.90,25.1,3
+T-5561,2025-08-19,OfficeFlow Suite,Produktivität,Installation,Hoch,E-Mail,Gelöst,West,2.67,11.1,4
+T-5560,2025-08-19,TaskPilot Pro,Produktivität,Feature-Wunsch,Niedrig,Telefon,Gelöst,Schweiz,3.16,26.1,3
+T-5559,2025-08-19,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,Chat,Gelöst,Ost,0.17,29.2,2
+T-5558,2025-08-19,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Schweiz,3.93,23.6,4
+T-5557,2025-08-18,SoundWave DAW,Kreativ,Feature-Wunsch,Kritisch,E-Mail,Gelöst,Süd,2.72,4.4,5
+T-5556,2025-08-17,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,0.86,9.3,4
+T-5555,2025-08-16,DataLens Analytics,Business,Installation,Niedrig,E-Mail,Gelöst,Nord,1.15,9.1,4
+T-5554,2025-08-15,TaskPilot Pro,Produktivität,Installation,Mittel,Chat,Gelöst,Nord,0.18,24.6,2
+T-5553,2025-08-15,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,2.32,28.1,4
+T-5552,2025-08-14,TaskPilot Pro,Produktivität,Installation,Mittel,E-Mail,Gelöst,Schweiz,1.89,22.5,2
+T-5551,2025-08-13,OfficeFlow Suite,Produktivität,Installation,Mittel,Chat,Gelöst,Nord,1.62,12.3,4
+T-5550,2025-08-13,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Österreich,3.55,6.9,5
+T-5549,2025-08-13,CodeNest IDE,Entwicklung,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Süd,2.41,13.4,3
+T-5548,2025-08-12,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,West,0.39,6.1,5
+T-5547,2025-08-12,PixelForge Studio,Kreativ,Installation,Niedrig,E-Mail,Gelöst,Ost,0.22,40.9,3
+T-5546,2025-08-12,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,Ost,1.29,13.7,3
+T-5545,2025-08-11,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,0.22,9.3,4
+T-5544,2025-08-11,DataLens Analytics,Business,Fehler / Bug,Hoch,Chat,Gelöst,Nord,0.81,7.8,3
+T-5543,2025-08-10,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,3.72,44.5,3
+T-5542,2025-08-09,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,Nord,2.50,22.0,4
+T-5541,2025-08-09,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,Nord,1.67,11.7,3
+T-5540,2025-08-09,SoundWave DAW,Kreativ,Datenwiederherstellung,Niedrig,Chat,Gelöst,Süd,1.05,43.5,3
+T-5539,2025-08-08,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,E-Mail,Gelöst,Nord,1.09,29.1,3
+T-5538,2025-08-08,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,0.63,21.9,3
+T-5537,2025-08-07,SoundWave DAW,Kreativ,Datenwiederherstellung,Niedrig,Chat,Gelöst,West,1.68,22.1,4
+T-5536,2025-08-07,TaskPilot Pro,Produktivität,Installation,Niedrig,Telefon,Gelöst,West,0.57,43.2,2
+T-5535,2025-08-06,OfficeFlow Suite,Produktivität,Fehler / Bug,Kritisch,E-Mail,Gelöst,West,1.35,4.0,3
+T-5534,2025-08-06,CloudVault Backup,Sicherheit,Installation,Kritisch,Chat,Gelöst,Ost,0.30,3.7,5
+T-5533,2025-08-05,DataLens Analytics,Business,Fehler / Bug,Mittel,E-Mail,Gelöst,Ost,0.13,21.7,2
+T-5532,2025-08-04,PixelForge Studio,Kreativ,Installation,Mittel,Chat,Gelöst,Nord,0.86,5.1,4
+T-5531,2025-08-04,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,1.29,29.2,5
+T-5530,2025-08-04,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,Süd,1.06,19.5,3
+T-5529,2025-08-04,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,Chat,Gelöst,Ost,0.72,29.2,3
+T-5528,2025-08-04,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,0.07,39.1,2
+T-5527,2025-08-03,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,Chat,Gelöst,Ost,0.87,11.5,3
+T-5526,2025-08-02,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,Telefon,Gelöst,West,0.72,17.1,3
+T-5525,2025-08-02,DataLens Analytics,Business,Fehler / Bug,Mittel,Telefon,Gelöst,Nord,2.34,14.3,3
+T-5524,2025-08-02,PixelForge Studio,Kreativ,Installation,Mittel,Chat,Gelöst,West,0.42,26.0,4
+T-5523,2025-08-02,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Schweiz,1.07,26.5,4
+T-5522,2025-08-02,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,West,3.21,7.7,3
+T-5521,2025-08-01,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,0.85,5.1,5
+T-5520,2025-08-01,CloudVault Backup,Sicherheit,Abrechnung,Mittel,E-Mail,Gelöst,West,1.91,24.4,3
+T-5519,2025-08-01,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,1.58,47.6,2
+T-5518,2025-07-31,ShieldGuard Antivirus,Sicherheit,Abrechnung,Niedrig,Chat,Gelöst,West,1.47,8.3,4
+T-5517,2025-07-31,CodeNest IDE,Entwicklung,Installation,Niedrig,Telefon,Gelöst,Ost,3.27,14.1,3
+T-5516,2025-07-31,TaskPilot Pro,Produktivität,Datenwiederherstellung,Mittel,Chat,Gelöst,Ost,0.52,20.1,5
+T-5515,2025-07-30,CloudVault Backup,Sicherheit,Abrechnung,Mittel,Chat,Gelöst,Süd,0.79,20.2,5
+T-5514,2025-07-30,PixelForge Studio,Kreativ,Fehler / Bug,Kritisch,Chat,Gelöst,Süd,1.59,3.2,4
+T-5513,2025-07-30,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Ost,0.88,28.0,3
+T-5512,2025-07-30,PixelForge Studio,Kreativ,Installation,Hoch,Chat,Gelöst,Schweiz,0.66,3.0,3
+T-5511,2025-07-29,CodeNest IDE,Entwicklung,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Nord,1.81,26.4,3
+T-5510,2025-07-29,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,0.40,5.5,5
+T-5509,2025-07-29,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Schweiz,2.33,11.1,5
+T-5508,2025-07-28,DataLens Analytics,Business,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Schweiz,2.36,13.4,4
+T-5507,2025-07-28,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,0.11,14.6,5
+T-5506,2025-07-28,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,West,0.57,34.7,2
+T-5505,2025-07-27,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,2.26,49.1,3
+T-5504,2025-07-27,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Österreich,3.38,15.3,4
+T-5503,2025-07-26,DataLens Analytics,Business,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,0.68,9.3,4
+T-5502,2025-07-25,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,Telefon,Gelöst,West,1.38,5.4,5
+T-5501,2025-07-25,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Ost,2.77,17.7,4
+T-5500,2025-07-25,TaskPilot Pro,Produktivität,Datenwiederherstellung,Mittel,Telefon,Gelöst,West,2.65,4.4,4
+T-5499,2025-07-24,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,Chat,Gelöst,Schweiz,1.77,21.4,4
+T-5498,2025-07-24,TaskPilot Pro,Produktivität,Installation,Mittel,Chat,Gelöst,Nord,1.02,30.4,4
+T-5497,2025-07-24,TaskPilot Pro,Produktivität,Abrechnung,Niedrig,E-Mail,Gelöst,Österreich,3.27,8.4,4
+T-5496,2025-07-24,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Österreich,3.85,57.4,2
+T-5495,2025-07-24,DataLens Analytics,Business,Abrechnung,Mittel,E-Mail,Gelöst,West,3.93,28.6,4
+T-5494,2025-07-23,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Telefon,Gelöst,West,2.63,12.8,5
+T-5493,2025-07-23,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,3.79,36.3,3
+T-5492,2025-07-23,OfficeFlow Suite,Produktivität,Installation,Hoch,E-Mail,Gelöst,Nord,0.66,10.5,4
+T-5491,2025-07-22,TaskPilot Pro,Produktivität,Installation,Mittel,Telefon,Gelöst,Nord,3.51,23.1,3
+T-5490,2025-07-22,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Nord,1.58,30.6,4
+T-5489,2025-07-22,OfficeFlow Suite,Produktivität,Installation,Niedrig,Chat,Gelöst,Süd,0.77,45.0,2
+T-5488,2025-07-21,CloudVault Backup,Sicherheit,Abrechnung,Hoch,Chat,Gelöst,Österreich,1.59,3.2,3
+T-5487,2025-07-21,CodeNest IDE,Entwicklung,Installation,Hoch,E-Mail,Gelöst,West,0.60,5.8,5
+T-5486,2025-07-21,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Österreich,1.09,53.2,2
+T-5485,2025-07-20,CloudVault Backup,Sicherheit,Datenwiederherstellung,Hoch,E-Mail,Gelöst,Süd,3.10,7.0,4
+T-5484,2025-07-19,OfficeFlow Suite,Produktivität,Installation,Niedrig,Telefon,Gelöst,Schweiz,0.87,34.9,3
+T-5483,2025-07-19,PixelForge Studio,Kreativ,Abrechnung,Niedrig,Telefon,Gelöst,West,0.14,16.1,4
+T-5482,2025-07-19,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,E-Mail,Gelöst,Österreich,2.93,16.1,4
+T-5481,2025-07-18,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,Telefon,Gelöst,West,1.53,5.5,5
+T-5480,2025-07-18,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Telefon,Gelöst,Ost,3.85,10.4,5
+T-5479,2025-07-18,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,3.16,5.6,4
+T-5478,2025-07-17,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,3.73,30.1,3
+T-5477,2025-07-17,SoundWave DAW,Kreativ,Feature-Wunsch,Hoch,E-Mail,Gelöst,Süd,2.20,5.6,5
+T-5476,2025-07-17,PixelForge Studio,Kreativ,Fehler / Bug,Kritisch,E-Mail,Gelöst,West,1.94,1.9,4
+T-5475,2025-07-16,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Ost,1.72,14.5,3
+T-5474,2025-07-16,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Hoch,Chat,Gelöst,West,1.28,6.7,5
+T-5473,2025-07-16,SoundWave DAW,Kreativ,Datenwiederherstellung,Hoch,E-Mail,Gelöst,Ost,3.94,9.2,5
+T-5472,2025-07-16,TaskPilot Pro,Produktivität,Feature-Wunsch,Mittel,Chat,Gelöst,Ost,0.83,19.6,4
+T-5471,2025-07-15,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,West,1.54,11.1,5
+T-5470,2025-07-15,TaskPilot Pro,Produktivität,Abrechnung,Hoch,E-Mail,Gelöst,West,2.04,4.3,5
+T-5469,2025-07-14,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,West,3.01,5.9,4
+T-5468,2025-07-14,SoundWave DAW,Kreativ,Feature-Wunsch,Hoch,E-Mail,Gelöst,Nord,1.94,3.2,5
+T-5467,2025-07-14,PixelForge Studio,Kreativ,Feature-Wunsch,Hoch,Telefon,Gelöst,Nord,1.80,8.8,3
+T-5466,2025-07-12,SoundWave DAW,Kreativ,Datenwiederherstellung,Hoch,Telefon,Gelöst,Schweiz,0.33,6.1,3
+T-5465,2025-07-11,DataLens Analytics,Business,Installation,Niedrig,E-Mail,Gelöst,Schweiz,3.01,54.4,2
+T-5464,2025-07-10,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,1.94,12.0,5
+T-5463,2025-07-10,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,Chat,Gelöst,Nord,0.66,11.2,5
+T-5462,2025-07-10,OfficeFlow Suite,Produktivität,Feature-Wunsch,Niedrig,Chat,Gelöst,Nord,0.08,54.5,3
+T-5461,2025-07-10,DataLens Analytics,Business,Installation,Mittel,Telefon,Gelöst,West,3.22,15.0,4
+T-5460,2025-07-10,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Nord,1.33,50.1,3
+T-5459,2025-07-09,CloudVault Backup,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Schweiz,0.50,9.5,5
+T-5458,2025-07-09,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,Telefon,Gelöst,West,3.63,17.6,3
+T-5457,2025-07-09,DataLens Analytics,Business,Fehler / Bug,Mittel,E-Mail,Gelöst,Österreich,3.51,10.6,4
+T-5456,2025-07-08,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Süd,0.92,2.5,5
+T-5455,2025-07-07,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Süd,2.22,2.2,5
+T-5454,2025-07-07,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,2.31,44.6,4
+T-5453,2025-07-07,ShieldGuard Antivirus,Sicherheit,Abrechnung,Niedrig,Telefon,Gelöst,West,3.00,17.1,5
+T-5452,2025-07-06,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Österreich,2.85,31.1,3
+T-5451,2025-07-06,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,West,2.08,21.0,5
+T-5450,2025-07-04,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,1.20,23.9,3
+T-5449,2025-07-04,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,2.84,27.7,3
+T-5448,2025-07-04,CloudVault Backup,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Süd,3.38,10.6,4
+T-5447,2025-07-03,SoundWave DAW,Kreativ,Abrechnung,Niedrig,Telefon,Gelöst,Österreich,1.85,13.1,4
+T-5446,2025-07-03,DataLens Analytics,Business,Feature-Wunsch,Mittel,E-Mail,Gelöst,West,2.55,11.1,4
+T-5445,2025-07-03,SoundWave DAW,Kreativ,Installation,Mittel,Chat,Gelöst,Ost,1.73,14.3,5
+T-5444,2025-07-02,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Kritisch,Telefon,Gelöst,Süd,2.62,2.7,5
+T-5443,2025-07-02,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Kritisch,Chat,Gelöst,Ost,0.80,0.8,5
+T-5442,2025-07-02,CodeNest IDE,Entwicklung,Installation,Niedrig,Chat,Gelöst,Süd,0.23,39.3,3
+T-5441,2025-07-01,TaskPilot Pro,Produktivität,Feature-Wunsch,Mittel,E-Mail,Gelöst,Süd,2.33,23.6,4
+T-5440,2025-07-01,CloudVault Backup,Sicherheit,Feature-Wunsch,Niedrig,Telefon,Gelöst,Ost,2.82,30.4,3
+T-5439,2025-06-30,TaskPilot Pro,Produktivität,Abrechnung,Hoch,Chat,Gelöst,Österreich,0.50,3.1,5
+T-5438,2025-06-30,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,1.07,10.6,4
+T-5437,2025-06-29,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,West,0.24,26.1,3
+T-5436,2025-06-28,CodeNest IDE,Entwicklung,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Ost,0.85,7.5,3
+T-5435,2025-06-28,OfficeFlow Suite,Produktivität,Abrechnung,Mittel,E-Mail,Gelöst,Süd,1.10,18.1,4
+T-5434,2025-06-28,ShieldGuard Antivirus,Sicherheit,Abrechnung,Kritisch,E-Mail,Gelöst,West,0.32,2.2,5
+T-5433,2025-06-27,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,Chat,Gelöst,Süd,1.76,16.5,3
+T-5432,2025-06-27,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,E-Mail,Gelöst,Süd,0.19,10.8,5
+T-5431,2025-06-27,TaskPilot Pro,Produktivität,Installation,Mittel,E-Mail,Gelöst,Nord,2.27,18.5,4
+T-5430,2025-06-27,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,0.61,31.6,2
+T-5429,2025-06-26,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,3.93,22.4,4
+T-5428,2025-06-25,DataLens Analytics,Business,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Österreich,1.62,24.8,3
+T-5427,2025-06-25,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,0.94,60.0,2
+T-5426,2025-06-24,CodeNest IDE,Entwicklung,Installation,Mittel,E-Mail,Gelöst,Österreich,0.24,21.6,5
+T-5425,2025-06-23,CodeNest IDE,Entwicklung,Installation,Hoch,Telefon,Gelöst,Nord,3.71,4.9,4
+T-5424,2025-06-23,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,Chat,Gelöst,Österreich,0.99,28.2,3
+T-5423,2025-06-23,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Chat,Gelöst,Österreich,0.46,24.8,3
+T-5422,2025-06-21,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,2.17,38.5,3
+T-5421,2025-06-21,TaskPilot Pro,Produktivität,Installation,Niedrig,E-Mail,Gelöst,Süd,1.58,27.3,4
+T-5420,2025-06-21,CloudVault Backup,Sicherheit,Feature-Wunsch,Mittel,E-Mail,Gelöst,Ost,3.81,16.5,3
+T-5419,2025-06-20,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,3.43,53.0,2
+T-5418,2025-06-20,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,West,1.09,12.0,3
+T-5417,2025-06-19,OfficeFlow Suite,Produktivität,Installation,Mittel,Chat,Gelöst,West,1.03,27.9,4
+T-5416,2025-06-18,CodeNest IDE,Entwicklung,Installation,Mittel,E-Mail,Gelöst,Süd,3.47,28.1,4
+T-5415,2025-06-18,TaskPilot Pro,Produktivität,Datenwiederherstellung,Niedrig,Telefon,Gelöst,Schweiz,3.69,42.1,3
+T-5414,2025-06-17,SoundWave DAW,Kreativ,Abrechnung,Mittel,Chat,Gelöst,West,1.57,30.5,2
+T-5413,2025-06-16,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Chat,Gelöst,West,1.73,28.6,4
+T-5412,2025-06-16,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Kritisch,Chat,Gelöst,Ost,0.40,4.6,5
+T-5411,2025-06-16,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,1.24,27.9,3
+T-5410,2025-06-16,CodeNest IDE,Entwicklung,Installation,Kritisch,E-Mail,Gelöst,Nord,2.83,4.3,3
+T-5409,2025-06-15,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,Telefon,Gelöst,Österreich,2.68,8.9,3
+T-5408,2025-06-15,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,3.13,23.5,4
+T-5407,2025-06-15,CodeNest IDE,Entwicklung,Abrechnung,Mittel,Chat,Gelöst,Nord,1.14,14.8,5
+T-5406,2025-06-14,CodeNest IDE,Entwicklung,Installation,Niedrig,Chat,Gelöst,Schweiz,0.20,25.7,4
+T-5405,2025-06-13,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Süd,0.60,3.1,4
+T-5404,2025-06-13,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Nord,0.91,10.3,4
+T-5403,2025-06-13,PixelForge Studio,Kreativ,Datenwiederherstellung,Niedrig,Telefon,Gelöst,Süd,1.24,7.7,4
+T-5402,2025-06-13,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,Süd,0.90,28.0,3
+T-5401,2025-06-12,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Nord,1.28,4.0,4
+T-5400,2025-06-11,CloudVault Backup,Sicherheit,Datenwiederherstellung,Niedrig,Telefon,Gelöst,West,3.22,8.1,4
+T-5399,2025-06-11,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Süd,2.79,20.8,4
+T-5398,2025-06-11,DataLens Analytics,Business,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,0.66,22.1,3
+T-5397,2025-06-11,OfficeFlow Suite,Produktivität,Datenwiederherstellung,Mittel,E-Mail,Gelöst,West,3.81,16.6,4
+T-5396,2025-06-10,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,Österreich,2.46,10.1,4
+T-5395,2025-06-10,CloudVault Backup,Sicherheit,Installation,Hoch,Chat,Gelöst,Nord,1.94,8.2,3
+T-5394,2025-06-09,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,0.57,27.1,4
+T-5393,2025-06-09,CloudVault Backup,Sicherheit,Installation,Hoch,Telefon,Gelöst,Süd,1.72,1.7,5
+T-5392,2025-06-08,CloudVault Backup,Sicherheit,Abrechnung,Mittel,Telefon,Gelöst,Nord,2.80,12.8,4
+T-5391,2025-06-07,CodeNest IDE,Entwicklung,Installation,Mittel,E-Mail,Gelöst,Schweiz,0.16,5.9,4
+T-5390,2025-06-07,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,2.33,17.5,4
+T-5389,2025-06-06,CodeNest IDE,Entwicklung,Datenwiederherstellung,Niedrig,Chat,Gelöst,Nord,0.27,9.7,4
+T-5388,2025-06-06,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Nord,1.78,9.0,4
+T-5387,2025-06-05,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,2.02,44.2,4
+T-5386,2025-06-05,TaskPilot Pro,Produktivität,Installation,Niedrig,E-Mail,Gelöst,Süd,3.25,48.9,4
+T-5385,2025-06-04,OfficeFlow Suite,Produktivität,Installation,Hoch,E-Mail,Gelöst,West,3.85,6.7,5
+T-5384,2025-06-04,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,Chat,Gelöst,Süd,1.06,9.5,2
+T-5383,2025-06-04,DataLens Analytics,Business,Feature-Wunsch,Niedrig,Telefon,Gelöst,Nord,2.25,26.7,4
+T-5382,2025-06-03,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,3.94,24.6,2
+T-5381,2025-06-03,TaskPilot Pro,Produktivität,Feature-Wunsch,Hoch,Chat,Gelöst,West,1.60,2.7,5
+T-5380,2025-06-03,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,Chat,Gelöst,Süd,0.92,26.2,3
+T-5379,2025-06-03,CodeNest IDE,Entwicklung,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Nord,2.54,14.9,4
+T-5378,2025-06-03,ShieldGuard Antivirus,Sicherheit,Installation,Kritisch,E-Mail,Gelöst,Nord,1.57,4.3,4
+T-5377,2025-06-02,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,3.84,36.1,2
+T-5376,2025-06-02,TaskPilot Pro,Produktivität,Feature-Wunsch,Hoch,Chat,Gelöst,Ost,1.53,11.6,4
+T-5375,2025-06-01,CodeNest IDE,Entwicklung,Installation,Hoch,E-Mail,Gelöst,Nord,0.76,4.1,4
+T-5374,2025-06-01,DataLens Analytics,Business,Fehler / Bug,Niedrig,Telefon,Gelöst,Ost,1.22,17.3,2
+T-5373,2025-05-31,PixelForge Studio,Kreativ,Installation,Mittel,Chat,Gelöst,Nord,0.98,11.2,4
+T-5372,2025-05-31,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Chat,Gelöst,Nord,0.30,29.9,2
+T-5371,2025-05-31,CloudVault Backup,Sicherheit,Abrechnung,Mittel,E-Mail,Gelöst,Süd,1.90,12.8,4
+T-5370,2025-05-30,DataLens Analytics,Business,Feature-Wunsch,Hoch,E-Mail,Gelöst,West,2.98,9.8,4
+T-5369,2025-05-30,CodeNest IDE,Entwicklung,Feature-Wunsch,Niedrig,Chat,Gelöst,Süd,1.70,43.4,3
+T-5368,2025-05-29,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,1.88,22.8,4
+T-5367,2025-05-29,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,Nord,2.48,33.1,3
+T-5366,2025-05-28,CodeNest IDE,Entwicklung,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Süd,0.66,17.6,3
+T-5365,2025-05-28,PixelForge Studio,Kreativ,Feature-Wunsch,Kritisch,Telefon,Gelöst,West,0.78,0.9,5
+T-5364,2025-05-28,DataLens Analytics,Business,Installation,Kritisch,E-Mail,Gelöst,Ost,2.42,2.4,4
+T-5363,2025-05-27,OfficeFlow Suite,Produktivität,Installation,Mittel,E-Mail,Gelöst,Ost,2.26,30.9,3
+T-5362,2025-05-27,CodeNest IDE,Entwicklung,Datenwiederherstellung,Kritisch,Chat,Gelöst,Süd,0.93,0.9,5
+T-5361,2025-05-27,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,Telefon,Gelöst,Österreich,2.62,7.5,4
+T-5360,2025-05-27,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,Österreich,2.43,10.0,3
+T-5359,2025-05-26,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,1.65,8.8,3
+T-5358,2025-05-26,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,West,1.48,5.1,4
+T-5357,2025-05-26,CloudVault Backup,Sicherheit,Installation,Mittel,Chat,Gelöst,Ost,1.14,22.0,4
+T-5356,2025-05-26,OfficeFlow Suite,Produktivität,Installation,Hoch,Chat,Gelöst,West,0.06,10.1,4
+T-5355,2025-05-25,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,Chat,Gelöst,Schweiz,0.35,2.7,3
+T-5354,2025-05-25,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,1.55,24.3,3
+T-5353,2025-05-24,CodeNest IDE,Entwicklung,Abrechnung,Mittel,Telefon,Gelöst,Süd,2.81,9.2,3
+T-5352,2025-05-24,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Niedrig,Chat,Gelöst,Süd,0.93,31.1,4
+T-5351,2025-05-24,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Schweiz,2.77,2.8,4
+T-5350,2025-05-23,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,West,4.00,25.2,2
+T-5349,2025-05-23,PixelForge Studio,Kreativ,Installation,Hoch,E-Mail,Gelöst,Süd,1.33,6.3,5
+T-5348,2025-05-23,PixelForge Studio,Kreativ,Feature-Wunsch,Mittel,E-Mail,Gelöst,Süd,3.04,6.3,4
+T-5347,2025-05-23,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,West,2.84,43.7,3
+T-5346,2025-05-22,CodeNest IDE,Entwicklung,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Süd,3.21,61.1,2
+T-5345,2025-05-22,CloudVault Backup,Sicherheit,Feature-Wunsch,Mittel,Telefon,Gelöst,West,3.65,6.4,4
+T-5344,2025-05-22,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Österreich,0.58,23.2,4
+T-5343,2025-05-22,TaskPilot Pro,Produktivität,Feature-Wunsch,Mittel,Telefon,Gelöst,Süd,0.39,21.4,5
+T-5342,2025-05-22,CodeNest IDE,Entwicklung,Installation,Hoch,Chat,Gelöst,Ost,1.57,9.5,4
+T-5341,2025-05-21,CodeNest IDE,Entwicklung,Installation,Hoch,Telefon,Gelöst,Nord,1.75,5.0,3
+T-5340,2025-05-21,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Telefon,Gelöst,Österreich,2.14,17.5,4
+T-5339,2025-05-21,TaskPilot Pro,Produktivität,Abrechnung,Hoch,E-Mail,Gelöst,Österreich,0.90,11.3,3
+T-5338,2025-05-20,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Österreich,1.09,27.1,4
+T-5337,2025-05-20,DataLens Analytics,Business,Feature-Wunsch,Niedrig,Chat,Gelöst,Süd,1.38,57.4,2
+T-5336,2025-05-20,DataLens Analytics,Business,Feature-Wunsch,Kritisch,E-Mail,Gelöst,Ost,0.39,1.0,4
+T-5335,2025-05-20,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,West,2.84,16.7,5
+T-5334,2025-05-19,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,West,1.07,28.4,3
+T-5333,2025-05-18,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,Schweiz,2.16,14.9,3
+T-5332,2025-05-17,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,Österreich,2.88,16.4,5
+T-5331,2025-05-17,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,E-Mail,Gelöst,Süd,1.82,17.3,4
+T-5330,2025-05-17,CodeNest IDE,Entwicklung,Fehler / Bug,Kritisch,Telefon,Gelöst,Nord,1.78,1.8,5
+T-5329,2025-05-16,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,1.03,27.2,4
+T-5328,2025-05-16,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,Telefon,Gelöst,Nord,2.59,4.6,3
+T-5327,2025-05-15,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,1.51,26.1,3
+T-5326,2025-05-15,DataLens Analytics,Business,Installation,Niedrig,Chat,Gelöst,Österreich,0.29,45.2,3
+T-5325,2025-05-15,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Schweiz,1.24,11.7,4
+T-5324,2025-05-14,SoundWave DAW,Kreativ,Installation,Hoch,E-Mail,Gelöst,Nord,2.31,3.5,5
+T-5323,2025-05-14,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Schweiz,3.96,33.4,4
+T-5322,2025-05-14,DataLens Analytics,Business,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,1.74,51.4,2
+T-5321,2025-05-14,TaskPilot Pro,Produktivität,Installation,Hoch,E-Mail,Gelöst,Ost,3.20,11.0,4
+T-5320,2025-05-13,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,2.05,29.4,3
+T-5319,2025-05-13,DataLens Analytics,Business,Abrechnung,Niedrig,Telefon,Gelöst,Österreich,0.17,20.7,3
+T-5318,2025-05-12,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,Telefon,Gelöst,Süd,1.77,5.9,4
+T-5317,2025-05-12,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Süd,0.75,50.4,4
+T-5316,2025-05-11,PixelForge Studio,Kreativ,Installation,Mittel,Telefon,Gelöst,Österreich,2.77,8.7,4
+T-5315,2025-05-11,SoundWave DAW,Kreativ,Installation,Mittel,Telefon,Gelöst,Ost,0.78,7.1,3
+T-5314,2025-05-10,SoundWave DAW,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,Nord,0.99,16.5,4
+T-5313,2025-05-09,OfficeFlow Suite,Produktivität,Fehler / Bug,Hoch,Chat,Gelöst,West,1.01,8.4,5
+T-5312,2025-05-09,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,3.66,12.5,4
+T-5311,2025-05-09,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Schweiz,1.87,32.6,4
+T-5310,2025-05-08,CloudVault Backup,Sicherheit,Datenwiederherstellung,Niedrig,Chat,Gelöst,Ost,1.86,30.8,4
+T-5309,2025-05-08,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Kritisch,Chat,Gelöst,Süd,1.74,2.3,3
+T-5308,2025-05-08,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,Chat,Gelöst,Nord,0.08,41.2,2
+T-5307,2025-05-07,OfficeFlow Suite,Produktivität,Feature-Wunsch,Kritisch,E-Mail,Gelöst,Nord,1.72,4.2,4
+T-5306,2025-05-07,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,E-Mail,Gelöst,Ost,2.25,8.5,4
+T-5305,2025-05-07,SoundWave DAW,Kreativ,Installation,Niedrig,Telefon,Gelöst,West,3.81,32.5,4
+T-5304,2025-05-06,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,Süd,1.45,4.9,4
+T-5303,2025-05-06,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Österreich,1.06,11.1,4
+T-5302,2025-05-06,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,Chat,Gelöst,Ost,0.74,29.4,3
+T-5301,2025-05-05,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Chat,Gelöst,Nord,0.16,4.8,4
+T-5300,2025-05-05,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Ost,3.77,60.5,3
+T-5299,2025-05-05,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,Chat,Gelöst,West,1.83,8.1,3
+T-5298,2025-05-05,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Nord,0.11,26.3,3
+T-5297,2025-05-02,CloudVault Backup,Sicherheit,Datenwiederherstellung,Hoch,Chat,Gelöst,Ost,1.03,6.0,4
+T-5296,2025-05-01,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,3.17,22.0,2
+T-5295,2025-05-01,DataLens Analytics,Business,Abrechnung,Hoch,Chat,Gelöst,Ost,0.92,10.8,4
+T-5294,2025-04-30,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,West,1.79,6.5,4
+T-5293,2025-04-30,TaskPilot Pro,Produktivität,Installation,Mittel,E-Mail,Gelöst,West,0.69,26.9,4
+T-5292,2025-04-30,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Ost,0.23,12.3,4
+T-5291,2025-04-29,OfficeFlow Suite,Produktivität,Feature-Wunsch,Niedrig,E-Mail,Gelöst,West,3.63,57.0,2
+T-5290,2025-04-29,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,E-Mail,Gelöst,West,3.50,31.2,4
+T-5289,2025-04-29,CloudVault Backup,Sicherheit,Fehler / Bug,Kritisch,Chat,Gelöst,Ost,0.29,4.4,4
+T-5288,2025-04-28,OfficeFlow Suite,Produktivität,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Süd,0.70,45.8,3
+T-5287,2025-04-28,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,0.29,23.4,3
+T-5286,2025-04-28,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,E-Mail,Gelöst,Nord,1.32,8.1,5
+T-5285,2025-04-26,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,Telefon,Gelöst,Süd,2.28,7.9,4
+T-5284,2025-04-25,TaskPilot Pro,Produktivität,Abrechnung,Niedrig,Telefon,Gelöst,Ost,2.42,23.1,4
+T-5283,2025-04-25,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,1.21,49.7,2
+T-5282,2025-04-25,DataLens Analytics,Business,Installation,Hoch,Telefon,Gelöst,Süd,3.41,3.4,3
+T-5281,2025-04-25,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,0.47,10.9,4
+T-5280,2025-04-24,DataLens Analytics,Business,Abrechnung,Mittel,Telefon,Gelöst,West,2.56,13.9,3
+T-5279,2025-04-24,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,West,3.78,38.1,3
+T-5278,2025-04-24,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,E-Mail,Gelöst,Nord,0.95,17.1,5
+T-5277,2025-04-23,CodeNest IDE,Entwicklung,Feature-Wunsch,Mittel,E-Mail,Gelöst,Süd,0.31,7.7,4
+T-5276,2025-04-23,CloudVault Backup,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Süd,2.29,19.9,4
+T-5275,2025-04-23,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Chat,Gelöst,Schweiz,1.66,19.0,4
+T-5274,2025-04-23,OfficeFlow Suite,Produktivität,Abrechnung,Mittel,Chat,Gelöst,Nord,0.25,28.7,3
+T-5273,2025-04-22,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Schweiz,1.17,15.2,3
+T-5272,2025-04-22,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Telefon,Gelöst,Nord,0.24,12.2,3
+T-5271,2025-04-22,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Ost,3.50,37.6,2
+T-5270,2025-04-21,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,West,1.37,10.0,4
+T-5269,2025-04-21,TaskPilot Pro,Produktivität,Abrechnung,Hoch,Chat,Gelöst,Süd,1.59,7.2,5
+T-5268,2025-04-21,DataLens Analytics,Business,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,2.53,27.3,3
+T-5267,2025-04-21,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,1.96,23.0,3
+T-5266,2025-04-20,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,0.74,9.4,4
+T-5265,2025-04-20,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,3.31,26.6,3
+T-5264,2025-04-19,SoundWave DAW,Kreativ,Installation,Hoch,E-Mail,Gelöst,Schweiz,1.92,2.3,4
+T-5263,2025-04-19,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,Chat,Gelöst,Nord,0.14,49.3,3
+T-5262,2025-04-18,TaskPilot Pro,Produktivität,Abrechnung,Mittel,Chat,Gelöst,Österreich,1.83,19.0,5
+T-5261,2025-04-18,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,E-Mail,Gelöst,Nord,1.25,12.3,4
+T-5260,2025-04-18,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Schweiz,0.06,9.8,4
+T-5259,2025-04-18,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,E-Mail,Gelöst,Schweiz,1.97,16.0,3
+T-5258,2025-04-17,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Ost,3.14,11.0,5
+T-5257,2025-04-17,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Süd,1.55,3.8,5
+T-5256,2025-04-17,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,Telefon,Gelöst,Süd,1.31,29.6,3
+T-5255,2025-04-17,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,E-Mail,Gelöst,Österreich,1.85,11.1,3
+T-5254,2025-04-16,SoundWave DAW,Kreativ,Abrechnung,Hoch,E-Mail,Gelöst,Süd,2.19,6.2,5
+T-5253,2025-04-16,CloudVault Backup,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Schweiz,2.99,26.7,3
+T-5252,2025-04-15,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Süd,0.43,8.7,4
+T-5251,2025-04-15,CodeNest IDE,Entwicklung,Feature-Wunsch,Hoch,Telefon,Gelöst,Nord,2.05,5.0,5
+T-5250,2025-04-15,ShieldGuard Antivirus,Sicherheit,Abrechnung,Mittel,Telefon,Gelöst,Süd,3.23,7.0,4
+T-5249,2025-04-15,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Süd,1.82,27.5,3
+T-5248,2025-04-15,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,0.72,32.8,4
+T-5247,2025-04-14,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,Telefon,Gelöst,Nord,3.12,24.8,4
+T-5246,2025-04-14,SoundWave DAW,Kreativ,Installation,Hoch,E-Mail,Gelöst,Ost,0.28,8.7,4
+T-5245,2025-04-14,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Süd,1.03,33.3,3
+T-5244,2025-04-14,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Österreich,2.93,24.9,2
+T-5243,2025-04-13,CloudVault Backup,Sicherheit,Fehler / Bug,Mittel,Chat,Gelöst,Nord,0.98,29.4,4
+T-5242,2025-04-12,TaskPilot Pro,Produktivität,Installation,Mittel,Telefon,Gelöst,Nord,1.67,14.3,4
+T-5241,2025-04-11,SoundWave DAW,Kreativ,Installation,Hoch,E-Mail,Gelöst,Österreich,3.74,9.4,4
+T-5240,2025-04-11,DataLens Analytics,Business,Installation,Niedrig,Telefon,Gelöst,Ost,3.12,43.4,4
+T-5239,2025-04-11,TaskPilot Pro,Produktivität,Installation,Niedrig,E-Mail,Gelöst,West,2.98,18.6,3
+T-5238,2025-04-11,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,1.52,26.0,4
+T-5237,2025-04-10,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,2.59,40.8,2
+T-5236,2025-04-10,OfficeFlow Suite,Produktivität,Abrechnung,Hoch,E-Mail,Gelöst,West,1.40,7.7,4
+T-5235,2025-04-10,CloudVault Backup,Sicherheit,Installation,Niedrig,Chat,Gelöst,Süd,0.92,36.5,4
+T-5234,2025-04-10,DataLens Analytics,Business,Installation,Mittel,Telefon,Gelöst,Süd,1.96,10.4,4
+T-5233,2025-04-09,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,Ost,3.84,31.3,3
+T-5232,2025-04-09,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,Chat,Gelöst,Schweiz,1.38,8.2,3
+T-5231,2025-04-09,DataLens Analytics,Business,Fehler / Bug,Niedrig,Chat,Gelöst,West,0.76,34.9,3
+T-5230,2025-04-08,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Kritisch,Chat,Gelöst,Ost,1.17,1.8,5
+T-5229,2025-04-08,PixelForge Studio,Kreativ,Installation,Mittel,Chat,Gelöst,Süd,1.30,29.6,4
+T-5228,2025-04-08,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Kritisch,E-Mail,Gelöst,West,1.35,5.1,5
+T-5227,2025-04-07,CloudVault Backup,Sicherheit,Feature-Wunsch,Mittel,Chat,Gelöst,West,0.62,6.7,5
+T-5226,2025-04-07,DataLens Analytics,Business,Installation,Mittel,Telefon,Gelöst,Schweiz,3.19,6.6,5
+T-5225,2025-04-06,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,West,1.27,4.1,3
+T-5224,2025-04-06,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Österreich,1.57,28.1,3
+T-5223,2025-04-04,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Chat,Gelöst,West,1.66,30.4,2
+T-5222,2025-04-04,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Telefon,Gelöst,Nord,1.42,23.9,3
+T-5221,2025-04-04,TaskPilot Pro,Produktivität,Feature-Wunsch,Niedrig,Chat,Gelöst,West,1.38,27.8,3
+T-5220,2025-04-03,SoundWave DAW,Kreativ,Abrechnung,Niedrig,E-Mail,Gelöst,Ost,0.23,28.2,4
+T-5219,2025-04-03,CodeNest IDE,Entwicklung,Abrechnung,Niedrig,Telefon,Gelöst,West,0.71,30.9,3
+T-5218,2025-04-03,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,West,1.81,28.6,2
+T-5217,2025-04-02,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Hoch,E-Mail,Gelöst,Nord,0.69,10.3,3
+T-5216,2025-04-02,TaskPilot Pro,Produktivität,Feature-Wunsch,Niedrig,Chat,Gelöst,West,0.30,17.0,4
+T-5215,2025-04-01,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,1.52,6.4,3
+T-5214,2025-04-01,CloudVault Backup,Sicherheit,Fehler / Bug,Niedrig,Chat,Gelöst,West,0.31,13.2,4
+T-5213,2025-04-01,PixelForge Studio,Kreativ,Fehler / Bug,Kritisch,E-Mail,Gelöst,Nord,0.18,3.3,3
+T-5212,2025-03-31,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,Chat,Gelöst,West,1.33,61.7,2
+T-5211,2025-03-31,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,2.46,40.7,3
+T-5210,2025-03-31,PixelForge Studio,Kreativ,Abrechnung,Niedrig,Chat,Gelöst,Süd,0.70,30.0,2
+T-5209,2025-03-29,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,Chat,Gelöst,Schweiz,0.86,11.8,3
+T-5208,2025-03-29,TaskPilot Pro,Produktivität,Feature-Wunsch,Hoch,Chat,Gelöst,Ost,1.73,2.7,4
+T-5207,2025-03-29,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Ost,1.92,26.2,4
+T-5206,2025-03-28,CloudVault Backup,Sicherheit,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Nord,2.87,29.9,5
+T-5205,2025-03-27,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,0.17,21.6,5
+T-5204,2025-03-27,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,E-Mail,Gelöst,Süd,3.67,27.1,2
+T-5203,2025-03-27,TaskPilot Pro,Produktivität,Abrechnung,Kritisch,E-Mail,Gelöst,West,0.44,3.8,4
+T-5202,2025-03-26,CodeNest IDE,Entwicklung,Installation,Mittel,Chat,Gelöst,Österreich,1.21,11.1,5
+T-5201,2025-03-26,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,0.98,15.7,4
+T-5200,2025-03-25,OfficeFlow Suite,Produktivität,Abrechnung,Niedrig,E-Mail,Gelöst,Ost,2.33,19.4,5
+T-5199,2025-03-25,CodeNest IDE,Entwicklung,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Österreich,2.05,30.0,5
+T-5198,2025-03-25,CloudVault Backup,Sicherheit,Fehler / Bug,Hoch,Telefon,Gelöst,Nord,3.53,3.5,5
+T-5197,2025-03-24,OfficeFlow Suite,Produktivität,Installation,Hoch,E-Mail,Gelöst,Schweiz,3.39,9.0,4
+T-5196,2025-03-24,CloudVault Backup,Sicherheit,Installation,Niedrig,Telefon,Gelöst,West,3.59,9.6,5
+T-5195,2025-03-23,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,Telefon,Gelöst,Nord,0.91,19.7,3
+T-5194,2025-03-22,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,1.83,18.8,3
+T-5193,2025-03-22,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,3.06,23.7,4
+T-5192,2025-03-21,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Nord,1.99,28.5,4
+T-5191,2025-03-21,SoundWave DAW,Kreativ,Fehler / Bug,Mittel,Chat,Gelöst,West,1.46,30.2,1
+T-5190,2025-03-20,TaskPilot Pro,Produktivität,Abrechnung,Mittel,E-Mail,Gelöst,Süd,2.56,25.5,3
+T-5189,2025-03-20,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,Chat,Gelöst,Ost,0.24,10.1,4
+T-5188,2025-03-20,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,West,0.43,9.9,5
+T-5187,2025-03-19,PixelForge Studio,Kreativ,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Ost,0.58,48.0,3
+T-5186,2025-03-18,SoundWave DAW,Kreativ,Abrechnung,Mittel,Chat,Gelöst,Nord,0.96,19.1,3
+T-5185,2025-03-17,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,Schweiz,0.87,16.4,4
+T-5184,2025-03-17,DataLens Analytics,Business,Installation,Mittel,Chat,Gelöst,Nord,1.28,9.7,5
+T-5183,2025-03-16,DataLens Analytics,Business,Feature-Wunsch,Hoch,E-Mail,Gelöst,Nord,3.16,9.6,4
+T-5182,2025-03-16,CloudVault Backup,Sicherheit,Fehler / Bug,Kritisch,Chat,Gelöst,Süd,0.47,4.3,3
+T-5181,2025-03-14,DataLens Analytics,Business,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Süd,2.41,31.8,3
+T-5180,2025-03-14,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Nord,1.31,11.7,4
+T-5179,2025-03-14,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Ost,1.59,10.3,4
+T-5178,2025-03-13,SoundWave DAW,Kreativ,Abrechnung,Niedrig,Chat,Gelöst,Österreich,1.27,45.4,1
+T-5177,2025-03-13,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Hoch,Chat,Gelöst,West,1.11,7.6,4
+T-5176,2025-03-13,ShieldGuard Antivirus,Sicherheit,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Ost,0.24,59.6,1
+T-5175,2025-03-13,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,1.99,6.0,5
+T-5174,2025-03-13,CodeNest IDE,Entwicklung,Installation,Niedrig,Chat,Gelöst,West,1.01,16.1,5
+T-5173,2025-03-12,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Chat,Gelöst,Süd,1.51,14.8,4
+T-5172,2025-03-11,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,0.78,22.5,3
+T-5171,2025-03-11,TaskPilot Pro,Produktivität,Datenwiederherstellung,Niedrig,Chat,Gelöst,Ost,1.51,43.7,3
+T-5170,2025-03-11,TaskPilot Pro,Produktivität,Abrechnung,Mittel,Chat,Gelöst,Süd,0.15,17.2,3
+T-5169,2025-03-10,SoundWave DAW,Kreativ,Datenwiederherstellung,Hoch,E-Mail,Gelöst,Süd,0.83,4.5,5
+T-5168,2025-03-10,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Ost,3.13,6.8,5
+T-5167,2025-03-10,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Schweiz,1.52,33.2,2
+T-5166,2025-03-10,TaskPilot Pro,Produktivität,Datenwiederherstellung,Niedrig,Telefon,Gelöst,Nord,3.42,44.9,3
+T-5165,2025-03-10,CodeNest IDE,Entwicklung,Installation,Mittel,Chat,Gelöst,West,0.97,34.0,4
+T-5164,2025-03-08,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Nord,0.42,38.4,4
+T-5163,2025-03-08,ShieldGuard Antivirus,Sicherheit,Installation,Mittel,E-Mail,Gelöst,Österreich,2.43,22.7,4
+T-5162,2025-03-07,SoundWave DAW,Kreativ,Abrechnung,Niedrig,E-Mail,Gelöst,West,2.23,44.0,2
+T-5161,2025-03-07,TaskPilot Pro,Produktivität,Feature-Wunsch,Niedrig,E-Mail,Gelöst,Süd,0.24,57.5,3
+T-5160,2025-03-07,DataLens Analytics,Business,Fehler / Bug,Hoch,Telefon,Gelöst,Ost,0.56,4.3,4
+T-5159,2025-03-06,DataLens Analytics,Business,Datenwiederherstellung,Hoch,Telefon,Gelöst,Süd,3.68,5.9,4
+T-5158,2025-03-05,PixelForge Studio,Kreativ,Abrechnung,Hoch,Telefon,Gelöst,Nord,2.88,2.9,5
+T-5157,2025-03-05,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Chat,Gelöst,West,0.74,16.4,4
+T-5156,2025-03-05,SoundWave DAW,Kreativ,Feature-Wunsch,Hoch,Chat,Gelöst,Nord,0.72,4.1,4
+T-5155,2025-03-04,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,0.57,24.9,2
+T-5154,2025-03-04,SoundWave DAW,Kreativ,Installation,Niedrig,E-Mail,Gelöst,Süd,0.10,40.7,2
+T-5153,2025-03-04,OfficeFlow Suite,Produktivität,Installation,Hoch,E-Mail,Gelöst,Ost,2.38,7.4,3
+T-5152,2025-03-04,PixelForge Studio,Kreativ,Installation,Mittel,Chat,Gelöst,Nord,1.07,14.9,3
+T-5151,2025-03-03,DataLens Analytics,Business,Datenwiederherstellung,Niedrig,Telefon,Gelöst,Schweiz,3.63,43.0,4
+T-5150,2025-03-03,OfficeFlow Suite,Produktivität,Fehler / Bug,Kritisch,Chat,Gelöst,Süd,1.16,5.3,5
+T-5149,2025-03-03,SoundWave DAW,Kreativ,Datenwiederherstellung,Niedrig,Telefon,Gelöst,Süd,3.31,28.0,3
+T-5148,2025-03-02,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Nord,2.12,2.1,4
+T-5147,2025-03-02,ShieldGuard Antivirus,Sicherheit,Abrechnung,Mittel,E-Mail,Gelöst,Süd,2.23,29.8,4
+T-5146,2025-03-02,DataLens Analytics,Business,Fehler / Bug,Hoch,E-Mail,Gelöst,Nord,2.13,9.8,3
+T-5145,2025-02-28,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Österreich,2.63,10.2,3
+T-5144,2025-02-28,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Chat,Gelöst,West,1.69,6.0,5
+T-5143,2025-02-28,OfficeFlow Suite,Produktivität,Feature-Wunsch,Hoch,E-Mail,Gelöst,West,0.52,9.2,5
+T-5142,2025-02-27,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,Österreich,0.65,4.9,4
+T-5141,2025-02-27,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,Telefon,Gelöst,Süd,0.45,23.9,2
+T-5140,2025-02-26,OfficeFlow Suite,Produktivität,Installation,Hoch,E-Mail,Gelöst,Süd,3.25,11.4,4
+T-5139,2025-02-26,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Kritisch,E-Mail,Gelöst,Süd,2.39,3.4,4
+T-5138,2025-02-26,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,Schweiz,3.22,7.3,5
+T-5137,2025-02-26,TaskPilot Pro,Produktivität,Fehler / Bug,Hoch,E-Mail,Gelöst,Nord,1.32,6.2,4
+T-5136,2025-02-25,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Niedrig,E-Mail,Gelöst,Österreich,2.37,51.6,1
+T-5135,2025-02-25,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Süd,2.53,33.0,4
+T-5134,2025-02-25,DataLens Analytics,Business,Fehler / Bug,Mittel,Telefon,Gelöst,Schweiz,1.82,6.5,4
+T-5133,2025-02-25,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,West,1.83,51.8,2
+T-5132,2025-02-24,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Nord,1.13,9.4,5
+T-5131,2025-02-24,PixelForge Studio,Kreativ,Datenwiederherstellung,Niedrig,Telefon,Gelöst,Schweiz,2.83,47.3,3
+T-5130,2025-02-24,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Nord,1.48,26.8,3
+T-5129,2025-02-23,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,Telefon,Gelöst,Nord,3.11,13.0,3
+T-5128,2025-02-23,CloudVault Backup,Sicherheit,Feature-Wunsch,Niedrig,Telefon,Gelöst,Süd,3.65,21.2,4
+T-5127,2025-02-22,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,Telefon,Gelöst,West,0.90,5.6,5
+T-5126,2025-02-22,PixelForge Studio,Kreativ,Installation,Mittel,Telefon,Gelöst,Süd,1.98,9.6,5
+T-5125,2025-02-22,DataLens Analytics,Business,Installation,Hoch,E-Mail,Gelöst,Schweiz,1.65,10.0,4
+T-5124,2025-02-21,TaskPilot Pro,Produktivität,Feature-Wunsch,Mittel,E-Mail,Gelöst,Süd,1.69,20.9,5
+T-5123,2025-02-21,DataLens Analytics,Business,Installation,Hoch,Chat,Gelöst,Nord,1.41,3.7,4
+T-5122,2025-02-21,CodeNest IDE,Entwicklung,Installation,Niedrig,E-Mail,Gelöst,Süd,1.81,64.0,2
+T-5121,2025-02-21,PixelForge Studio,Kreativ,Installation,Mittel,Telefon,Gelöst,Ost,0.68,13.8,4
+T-5120,2025-02-20,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Schweiz,1.47,60.2,3
+T-5119,2025-02-20,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,1.55,8.0,5
+T-5118,2025-02-19,DataLens Analytics,Business,Fehler / Bug,Niedrig,Chat,Gelöst,Ost,0.74,19.2,2
+T-5117,2025-02-19,SoundWave DAW,Kreativ,Feature-Wunsch,Mittel,Chat,Gelöst,Ost,1.35,33.7,4
+T-5116,2025-02-18,OfficeFlow Suite,Produktivität,Fehler / Bug,Mittel,Telefon,Gelöst,Süd,3.31,12.6,3
+T-5115,2025-02-18,DataLens Analytics,Business,Abrechnung,Niedrig,Chat,Gelöst,Süd,1.80,35.8,4
+T-5114,2025-02-18,TaskPilot Pro,Produktivität,Installation,Mittel,Chat,Gelöst,Nord,1.59,14.5,5
+T-5113,2025-02-17,DataLens Analytics,Business,Installation,Mittel,Telefon,Gelöst,West,3.10,4.4,5
+T-5112,2025-02-17,TaskPilot Pro,Produktivität,Installation,Niedrig,Chat,Gelöst,Ost,0.34,10.8,3
+T-5111,2025-02-17,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,3.70,20.9,5
+T-5110,2025-02-17,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,3.89,8.4,4
+T-5109,2025-02-16,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Chat,Gelöst,Süd,0.96,21.3,3
+T-5108,2025-02-15,TaskPilot Pro,Produktivität,Fehler / Bug,Mittel,Telefon,Gelöst,Österreich,0.35,7.2,3
+T-5107,2025-02-15,TaskPilot Pro,Produktivität,Fehler / Bug,Kritisch,Telefon,Gelöst,Österreich,0.56,2.6,3
+T-5106,2025-02-15,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Österreich,0.80,18.1,5
+T-5105,2025-02-14,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,Chat,Gelöst,Süd,0.28,21.7,4
+T-5104,2025-02-14,CloudVault Backup,Sicherheit,Abrechnung,Mittel,Chat,Gelöst,Schweiz,1.45,6.7,3
+T-5103,2025-02-14,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Österreich,3.24,4.2,5
+T-5102,2025-02-14,CodeNest IDE,Entwicklung,Installation,Hoch,E-Mail,Gelöst,West,2.85,10.8,4
+T-5101,2025-02-13,CodeNest IDE,Entwicklung,Installation,Mittel,E-Mail,Gelöst,Süd,3.64,18.7,5
+T-5100,2025-02-12,SoundWave DAW,Kreativ,Abrechnung,Mittel,Telefon,Gelöst,Süd,3.79,16.4,4
+T-5099,2025-02-12,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,0.94,62.0,4
+T-5098,2025-02-12,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,E-Mail,Gelöst,West,1.16,12.7,4
+T-5097,2025-02-12,TaskPilot Pro,Produktivität,Datenwiederherstellung,Niedrig,Chat,Gelöst,Nord,1.42,40.0,2
+T-5096,2025-02-11,CodeNest IDE,Entwicklung,Datenwiederherstellung,Hoch,E-Mail,Gelöst,Nord,3.41,8.5,5
+T-5095,2025-02-11,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,Telefon,Gelöst,West,1.00,46.3,3
+T-5094,2025-02-11,TaskPilot Pro,Produktivität,Installation,Niedrig,Chat,Gelöst,Nord,1.31,12.7,4
+T-5093,2025-02-10,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,E-Mail,Gelöst,Nord,2.28,32.1,2
+T-5092,2025-02-10,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Nord,1.67,29.2,3
+T-5091,2025-02-10,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Schweiz,1.09,9.3,4
+T-5090,2025-02-10,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,0.06,2.9,4
+T-5089,2025-02-10,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Süd,0.48,6.3,5
+T-5088,2025-02-08,CodeNest IDE,Entwicklung,Fehler / Bug,Mittel,Telefon,Gelöst,West,3.67,18.9,3
+T-5087,2025-02-08,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Chat,Gelöst,Ost,0.54,25.4,3
+T-5086,2025-02-07,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,2.50,20.7,3
+T-5085,2025-02-07,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,West,2.09,46.0,2
+T-5084,2025-02-06,DataLens Analytics,Business,Fehler / Bug,Hoch,E-Mail,Gelöst,Nord,1.06,6.4,4
+T-5083,2025-02-06,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,Nord,2.15,29.9,3
+T-5082,2025-02-06,SoundWave DAW,Kreativ,Abrechnung,Hoch,Telefon,Gelöst,West,1.00,7.0,5
+T-5081,2025-02-05,CodeNest IDE,Entwicklung,Abrechnung,Mittel,Chat,Gelöst,Süd,1.59,29.0,4
+T-5080,2025-02-05,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,Telefon,Gelöst,Nord,2.78,19.0,5
+T-5079,2025-02-05,PixelForge Studio,Kreativ,Datenwiederherstellung,Hoch,Chat,Gelöst,Ost,0.49,7.1,5
+T-5078,2025-02-04,DataLens Analytics,Business,Lizenz & Aktivierung,Niedrig,E-Mail,Gelöst,Schweiz,0.11,30.8,4
+T-5077,2025-02-04,CodeNest IDE,Entwicklung,Abrechnung,Mittel,Chat,Gelöst,West,0.14,21.1,3
+T-5076,2025-02-03,PixelForge Studio,Kreativ,Abrechnung,Niedrig,Telefon,Gelöst,Nord,3.06,43.1,3
+T-5075,2025-02-03,PixelForge Studio,Kreativ,Installation,Niedrig,Chat,Gelöst,Süd,1.17,23.1,4
+T-5074,2025-02-02,PixelForge Studio,Kreativ,Fehler / Bug,Mittel,Chat,Gelöst,Nord,0.90,29.9,3
+T-5073,2025-02-02,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,1.06,1.9,4
+T-5072,2025-02-02,PixelForge Studio,Kreativ,Fehler / Bug,Niedrig,Chat,Gelöst,Süd,0.57,19.8,2
+T-5071,2025-02-02,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Kritisch,Telefon,Gelöst,Nord,1.33,1.3,5
+T-5070,2025-02-01,CodeNest IDE,Entwicklung,Abrechnung,Mittel,Telefon,Gelöst,West,1.72,23.8,3
+T-5069,2025-01-31,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,1.05,18.0,3
+T-5068,2025-01-31,SoundWave DAW,Kreativ,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Österreich,0.33,24.5,4
+T-5067,2025-01-30,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,West,2.57,29.8,3
+T-5066,2025-01-30,SoundWave DAW,Kreativ,Abrechnung,Niedrig,E-Mail,Gelöst,Österreich,3.66,9.0,4
+T-5065,2025-01-30,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,Nord,3.03,18.9,4
+T-5064,2025-01-29,CodeNest IDE,Entwicklung,Abrechnung,Niedrig,Telefon,Gelöst,Ost,3.45,36.5,2
+T-5063,2025-01-29,DataLens Analytics,Business,Fehler / Bug,Mittel,Chat,Gelöst,Nord,0.60,29.0,3
+T-5062,2025-01-29,CloudVault Backup,Sicherheit,Installation,Niedrig,E-Mail,Gelöst,Nord,2.11,59.0,2
+T-5061,2025-01-29,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Hoch,Chat,Gelöst,West,0.08,6.2,5
+T-5060,2025-01-28,OfficeFlow Suite,Produktivität,Datenwiederherstellung,Niedrig,E-Mail,Gelöst,Österreich,2.13,18.4,3
+T-5059,2025-01-28,ShieldGuard Antivirus,Sicherheit,Lizenz & Aktivierung,Kritisch,E-Mail,Gelöst,Ost,0.30,2.8,5
+T-5058,2025-01-28,CloudVault Backup,Sicherheit,Installation,Niedrig,Chat,Gelöst,Süd,1.71,53.5,3
+T-5057,2025-01-27,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,Chat,Gelöst,West,1.60,6.1,4
+T-5056,2025-01-27,DataLens Analytics,Business,Installation,Niedrig,Chat,Gelöst,West,0.64,27.3,4
+T-5055,2025-01-26,DataLens Analytics,Business,Feature-Wunsch,Hoch,E-Mail,Gelöst,Süd,0.30,10.4,4
+T-5054,2025-01-25,PixelForge Studio,Kreativ,Abrechnung,Hoch,E-Mail,Gelöst,Österreich,1.18,5.6,4
+T-5053,2025-01-25,TaskPilot Pro,Produktivität,Installation,Hoch,E-Mail,Gelöst,Ost,1.46,12.4,5
+T-5052,2025-01-25,PixelForge Studio,Kreativ,Abrechnung,Kritisch,E-Mail,Gelöst,Schweiz,3.86,4.5,4
+T-5051,2025-01-24,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,Österreich,2.33,7.7,3
+T-5050,2025-01-23,CloudVault Backup,Sicherheit,Abrechnung,Niedrig,Telefon,Gelöst,Süd,1.93,15.8,4
+T-5049,2025-01-22,TaskPilot Pro,Produktivität,Lizenz & Aktivierung,Niedrig,Telefon,Gelöst,West,2.56,28.3,3
+T-5048,2025-01-22,TaskPilot Pro,Produktivität,Abrechnung,Kritisch,Telefon,Gelöst,Ost,1.57,3.2,5
+T-5047,2025-01-21,OfficeFlow Suite,Produktivität,Feature-Wunsch,Mittel,Telefon,Gelöst,Nord,2.19,24.8,3
+T-5046,2025-01-21,SoundWave DAW,Kreativ,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Nord,0.31,14.4,4
+T-5045,2025-01-21,DataLens Analytics,Business,Lizenz & Aktivierung,Mittel,E-Mail,Gelöst,Nord,2.21,10.9,4
+T-5044,2025-01-21,PixelForge Studio,Kreativ,Lizenz & Aktivierung,Niedrig,Chat,Gelöst,Nord,1.91,27.0,4
+T-5043,2025-01-20,TaskPilot Pro,Produktivität,Feature-Wunsch,Mittel,Telefon,Gelöst,Süd,2.07,15.9,4
+T-5042,2025-01-20,OfficeFlow Suite,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,Ost,1.54,50.5,2
+T-5041,2025-01-19,DataLens Analytics,Business,Fehler / Bug,Mittel,E-Mail,Gelöst,Österreich,1.79,32.6,3
+T-5040,2025-01-19,DataLens Analytics,Business,Fehler / Bug,Hoch,E-Mail,Gelöst,West,3.39,6.5,3
+T-5039,2025-01-18,SoundWave DAW,Kreativ,Fehler / Bug,Niedrig,E-Mail,Gelöst,Süd,1.83,19.0,5
+T-5038,2025-01-18,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Süd,1.96,12.2,4
+T-5037,2025-01-18,ShieldGuard Antivirus,Sicherheit,Installation,Hoch,E-Mail,Gelöst,Schweiz,1.94,10.4,4
+T-5036,2025-01-17,SoundWave DAW,Kreativ,Lizenz & Aktivierung,Mittel,Telefon,Gelöst,Süd,3.36,9.0,5
+T-5035,2025-01-16,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,E-Mail,Gelöst,Schweiz,2.17,61.1,2
+T-5034,2025-01-16,CloudVault Backup,Sicherheit,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Österreich,2.85,6.9,5
+T-5033,2025-01-16,DataLens Analytics,Business,Fehler / Bug,Niedrig,E-Mail,Gelöst,West,0.40,58.0,2
+T-5032,2025-01-16,OfficeFlow Suite,Produktivität,Abrechnung,Mittel,E-Mail,Gelöst,Nord,0.12,27.5,4
+T-5031,2025-01-15,TaskPilot Pro,Produktivität,Installation,Mittel,Chat,Gelöst,West,1.35,17.1,5
+T-5030,2025-01-15,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,Chat,Gelöst,Süd,0.95,4.3,4
+T-5029,2025-01-15,CloudVault Backup,Sicherheit,Installation,Mittel,Chat,Gelöst,Schweiz,0.44,14.4,4
+T-5028,2025-01-14,OfficeFlow Suite,Produktivität,Installation,Mittel,Chat,Gelöst,Schweiz,0.89,25.3,4
+T-5027,2025-01-13,SoundWave DAW,Kreativ,Fehler / Bug,Hoch,E-Mail,Gelöst,Ost,0.24,6.9,3
+T-5026,2025-01-12,TaskPilot Pro,Produktivität,Installation,Kritisch,Chat,Gelöst,Nord,0.94,0.9,5
+T-5025,2025-01-12,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,1.60,4.7,5
+T-5024,2025-01-11,SoundWave DAW,Kreativ,Installation,Mittel,E-Mail,Gelöst,West,2.04,22.2,5
+T-5023,2025-01-11,TaskPilot Pro,Produktivität,Fehler / Bug,Niedrig,Telefon,Gelöst,West,3.88,38.8,3
+T-5022,2025-01-10,CodeNest IDE,Entwicklung,Fehler / Bug,Hoch,E-Mail,Gelöst,Schweiz,1.63,4.2,3
+T-5021,2025-01-10,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Nord,1.48,7.1,5
+T-5020,2025-01-09,SoundWave DAW,Kreativ,Datenwiederherstellung,Hoch,Telefon,Gelöst,West,2.30,7.2,4
+T-5019,2025-01-09,CodeNest IDE,Entwicklung,Feature-Wunsch,Niedrig,Telefon,Gelöst,Süd,3.37,12.5,4
+T-5018,2025-01-09,CloudVault Backup,Sicherheit,Datenwiederherstellung,Mittel,E-Mail,Gelöst,Süd,3.88,15.5,5
+T-5017,2025-01-09,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Mittel,Chat,Gelöst,West,1.79,27.3,2
+T-5016,2025-01-08,SoundWave DAW,Kreativ,Feature-Wunsch,Niedrig,E-Mail,Gelöst,West,1.86,36.1,3
+T-5015,2025-01-08,CloudVault Backup,Sicherheit,Installation,Mittel,E-Mail,Gelöst,West,3.44,17.1,5
+T-5014,2025-01-08,DataLens Analytics,Business,Installation,Mittel,E-Mail,Gelöst,West,1.51,12.4,4
+T-5013,2025-01-07,CodeNest IDE,Entwicklung,Installation,Niedrig,Telefon,Gelöst,West,3.92,33.1,3
+T-5012,2025-01-07,TaskPilot Pro,Produktivität,Installation,Hoch,E-Mail,Gelöst,Schweiz,0.94,9.0,4
+T-5011,2025-01-07,CodeNest IDE,Entwicklung,Abrechnung,Mittel,E-Mail,Gelöst,Nord,3.75,26.2,3
+T-5010,2025-01-06,DataLens Analytics,Business,Fehler / Bug,Hoch,Telefon,Gelöst,Süd,1.89,6.3,4
+T-5009,2025-01-06,ShieldGuard Antivirus,Sicherheit,Installation,Niedrig,Chat,Gelöst,Süd,1.58,64.3,1
+T-5008,2025-01-05,TaskPilot Pro,Produktivität,Feature-Wunsch,Niedrig,Telefon,Gelöst,West,2.82,43.0,3
+T-5007,2025-01-03,CloudVault Backup,Sicherheit,Abrechnung,Kritisch,Telefon,Gelöst,Süd,0.84,0.8,5
+T-5006,2025-01-02,CodeNest IDE,Entwicklung,Lizenz & Aktivierung,Hoch,Chat,Gelöst,Österreich,0.55,5.2,4
+T-5005,2025-01-02,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,Telefon,Gelöst,Österreich,0.19,35.2,3
+T-5004,2025-01-02,OfficeFlow Suite,Produktivität,Lizenz & Aktivierung,Hoch,E-Mail,Gelöst,Ost,3.79,12.1,4
+T-5003,2025-01-01,CodeNest IDE,Entwicklung,Fehler / Bug,Niedrig,Chat,Gelöst,Nord,0.83,37.3,3
+T-5002,2025-01-01,ShieldGuard Antivirus,Sicherheit,Fehler / Bug,Mittel,Telefon,Gelöst,Nord,2.06,9.0,5
+T-5001,2025-01-01,CodeNest IDE,Entwicklung,Abrechnung,Niedrig,Telefon,Gelöst,Österreich,2.53,23.8,4

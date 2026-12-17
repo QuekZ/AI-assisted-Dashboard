@@ -1,0 +1,233 @@
+{
+  "id": "marketing-website",
+  "name": "Marketing & Website",
+  "description": "Besucher, Conversion und Kampagnenkosten je Kanal",
+  "settings": {
+    "refreshSeconds": 300
+  },
+  "filters": [
+    {
+      "id": "f1",
+      "column": "Kanal",
+      "label": "Kanal"
+    }
+  ],
+  "widgets": [
+    {
+      "id": "w043",
+      "type": "kpi",
+      "title": "Besucher",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_traffic",
+      "options": {
+        "measure": "Besucher",
+        "agg": "sum",
+        "format": "compact",
+        "trendColumn": "Datum",
+        "trendGroup": "month"
+      },
+      "filters": [],
+      "style": {
+        "variant": "accent",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true,
+        "accentBar": true,
+        "color": "#b02a35"
+      }
+    },
+    {
+      "id": "w044",
+      "type": "kpi",
+      "title": "Bestellungen über Website",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_traffic",
+      "options": {
+        "measure": "Bestellungen",
+        "agg": "sum",
+        "trendColumn": "Datum",
+        "trendGroup": "month"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true,
+        "accentBar": true,
+        "color": "#4fc1ff"
+      }
+    },
+    {
+      "id": "w045",
+      "type": "kpi",
+      "title": "Ø Conversion-Rate",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_traffic",
+      "options": {
+        "measure": "Conversion %",
+        "agg": "avg",
+        "format": "percent",
+        "decimals": 2
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w046",
+      "type": "kpi",
+      "title": "Marketingkosten",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_traffic",
+      "options": {
+        "measure": "Marketingkosten",
+        "agg": "sum",
+        "format": "currency",
+        "decimals": 0,
+        "trendColumn": "Datum",
+        "trendGroup": "month"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w047",
+      "type": "line",
+      "title": "Besucher pro Monat je Kanal",
+      "w": 8,
+      "h": 4,
+      "source": "src_demo_traffic",
+      "options": {
+        "dimension": "Datum",
+        "dateGroup": "month",
+        "measures": [
+          "Besucher"
+        ],
+        "seriesBy": "Kanal",
+        "agg": "sum",
+        "smooth": true,
+        "points": false,
+        "format": "compact"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w048",
+      "type": "doughnut",
+      "title": "Traffic-Mix",
+      "w": 4,
+      "h": 4,
+      "source": "src_demo_traffic",
+      "options": {
+        "dimension": "Kanal",
+        "measure": "Besucher",
+        "agg": "sum",
+        "sort": "value-desc"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w049",
+      "type": "scatter",
+      "title": "Kosten vs. Bestellungen",
+      "w": 6,
+      "h": 4,
+      "source": "src_demo_traffic",
+      "options": {
+        "xColumn": "Marketingkosten",
+        "yColumn": "Bestellungen",
+        "seriesBy": "Kanal",
+        "limit": 2000
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w050",
+      "type": "bar",
+      "title": "Ø Absprungrate je Kanal (%)",
+      "w": 6,
+      "h": 4,
+      "source": "src_demo_traffic",
+      "options": {
+        "dimension": "Kanal",
+        "measures": [
+          "Absprungrate %"
+        ],
+        "agg": "avg",
+        "sort": "value-asc",
+        "decimals": 1,
+        "format": "percent"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "blau",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w051",
+      "type": "table",
+      "title": "Kanal-Effizienz",
+      "w": 12,
+      "h": 4,
+      "source": "src_demo_traffic",
+      "options": {
+        "mode": "grouped",
+        "dimension": "Kanal",
+        "measures": [
+          "Besucher",
+          "Bestellungen",
+          "Marketingkosten"
+        ],
+        "agg": "sum",
+        "sort": "value-desc",
+        "decimals": 0,
+        "dataBars": true
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "created": "2026-12-17T19:41:25+00:00",
+  "updated": "2026-12-17T19:41:25+00:00"
+}

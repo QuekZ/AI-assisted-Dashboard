@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.tmp
+# Eigene Uploads/Quellen nicht committen (Demo-Dateien schon)
+data/uploads/src_*.csv

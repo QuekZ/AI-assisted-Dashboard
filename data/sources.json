@@ -1,0 +1,175 @@
+[
+  {
+    "id": "src_demo_sales",
+    "name": "NordByte – Verkäufe",
+    "type": "upload",
+    "file": "demo_verkaeufe.csv",
+    "originalName": "demo_verkaeufe.csv",
+    "created": "2026-12-17T19:41:25+00:00",
+    "columns": [
+      {
+        "name": "Bestell-ID",
+        "type": "string"
+      },
+      {
+        "name": "Datum",
+        "type": "date"
+      },
+      {
+        "name": "Produkt",
+        "type": "string"
+      },
+      {
+        "name": "Kategorie",
+        "type": "string"
+      },
+      {
+        "name": "Lizenztyp",
+        "type": "string"
+      },
+      {
+        "name": "Kanal",
+        "type": "string"
+      },
+      {
+        "name": "Region",
+        "type": "string"
+      },
+      {
+        "name": "Kundentyp",
+        "type": "string"
+      },
+      {
+        "name": "Lizenzen",
+        "type": "number"
+      },
+      {
+        "name": "Listenpreis",
+        "type": "number"
+      },
+      {
+        "name": "Rabatt %",
+        "type": "number"
+      },
+      {
+        "name": "Umsatz",
+        "type": "number"
+      },
+      {
+        "name": "Kosten",
+        "type": "number"
+      },
+      {
+        "name": "Gewinn",
+        "type": "number"
+      },
+      {
+        "name": "Bewertung",
+        "type": "number"
+      }
+    ],
+    "rowCount": 4604
+  },
+  {
+    "id": "src_demo_support",
+    "name": "NordByte – Support-Tickets",
+    "type": "upload",
+    "file": "demo_support.csv",
+    "originalName": "demo_support.csv",
+    "created": "2026-12-17T19:41:25+00:00",
+    "columns": [
+      {
+        "name": "Ticket-ID",
+        "type": "string"
+      },
+      {
+        "name": "Datum",
+        "type": "date"
+      },
+      {
+        "name": "Produkt",
+        "type": "string"
+      },
+      {
+        "name": "Kategorie",
+        "type": "string"
+      },
+      {
+        "name": "Thema",
+        "type": "string"
+      },
+      {
+        "name": "Priorität",
+        "type": "string"
+      },
+      {
+        "name": "Kanal",
+        "type": "string"
+      },
+      {
+        "name": "Status",
+        "type": "string"
+      },
+      {
+        "name": "Region",
+        "type": "string"
+      },
+      {
+        "name": "Erstreaktion Std",
+        "type": "number"
+      },
+      {
+        "name": "Lösungszeit Std",
+        "type": "number"
+      },
+      {
+        "name": "Zufriedenheit",
+        "type": "number"
+      }
+    ],
+    "rowCount": 1876
+  },
+  {
+    "id": "src_demo_traffic",
+    "name": "NordByte – Website & Marketing",
+    "type": "upload",
+    "file": "demo_traffic.csv",
+    "originalName": "demo_traffic.csv",
+    "created": "2026-12-17T19:41:25+00:00",
+    "columns": [
+      {
+        "name": "Datum",
+        "type": "date"
+      },
+      {
+        "name": "Kanal",
+        "type": "string"
+      },
+      {
+        "name": "Besucher",
+        "type": "number"
+      },
+      {
+        "name": "Sitzungen",
+        "type": "number"
+      },
+      {
+        "name": "Bestellungen",
+        "type": "number"
+      },
+      {
+        "name": "Conversion %",
+        "type": "number"
+      },
+      {
+        "name": "Marketingkosten",
+        "type": "number"
+      },
+      {
+        "name": "Absprungrate %",
+        "type": "number"
+      }
+    ],
+    "rowCount": 3575
+  }
+]

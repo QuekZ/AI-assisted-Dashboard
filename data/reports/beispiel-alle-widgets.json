@@ -1,0 +1,483 @@
+{
+  "id": "beispiel-alle-widgets",
+  "name": "Beispiel – Alle Widget-Typen",
+  "description": "NordByte Software · zeigt jeden verfügbaren Widget- und Diagrammtyp",
+  "settings": {
+    "refreshSeconds": 60
+  },
+  "filters": [
+    {
+      "id": "f1",
+      "column": "Produkt",
+      "label": "Produkt"
+    },
+    {
+      "id": "f2",
+      "column": "Region",
+      "label": "Region"
+    },
+    {
+      "id": "f3",
+      "column": "Kanal",
+      "label": "Kanal"
+    }
+  ],
+  "widgets": [
+    {
+      "id": "w001",
+      "type": "text",
+      "title": "",
+      "w": 6,
+      "h": 2,
+      "source": "",
+      "options": {
+        "content": "## NordByte Software – Beispiel-Report\nDieser Report enthält **jeden Widget-Typ** einmal: KPI, Tacho, Balken, Linie, Fläche, Kreis, Ring, Polar, Radar, Streuung, Tabellen und Text.\n- Oben über die **Report-Filter** z. B. nur ein Produkt anzeigen\n- Export als `JSON`, `PDF` und `PowerPoint` über die Titelleiste"
+      },
+      "filters": [],
+      "style": {
+        "variant": "flat",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w002",
+      "type": "kpi",
+      "title": "Umsatz gesamt",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_sales",
+      "options": {
+        "measure": "Umsatz",
+        "agg": "sum",
+        "format": "currency",
+        "decimals": 0,
+        "trendColumn": "Datum",
+        "trendGroup": "month"
+      },
+      "filters": [],
+      "style": {
+        "variant": "accent",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true,
+        "accentBar": true,
+        "color": "#b02a35"
+      }
+    },
+    {
+      "id": "w003",
+      "type": "kpi",
+      "title": "Gewinn",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_sales",
+      "options": {
+        "measure": "Gewinn",
+        "agg": "sum",
+        "format": "currency",
+        "decimals": 0,
+        "trendColumn": "Datum",
+        "trendGroup": "month"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true,
+        "accentBar": true,
+        "color": "#4fc1ff"
+      }
+    },
+    {
+      "id": "w004",
+      "type": "kpi",
+      "title": "Bestellungen",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_sales",
+      "options": {
+        "measure": "",
+        "agg": "count",
+        "format": "number",
+        "subtitle": "Anzahl Aufträge",
+        "trendColumn": "Datum",
+        "trendGroup": "month"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w005",
+      "type": "kpi",
+      "title": "Ø Warenkorb",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_sales",
+      "options": {
+        "measure": "Umsatz",
+        "agg": "avg",
+        "format": "currency",
+        "decimals": 2
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w006",
+      "type": "kpi",
+      "title": "Verkaufte Lizenzen",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_sales",
+      "options": {
+        "measure": "Lizenzen",
+        "agg": "sum",
+        "format": "number",
+        "target": 200000,
+        "subtitle": "Ziel: 200.000 Lizenzen"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true,
+        "color": "#4ec9b0"
+      }
+    },
+    {
+      "id": "w007",
+      "type": "kpi",
+      "title": "Ø Rabatt",
+      "w": 3,
+      "h": 2,
+      "source": "src_demo_sales",
+      "options": {
+        "measure": "Rabatt %",
+        "agg": "avg",
+        "format": "percent",
+        "decimals": 1
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w008",
+      "type": "line",
+      "title": "Umsatz pro Monat",
+      "w": 8,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Datum",
+        "dateGroup": "month",
+        "measures": [
+          "Umsatz",
+          "Gewinn"
+        ],
+        "agg": "sum",
+        "format": "currency",
+        "smooth": true,
+        "points": true
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w009",
+      "type": "gauge",
+      "title": "Ø Kundenbewertung",
+      "w": 4,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "measure": "Bewertung",
+        "agg": "avg",
+        "min": 1,
+        "max": 5,
+        "format": "number",
+        "decimals": 2
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w010",
+      "type": "bar",
+      "title": "Umsatz nach Produkt",
+      "w": 6,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Produkt",
+        "measures": [
+          "Umsatz"
+        ],
+        "agg": "sum",
+        "sort": "value-desc",
+        "format": "currency"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w011",
+      "type": "hbar",
+      "title": "Top 5 Produkte nach Gewinn",
+      "w": 6,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Produkt",
+        "measures": [
+          "Gewinn"
+        ],
+        "agg": "sum",
+        "sort": "value-desc",
+        "limit": 5,
+        "format": "currency"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "rot",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w012",
+      "type": "area",
+      "title": "Umsatz pro Quartal nach Kategorie",
+      "w": 8,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Datum",
+        "dateGroup": "quarter",
+        "measures": [
+          "Umsatz"
+        ],
+        "seriesBy": "Kategorie",
+        "agg": "sum",
+        "stacked": true,
+        "smooth": true,
+        "format": "currency"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w013",
+      "type": "pie",
+      "title": "Umsatz nach Vertriebskanal",
+      "w": 4,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Kanal",
+        "measure": "Umsatz",
+        "agg": "sum",
+        "sort": "value-desc",
+        "format": "currency"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w014",
+      "type": "doughnut",
+      "title": "Bestellungen nach Kundentyp",
+      "w": 4,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Kundentyp",
+        "measure": "",
+        "agg": "count",
+        "sort": "value-desc"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w015",
+      "type": "polar",
+      "title": "Lizenzen nach Lizenztyp",
+      "w": 4,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Lizenztyp",
+        "measure": "Lizenzen",
+        "agg": "sum",
+        "sort": "value-desc",
+        "format": "number"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "kontrast",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w016",
+      "type": "radar",
+      "title": "Umsatz je Region & Kundentyp",
+      "w": 4,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "dimension": "Region",
+        "measures": [
+          "Umsatz"
+        ],
+        "seriesBy": "Kundentyp",
+        "agg": "sum",
+        "format": "currency"
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w017",
+      "type": "scatter",
+      "title": "Marketingkosten vs. Bestellungen (pro Tag)",
+      "w": 6,
+      "h": 4,
+      "source": "src_demo_traffic",
+      "options": {
+        "xColumn": "Marketingkosten",
+        "yColumn": "Bestellungen",
+        "seriesBy": "Kanal",
+        "limit": 1500
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w018",
+      "type": "table",
+      "title": "Kennzahlen je Produkt (Pivot)",
+      "w": 6,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "mode": "grouped",
+        "dimension": "Produkt",
+        "measures": [
+          "Umsatz",
+          "Gewinn",
+          "Lizenzen"
+        ],
+        "agg": "sum",
+        "sort": "value-desc",
+        "format": "number",
+        "decimals": 0,
+        "dataBars": true
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    },
+    {
+      "id": "w019",
+      "type": "table",
+      "title": "Letzte Bestellungen",
+      "w": 12,
+      "h": 4,
+      "source": "src_demo_sales",
+      "options": {
+        "mode": "raw",
+        "columns": [
+          "Bestell-ID",
+          "Datum",
+          "Produkt",
+          "Lizenztyp",
+          "Kanal",
+          "Region",
+          "Kundentyp",
+          "Lizenzen",
+          "Umsatz",
+          "Gewinn"
+        ],
+        "limit": 50,
+        "decimals": 2
+      },
+      "filters": [],
+      "style": {
+        "variant": "default",
+        "palette": "studio",
+        "showLegend": true,
+        "showGrid": true
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "created": "2026-12-17T19:41:25+00:00",
+  "updated": "2026-12-17T19:41:25+00:00"
+}
