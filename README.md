@@ -10,6 +10,12 @@ The demo data comes from **NordByte Software**, a fictional software shop.
 
 > **Note:** The user interface is currently in German.
 
+### Dashboard
+![Dashboard with live widgets, date range picker and report filters](docs/screenshots/Screenshot1.png)
+
+### Editor
+![Editor with widget palette, report settings and drag & drop canvas](docs/screenshots/Screenshot2.png)
+
 ---
 
 ## Quick start
