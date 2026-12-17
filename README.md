@@ -1,97 +1,99 @@
 # AI-assisted Dashboard · Dashboard Studio
 
-Modulares, lokales Reporting-Dashboard: Live-Kacheln (Widgets), frei konfigurierbare Reports per Drag & Drop, Datenanbindung über CSV, Google Sheets und JSON-APIs sowie Export als **PDF** und **PowerPoint**.
+A modular, self-hosted reporting dashboard: live widgets, reports you build with drag & drop, data from CSV, Google Sheets and JSON APIs, and export to **PDF** and **PowerPoint**.
 
-Die Demodaten stammen vom fiktiven Software-Shop **NordByte Software**.
+The demo data comes from **NordByte Software**, a fictional software shop.
 
-![Stack](https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-4fc1ff) ![Backend](https://img.shields.io/badge/Backend-Python%203%20(stdlib)-6b0f16) ![Status](https://img.shields.io/badge/KI--Agenten-in%20Entwicklung-orange)
+![Stack](https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-4fc1ff) ![Backend](https://img.shields.io/badge/Backend-Python%203%20(stdlib)-6b0f16) ![Status](https://img.shields.io/badge/AI%20agents-in%20development-orange)
 
-> 🚧 **In Entwicklung: KI-Agenten.** Geplant ist die Anbindung von KI-Agenten (lokale Modelle), z. B. für automatische Report-Zusammenfassungen, Fragen an die Daten in natürlicher Sprache und Vorschläge für Widgets. Das Dashboard selbst ist voll funktionsfähig.
+> 🚧 **In development: AI agents.** The next step is connecting AI agents (local models) for automatic report summaries, natural-language questions about the data and widget suggestions. The dashboard itself is fully functional.
+
+> **Note:** The user interface is currently in German.
 
 ---
 
-## Schnellstart
+## Quick start
 
 ```bash
-python server.py          # öffnet http://127.0.0.1:8000 im Browser
+python server.py          # opens http://127.0.0.1:8000 in your browser
 ```
 
-Windows: Doppelklick auf `start.bat`. Benötigt wird nur **Python 3.9+**, es gibt keine weiteren Abhängigkeiten. Alle Frontend-Bibliotheken liegen lokal unter `static/vendor`, deshalb läuft die App auch offline.
+On Windows you can also double-click `start.bat`. All you need is **Python 3.9+**; there are no other dependencies. All frontend libraries are included in `static/vendor`, so the app also works offline.
 
-| Seite | URL |
+| Page | URL |
 |---|---|
-| Dashboard (Startseite) | `http://127.0.0.1:8000/` |
-| Admin-Panel | `http://127.0.0.1:8000/admin.html` |
+| Dashboard (start page) | `http://127.0.0.1:8000/` |
+| Admin panel (editor) | `http://127.0.0.1:8000/admin.html` |
 
-Demodaten neu erzeugen: `python tools/generate_demo.py`
+To regenerate the demo data: `python tools/generate_demo.py`
 
 ---
 
-## Funktionen
+## Features
 
-### Startseite (Viewer)
-- **Report-Auswahl** in der Titelleiste, Widgets zeigen die Daten live
-- **Zeitraum-Auswahl**: Schnellauswahl (7 Tage, 30 Tage, Monat, Quartal, Jahr, 12 Monate, Vorjahr) oder ein eigener Zeitraum per Kalender
-- **Report-Filter**: ein Filter für den ganzen Report, z. B. nur ein Produkt. Er wirkt auf alle Widgets, deren Datenquelle die Spalte enthält
-- **Live-Aktualisierung** im pro Report einstellbaren Intervall (pausierbar in der Statusleiste)
-- **Daten hinzufügen**: Popup für einen Google-Sheets-Link, einen CSV-Link oder einen CSV-Upload (Drag & Drop) mit Vorschau
-- **Export**: JSON (inkl. Datenquellen), PDF und PowerPoint
-- Pro Widget: Daten als CSV, als PNG speichern, Vollbild
+### Dashboard (viewer)
+- **Report picker** in the title bar; widgets show live data
+- **Date range picker**: presets (7 days, 30 days, month, quarter, year, 12 months, previous year) or a custom range from a calendar
+- **Report filters**: one filter for the whole report, e.g. a single product. It applies to every widget whose data source has that column
+- **Auto-refresh** at an interval set per report (can be paused from the status bar)
+- **Add data**: a dialog for a Google Sheets link, a CSV link or a CSV upload (drag & drop), with a preview
+- **Export**: JSON (including data sources), PDF and PowerPoint
+- Per widget: download the data as CSV, save as PNG, full-screen view
 
-### Admin-Panel
-- Reports **erstellen, umbenennen, duplizieren, löschen, importieren und exportieren**
-- Widgets aus der Palette **per Drag & Drop** auf die Arbeitsfläche ziehen, verschieben und über die Ecke **in der Größe ziehen** (12-Spalten-Raster)
-- Klick auf ein Widget öffnet links das **Eigenschaften-Panel**:
-  - Typ, Titel und Datenquelle
-  - Größe mit Presets
-  - Dimension, Kennzahlen, Aggregation, Serien-Aufteilung, Datumsgruppierung, Sortierung und Limit
-  - Spaltenauswahl, Widget-Filter, Zahlenformat
-  - Design: Kachelstil, Palette, eigene Farbe, Legende
-- Report-Einstellungen: Name, Beschreibung, Aktualisierungsintervall, Report-Filter
-- **Rückgängig** (Strg+Z), **Speichern** (Strg+S), Duplizieren (Strg+D), Entf zum Löschen
+### Admin panel (editor)
+- **Create, rename, duplicate, delete, import and export** reports
+- **Drag & drop** widgets from the palette onto the canvas, rearrange them and **resize** them from the corner (12-column grid)
+- Clicking a widget opens the **properties panel** on the left:
+  - type, title and data source
+  - size, with presets
+  - dimension, measures, aggregation, series split, date grouping, sorting and limit
+  - column selection, widget filters, number format
+  - design: tile style, color palette, custom color, legend
+- Report settings: name, description, refresh interval, date range picker on/off, date column, report filters
+- **Undo** (Ctrl+Z), **save** (Ctrl+S), duplicate (Ctrl+D), Delete key to remove a widget
 
-### Widget-Typen
-KPI (mit Trend ggü. Vorperiode und Zielwert) · Tacho · Balken · Balken horizontal · Linie · Fläche · Kreis · Ring · Polar · Radar · Streuung · Tabelle (Rohdaten oder Pivot mit Datenbalken) · Text (Markdown)
+### Widget types
+KPI (with trend vs. previous period and target) · Gauge · Bar · Horizontal bar · Line · Area · Pie · Doughnut · Polar area · Radar · Scatter · Table (raw data or pivot with data bars) · Text (Markdown)
 
-### Datenquellen
-| Typ | Beschreibung |
+### Data sources
+| Type | Description |
 |---|---|
-| CSV-Upload | Datei wird lokal unter `data/uploads` gespeichert |
-| CSV-Link | beliebige öffentlich erreichbare CSV-Datei |
-| Google Sheets | normaler Freigabe-Link („Jeder mit dem Link“) oder „Im Web veröffentlichen“; das Blatt wird über `gid` gewählt |
-| JSON-API | REST-Endpunkt, optional mit Pfad zur Liste (`data.items`) und Authorization-Header |
+| CSV upload | the file is stored locally in `data/uploads` |
+| CSV link | any publicly reachable CSV file |
+| Google Sheets | a regular share link ("Anyone with the link") or a "Publish to the web" link; the sheet is chosen by its `gid` |
+| JSON API | a REST endpoint, optionally with a path to the list (`data.items`) and an Authorization header |
 
-Trennzeichen (`;` `,` Tab), deutsches und englisches Zahlenformat sowie Datumsformate (`TT.MM.JJJJ`, ISO) werden automatisch erkannt. Externe Daten lädt der Python-Server, so gibt es keine CORS-Probleme. Er hält sie 30 Sekunden im Cache.
+Delimiters (`;` `,` tab), German and English number formats, and date formats (`DD.MM.YYYY`, ISO) are detected automatically. The Python server fetches external data, so there are no CORS issues, and caches it for 30 seconds.
 
-### Reports teilen
-Reports werden als JSON gespeichert (`data/reports/*.json`). Der **Export** bündelt den Report mit seinen Datenquellen: Hochgeladene CSV-Dateien werden eingebettet, Links bleiben Links. So kann eine andere Person die Datei in ihre eigene lokale Installation **importieren**. Ein Beispiel liegt unter `beispiele/Beispiel_Alle_Widgets.report.json`.
+### Sharing reports
+Reports are stored as JSON (`data/reports/*.json`). An **export** bundles the report with its data sources: uploaded CSV files are embedded, links stay links. Someone else can **import** the file into their own local installation. An example is in `beispiele/Beispiel_Alle_Widgets.report.json`.
 
 ---
 
-## Architektur
+## Architecture
 
 ```
-server.py                 Python-HTTP-Server (stdlib): statische Dateien + REST-API
+server.py                 Python HTTP server (stdlib): static files + REST API
 ├─ /api/reports           GET, POST, PUT, DELETE · /export · /import
 └─ /api/sources           GET, POST, DELETE · /{id}/data · /preview
 static/
-├─ index.html             Startseite (Viewer)
-├─ admin.html             Admin-Panel (Editor)
-├─ css/style.css          VS-Code-inspiriertes Dark Theme
+├─ index.html             Dashboard (viewer)
+├─ admin.html             Admin panel (editor)
+├─ css/style.css          Dark theme
 └─ js/
-   ├─ core.js             API-Client, UI-Helfer, Datenengine (Filter, Aggregation, Gruppierung)
-   ├─ widgets.js          Widget-Registry + Feld-Schemas → Panel wird automatisch erzeugt
-   ├─ sources.js          Dialoge für Datenquellen
-   ├─ export.js           PDF (jsPDF + html2canvas), PowerPoint (PptxGenJS, native Charts)
-   ├─ viewer.js           Logik der Startseite
-   └─ admin.js            Editor: Drag & Drop, Resize, Eigenschaften, Undo
-data/                     Reports, Quellen-Metadaten, Uploads
-tools/generate_demo.py    Demodaten-Generator (NordByte Software)
+   ├─ core.js             API client, UI helpers, data engine (filtering, aggregation, grouping)
+   ├─ widgets.js          Widget registry + field schemas → the properties panel is generated from them
+   ├─ sources.js          Data source dialogs
+   ├─ export.js           PDF (jsPDF + html2canvas), PowerPoint (PptxGenJS, native charts)
+   ├─ viewer.js           Dashboard logic
+   └─ admin.js            Editor: drag & drop, resizing, properties, undo
+data/                     Reports, data source metadata, uploads
+tools/generate_demo.py    Demo data generator (NordByte Software)
 ```
 
-**Modularität:** Ein neuer Widget-Typ ist ein Eintrag in `DS.widgets.TYPES` mit Feld-Schema und Defaults. Das Eigenschaften-Panel im Admin entsteht automatisch aus dem Schema.
+**Modularity:** a new widget type is one entry in `DS.widgets.TYPES` with a field schema and defaults. The admin properties panel is generated from that schema automatically.
 
-### Report-Format (gekürzt)
+### Report format (shortened)
 ```json
 {
   "id": "vertrieb-management",
@@ -111,9 +113,9 @@ tools/generate_demo.py    Demodaten-Generator (NordByte Software)
 ---
 
 ## Roadmap
-- Anbindung an KI-Agenten (lokale Modelle), z. B. für automatische Report-Zusammenfassungen und Fragen in natürlicher Sprache
-- Weitere Konnektoren (Datenbanken, Excel)
-- Benutzer und Rechte
+- AI agents (local models), e.g. for automatic report summaries and natural-language questions
+- More connectors (databases, Excel)
+- Users and permissions
 
-## Lizenzen der Bibliotheken
+## Third-party libraries
 Chart.js (MIT) · jsPDF (MIT) · html2canvas (MIT) · PptxGenJS (MIT) · VS Code Codicons (CC BY 4.0 / MIT)
