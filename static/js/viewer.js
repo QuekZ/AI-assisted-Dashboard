@@ -14,7 +14,8 @@
       <li>Backend: Python-Standardbibliothek (lokaler HTTP-Server, JSON-Speicher)</li>
       <li>Datenquellen: CSV-Upload, CSV-Link, Google Sheets, JSON-APIs</li>
       <li>Reports: JSON – import- & exportierbar inkl. Datenquellen</li>
-      <li>Export: PDF und PowerPoint (native, editierbare Diagramme)</li></ul>`,
+      <li>Export: PDF und PowerPoint (native, editierbare Diagramme)</li>
+      <li>KI-Agenten: E-Commerce-Analyse, UX-Analyse und Report-Builder – lokal über Ollama</li></ul>`,
   });
 
   /* ---------- Report-Liste ---------- */
@@ -166,6 +167,7 @@
   const renderCtx = () => ({ reportFilters: reportRules(), dateColumn: state.report.settings?.dateColumn || '' });
 
   /* ---------- Widgets ---------- */
+  const ASK = `<button class="btn icon ai-ask" data-act="ask" title="KI fragen: Fragen zu diesem Widget stellen"><i class="codicon codicon-sparkle"></i></button>`;
   const TOOLS = `
     <button class="btn icon" data-act="csv" title="Daten als CSV herunterladen"><i class="codicon codicon-desktop-download"></i></button>
     <button class="btn icon" data-act="png" title="Als Bild speichern"><i class="codicon codicon-file-media"></i></button>
@@ -181,7 +183,7 @@
     const grid = $('grid');
     grid.innerHTML = '';
     r.widgets.forEach((w) => {
-      const el = DS.widgets.create(w, { tools: TOOLS });
+      const el = DS.widgets.create(w, { tools: (w.type !== 'text' && w.source ? ASK : '') + TOOLS });
       el.querySelector('.widget-tools').addEventListener('click', (e) => onTool(e, el));
       grid.appendChild(el);
     });
@@ -196,6 +198,7 @@
     const els = [...$('grid').querySelectorAll('.widget')];
     await Promise.all(els.map((el) => DS.widgets.render(el, el._widget, renderCtx())));
     $('stUpdated').innerHTML = `<i class="codicon codicon-clock"></i>Stand ${DS.fmt.time()}`;
+    DS.ai?.contextChanged();
   }
 
   async function refresh(force = true) {
@@ -212,6 +215,7 @@
     const btn = e.target.closest('[data-act]');
     if (!btn) return;
     const w = el._widget;
+    if (btn.dataset.act === 'ask') return DS.ai?.askWidget(w, el);
     if (btn.dataset.act === 'csv') {
       const csv = DS.widgets.resultToCsv(el);
       if (!csv) return DS.ui.toast('Keine Daten vorhanden.', 'error');
@@ -288,6 +292,22 @@
   document.addEventListener('keydown', (e) => {
     if (e.key === 'F5' && !e.ctrlKey) { e.preventDefault(); refresh(true); }
   });
+
+  /* ---------- Schnittstelle für die KI-Agenten (ai.js) ---------- */
+  DS.host = {
+    page: 'viewer',
+    context: () => ({
+      reportId: state.report?.id || '', reportName: state.report?.name || '',
+      rules: state.report ? reportRules() : [], filterText: state.report ? filterText() : '',
+    }),
+    async addWidgets(widgets) {
+      const r = await DS.api.report(state.report.id);
+      r.widgets.push(...widgets);
+      await DS.api.saveReport(r);
+      await openReport(r.id);
+    },
+    openReport: (id) => loadReportList(id),
+  };
 
   /* ---------- Start ---------- */
   (async () => {

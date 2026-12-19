@@ -46,5 +46,29 @@ where python >nul 2>nul || (
   pause
   exit /b 1
 )
+
+rem ---- Ollama (lokale KI-Modelle fuer die Agenten) ----
+rem Adresse: OLLAMA_URL, sonst KI-Einstellungen (data\ai_settings.json), sonst Standard
+python tools\check_ollama.py
+if not errorlevel 1 (echo   [OK] Ollama laeuft - KI-Agenten verfuegbar. & goto run)
+
+where ollama >nul 2>nul || goto no_ollama
+echo   Starte Ollama ...
+start "Ollama" /min ollama serve
+set /a TRIES=0
+:wait_ollama
+python tools\check_ollama.py
+if not errorlevel 1 (echo   [OK] Ollama gestartet - KI-Agenten verfuegbar. & goto run)
+set /a TRIES+=1
+if !TRIES! geq 20 (echo   [!] Ollama konnte nicht gestartet werden - das Dashboard laeuft ohne KI-Agenten. & goto run)
+timeout /t 1 /nobreak >nul
+goto wait_ollama
+
+:no_ollama
+echo   [i] Ollama nicht gefunden - das Dashboard laeuft ohne KI-Agenten.
+echo       Installation: https://ollama.com/download  und dann:  ollama pull qwen3:8b
+
+:run
+echo.
 python server.py
 pause

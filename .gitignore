@@ -3,3 +3,11 @@ __pycache__/
 *.tmp
 # Eigene Uploads/Quellen nicht committen (Demo-Dateien schon)
 data/uploads/src_*.csv
+data/uploads/src_*.xlsx
+data/uploads/src_*.sqlite
+data/uploads/preview_*
+data/ai_settings.json
+# KI-Gedächtnis (eigene Analysen & Notizen)
+data/ai_memory/
+# Lokaler Linux-Starter (enthält absolute Pfade, wird von ./start.sh --install erzeugt)
+*.desktop

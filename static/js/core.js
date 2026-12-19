@@ -69,6 +69,14 @@ DS.util = {
       r.readAsText(file, 'utf-8');
     });
   },
+  /** Datei als Base64 (ohne „data:…;base64,“-Präfix) – für Excel- und Datenbankdateien. */
+  readBase64(file) {
+    return new Promise((resolve, reject) => {
+      const r = new FileReader();
+      r.onload = () => resolve(String(r.result).split(',')[1] || ''); r.onerror = () => reject(r.error);
+      r.readAsDataURL(file);
+    });
+  },
   fileSafe(s) { return String(s || 'report').replace(/[^\wäöüÄÖÜß -]+/g, '').trim().replace(/\s+/g, '_') || 'report'; },
 };
 

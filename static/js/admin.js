@@ -62,6 +62,7 @@
       renderSettings();
       renderCanvas();
       closeProps();
+      DS.ai?.contextChanged();
     } catch (e) { DS.ui.toast(e.message, 'error'); }
   }
 
@@ -712,6 +713,19 @@
     else if (e.key === 'Escape' && state.selected && !document.querySelector('.modal-backdrop')) closeProps();
   });
   window.addEventListener('beforeunload', (e) => { if (state.dirty) { e.preventDefault(); e.returnValue = ''; } });
+
+  /* ====================== Schnittstelle für die KI-Agenten (ai.js) ====================== */
+  DS.host = {
+    page: 'editor',
+    context: () => ({ reportId: state.report?.id || '', reportName: state.report?.name || '', rules: [], filterText: '' }),
+    async addWidgets(widgets) {
+      if (!state.report) throw new Error('Bitte zuerst einen Report öffnen.');
+      mutate(() => state.report.widgets.push(...widgets));
+      renderCanvas();
+      DS.ui.toast(`${widgets.length} Widget(s) eingefügt – mit Strg+S speichern, Strg+Z macht es rückgängig.`, 'success', 5000);
+    },
+    async openReport(id) { await loadReportList(); await openReport(id); },
+  };
 
   /* ====================== Start ====================== */
   (async () => {

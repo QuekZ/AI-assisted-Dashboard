@@ -91,20 +91,43 @@
   }
   function numOpts(o) { return { format: o.format, decimals: o.decimals === '' || o.decimals === undefined || o.decimals === null ? undefined : Number(o.decimals) }; }
 
+  /** Kleiner Markdown-Renderer: Überschriften, Listen (- / 1.), Tabellen, **fett**, *kursiv*, `code`, Links, ---. */
   function markdown(src) {
     const lines = esc(src || '').split('\n');
-    let html = '', inList = false;
+    let html = '', list = null, table = null;
     const inline = (s) => s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>')
       .replace(/`(.+?)`/g, '<code>$1</code>').replace(/\[(.+?)\]\((https?:[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+    const cells = (l) => l.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map((c) => c.trim());
+    const closeList = () => { if (list) { html += `</${list}>`; list = null; } };
+    const closeTable = () => {
+      if (!table) return;
+      html += `<table class="md-table"><thead><tr>${table.head.map((c) => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>${
+        table.rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+      table = null;
+    };
     for (const l of lines) {
-      const li = l.match(/^\s*[-*]\s+(.*)/);
-      if (li) { if (!inList) { html += '<ul>'; inList = true; } html += `<li>${inline(li[1])}</li>`; continue; }
-      if (inList) { html += '</ul>'; inList = false; }
-      const h = l.match(/^(#{1,3})\s+(.*)/);
-      if (h) html += `<h${h[1].length}>${inline(h[2])}</h${h[1].length}>`;
+      if (/^\s*\|.*\|\s*$/.test(l)) {
+        closeList();
+        if (!table) table = { head: cells(l), rows: [] };
+        else if (!/^\s*\|?[\s:|-]+\|?\s*$/.test(l)) table.rows.push(cells(l));
+        continue;
+      }
+      closeTable();
+      const ul = l.match(/^\s*[-*•]\s+(.*)/), ol = l.match(/^\s*\d+[.)]\s+(.*)/);
+      if (ul || ol) {
+        const tag = ul ? 'ul' : 'ol';
+        if (list !== tag) { closeList(); html += `<${tag}>`; list = tag; }
+        html += `<li>${inline((ul || ol)[1])}</li>`;
+        continue;
+      }
+      closeList();
+      const h = l.match(/^(#{1,4})\s+(.*)/);
+      if (h) { const n = Math.min(h[1].length, 3); html += `<h${n}>${inline(h[2])}</h${n}>`; }
+      else if (/^\s*(-{3,}|\*{3,})\s*$/.test(l)) html += '<hr>';
       else if (l.trim()) html += `<p>${inline(l)}</p>`;
     }
-    return html + (inList ? '</ul>' : '');
+    closeList(); closeTable();
+    return html;
   }
 
   /** Report-Filter nur auf Spalten anwenden, die es in dieser Quelle gibt. */
@@ -206,7 +229,7 @@
     const o = { ...TYPES.kpi.defaults, ...widget.options };
     const nf = numOpts(o);
     const val = DS.data.reduce(rows.map((r) => (o.measure ? r[o.measure] : 1)), o.measure ? o.agg : 'count');
-    let delta = '';
+    let delta = '', trend = null;
     if (o.trendColumn) {
       const per = DS.data.aggregate(rows, { dimension: o.trendColumn, dateGroup: o.trendGroup || 'month', measures: o.measure ? [o.measure] : [], agg: o.agg, sort: 'label' });
       let v = per.series[0]?.values || [];
@@ -220,6 +243,7 @@
         const cur = v[v.length - 1], prev = v[v.length - 2];
         const pct = prev ? ((cur - prev) / Math.abs(prev)) * 100 : 0;
         const up = pct >= 0;
+        trend = { periode: per.labels[per.labels.length - 1], wert: cur, vorperiode: per.labels[per.labels.length - 2], vorperiodeWert: prev, aenderungProzent: Math.round(pct * 10) / 10 };
         delta = `<span class="kpi-delta ${up ? 'up' : 'down'}"><i class="codicon codicon-arrow-${up ? 'up' : 'down'}" style="font-size:12px"></i> ${DS.fmt.number(Math.abs(pct), { decimals: 1 })} % ggü. ${esc(per.labels[per.labels.length - 2])}</span>`;
       }
     }
@@ -229,7 +253,7 @@
     body.innerHTML = `<div class="kpi">
       <div class="kpi-value" style="${widget.style?.color ? `color:${widget.style.color}` : ''}">${esc(o.prefix || '')}${DS.fmt.number(val, nf)}${esc(o.suffix || '')}</div>
       ${o.subtitle ? `<div class="kpi-sub">${esc(o.subtitle)}</div>` : ''}${delta}${bar}</div>`;
-    return { value: val };
+    return { value: val, ...(trend ? { trend } : {}), ...(target > 0 ? { ziel: target } : {}) };
   }
 
   function renderGauge(body, widget, rows, el) {
@@ -387,5 +411,5 @@
     return { id: DS.util.uid('w'), type, title: def.label, w: def.w, h: def.h, source: '', options: DS.util.clone(def.defaults), filters: [], style: { variant: 'default', palette: 'studio', showLegend: true, showGrid: true } };
   }
 
-  DS.widgets = { TYPES, create, applyFrame, render, resultToCsv, newWidget, measuresOf, sizeStyle };
+  DS.widgets = { TYPES, create, applyFrame, render, resultToCsv, newWidget, measuresOf, sizeStyle, markdown };
 })();

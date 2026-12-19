@@ -16,6 +16,7 @@ Start:  python server.py   ->  http://127.0.0.1:8000
 
 from __future__ import annotations
 
+import base64
 import csv
 import io
 import json
@@ -34,6 +35,12 @@ from http import HTTPStatus
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
+import connectors
+from ai import agents as ai_agents
+from ai import datatools as ai_data
+from ai import llm as ai_llm
+from ai import memory as ai_memory
+
 ROOT = Path(__file__).resolve().parent
 STATIC_DIR = ROOT / "static"
 DATA_DIR = ROOT / "data"
@@ -41,6 +48,8 @@ REPORTS_DIR = DATA_DIR / "reports"
 UPLOADS_DIR = DATA_DIR / "uploads"
 SOURCES_FILE = DATA_DIR / "sources.json"
 VERSION_FILE = ROOT / "VERSION"
+AI_SETTINGS_FILE = DATA_DIR / "ai_settings.json"
+AI_MEMORY_DIR = DATA_DIR / "ai_memory"
 
 HOST = os.environ.get("DASHBOARD_HOST", "127.0.0.1")
 PORT = int(os.environ.get("DASHBOARD_PORT", "8000"))
@@ -97,6 +106,7 @@ def ensure_dirs() -> None:
         d.mkdir(parents=True, exist_ok=True)
     if not SOURCES_FILE.exists():
         write_json(SOURCES_FILE, [])
+    ai_memory.init(AI_MEMORY_DIR)
 
 
 # --------------------------------------------------------------------------- #
@@ -244,7 +254,8 @@ def decode(raw: bytes) -> str:
 # --------------------------------------------------------------------------- #
 # Datenquellen
 # --------------------------------------------------------------------------- #
-SOURCE_TYPES = {"upload", "csv_url", "gsheet", "api"}
+SOURCE_TYPES = {"upload", "csv_url", "gsheet", "api", "xlsx", "sqlite"}
+FILE_TYPES = {"upload", "xlsx", "sqlite"}     # Typen, die eine Datei in data/uploads haben können
 
 
 def load_sources() -> list[dict]:
@@ -259,13 +270,50 @@ def get_source(source_id: str) -> dict | None:
     return next((s for s in load_sources() if s["id"] == source_id), None)
 
 
+def decode_b64(body: dict) -> bytes:
+    data = body.get("contentBase64")
+    if not isinstance(data, str) or not data.strip():
+        raise ValueError("Bitte zuerst eine Datei auswählen.")
+    if data.startswith("data:") and "," in data[:200]:
+        data = data.split(",", 1)[1]
+    try:
+        return base64.b64decode(data, validate=False)
+    except ValueError as exc:
+        raise ValueError("Die Datei konnte nicht gelesen werden.") from exc
+
+
+def read_excel(raw: bytes, sheet: str = "") -> dict:
+    p = connectors.read_xlsx(raw, sheet, parse_value, normalize_date)
+    return {"columns": infer_columns(p["rows"], p["header"]), "rows": p["rows"],
+            "sheet": p["sheet"], "sheets": p["sheets"]}
+
+
+def read_database(path: Path, src: dict) -> dict:
+    p = connectors.read_sqlite(path, str(src.get("table") or ""), str(src.get("query") or ""), normalize_date)
+    return {"columns": infer_columns(p["rows"], p["header"]), "rows": p["rows"],
+            "table": p["table"], "tables": p["tables"]}
+
+
+def sqlite_file(src: dict) -> Path:
+    """Hochgeladene Kopie (data/uploads) oder Pfad zu einer Datenbank auf diesem Rechner (live)."""
+    if src.get("file"):
+        return UPLOADS_DIR / src["file"]
+    path = str(src.get("path") or "").strip()
+    if not path:
+        raise ValueError("Bitte eine Datenbankdatei hochladen oder ihren Pfad angeben.")
+    return Path(path).expanduser()
+
+
 def fetch_source_data(src: dict, force: bool = False) -> dict:
     stype = src["type"]
     if stype == "upload":
         path = UPLOADS_DIR / src["file"]
         result = parse_csv_text(decode(path.read_bytes()))
     else:
+        local = UPLOADS_DIR / src["file"] if stype == "xlsx" else sqlite_file(src) if stype == "sqlite" else None
         cache_key = json.dumps(src, sort_keys=True)
+        if local is not None and local.exists():
+            cache_key += f"|{local.stat().st_mtime_ns}"   # geänderte Datei -> neu lesen
         cached = _remote_cache.get(cache_key)
         if cached and not force and time.time() - cached[0] < REMOTE_CACHE_SECONDS:
             return cached[1]
@@ -284,11 +332,42 @@ def fetch_source_data(src: dict, force: bool = False) -> dict:
                 headers["Authorization"] = src["authHeader"]
             raw, _ = http_get(src["url"], headers)
             result = parse_json_records(json.loads(decode(raw)), src.get("recordsPath", ""))
+        elif stype == "xlsx":
+            result = read_excel(local.read_bytes(), src.get("sheet", ""))
+        elif stype == "sqlite":
+            result = read_database(local, src)
         else:
             raise ValueError(f"Unbekannter Quelltyp: {stype}")
         _remote_cache[cache_key] = (time.time(), result)
     result = {**result, "fetchedAt": now_iso()}
     return result
+
+
+def preview_source(body: dict) -> dict:
+    """Vorschau ohne zu speichern (erste 8 Zeilen + Blätter/Tabellen zur Auswahl)."""
+    stype = body.get("type")
+    if stype == "upload":
+        data = parse_csv_text(body.get("content", ""))
+    elif stype == "xlsx":
+        data = read_excel(decode_b64(body), str(body.get("sheet") or ""))
+    elif stype == "sqlite" and body.get("contentBase64"):
+        tmp = UPLOADS_DIR / f"preview_{secrets.token_hex(4)}.sqlite"
+        tmp.write_bytes(decode_b64(body))
+        try:
+            data = read_database(tmp, body)
+        finally:
+            tmp.unlink(missing_ok=True)
+    elif stype == "sqlite":
+        data = read_database(sqlite_file(body), body)
+    else:
+        src = {"type": stype, "url": body.get("url", ""),
+               "recordsPath": body.get("recordsPath", ""), "authHeader": body.get("authHeader")}
+        data = fetch_source_data(src, force=True)
+    out = {"columns": data["columns"], "rows": data["rows"][:8], "rowCount": len(data["rows"])}
+    for k in ("sheet", "sheets", "table", "tables"):
+        if k in data:
+            out[k] = data[k]
+    return out
 
 
 def create_source(body: dict) -> dict:
@@ -306,6 +385,22 @@ def create_source(body: dict) -> dict:
         (UPLOADS_DIR / filename).write_text(content, encoding="utf-8")
         src["file"] = filename
         src["originalName"] = body.get("filename", "upload.csv")
+    elif stype == "xlsx":
+        raw = decode_b64(body)
+        src["file"] = f"{src['id']}.xlsx"
+        (UPLOADS_DIR / src["file"]).write_bytes(raw)
+        src["originalName"] = body.get("filename", "daten.xlsx")
+        src["sheet"] = str(body.get("sheet") or "")
+    elif stype == "sqlite":
+        if body.get("contentBase64"):
+            raw = decode_b64(body)
+            src["file"] = f"{src['id']}.sqlite"
+            (UPLOADS_DIR / src["file"]).write_bytes(raw)
+            src["originalName"] = body.get("filename", "daten.sqlite")
+        else:
+            src["path"] = str(sqlite_file(body))
+        src["table"] = str(body.get("table") or "")
+        src["query"] = str(body.get("query") or "").strip()
     else:
         url = (body.get("url") or "").strip()
         if not url:
@@ -319,9 +414,13 @@ def create_source(body: dict) -> dict:
     try:
         data = fetch_source_data(src, force=True)
     except Exception:
-        if stype == "upload":
+        if src.get("file"):
             (UPLOADS_DIR / src["file"]).unlink(missing_ok=True)
         raise
+    if stype == "xlsx":
+        src["sheet"] = data.get("sheet", "")
+    if stype == "sqlite" and not src["query"]:
+        src["table"] = data.get("table", "")
     src["columns"] = data["columns"]
     src["rowCount"] = len(data["rows"])
     with _lock:
@@ -337,7 +436,7 @@ def delete_source(source_id: str) -> bool:
         src = next((s for s in sources if s["id"] == source_id), None)
         if not src:
             return False
-        if src["type"] == "upload":
+        if src["type"] in FILE_TYPES and src.get("file"):
             (UPLOADS_DIR / src["file"]).unlink(missing_ok=True)
         save_sources([s for s in sources if s["id"] != source_id])
     return True
@@ -399,6 +498,9 @@ def export_bundle(report_id: str) -> dict:
         if src["type"] == "upload":
             entry["content"] = decode((UPLOADS_DIR / src["file"]).read_bytes())
             entry["filename"] = src.get("originalName", "daten.csv")
+        elif src["type"] in FILE_TYPES and src.get("file"):
+            entry["contentBase64"] = base64.b64encode((UPLOADS_DIR / src["file"]).read_bytes()).decode("ascii")
+            entry["filename"] = src.get("originalName", src["file"])
         sources.append(entry)
     return {"format": "dashboard-studio-report", "formatVersion": 1, "exportedAt": now_iso(),
             "report": report, "sources": sources}
@@ -426,6 +528,87 @@ def import_bundle(bundle: dict) -> dict:
         rid = None
     saved = save_report(report, rid)
     return {"report": saved, "warnings": warnings}
+
+
+# --------------------------------------------------------------------------- #
+# KI-Agenten (lokale Modelle über Ollama)
+# --------------------------------------------------------------------------- #
+PREFERRED_MODELS = ("qwen3:8b", "qwen2.5:7b", "llama3.1:8b", "granite3.3:8b", "mistral:7b")
+
+
+def load_ai_settings() -> dict:
+    s = {"url": ai_llm.DEFAULT_URL, "model": "", "temperature": 0.2, "think": False,
+         **read_json(AI_SETTINGS_FILE, {})}
+    if os.environ.get("OLLAMA_URL"):      # Umgebungsvariable hat Vorrang vor der gespeicherten Adresse
+        s["url"] = os.environ["OLLAMA_URL"].rstrip("/")
+    if not s["model"]:
+        try:   # bestes lokales Modell mit Tool-Unterstützung automatisch wählen
+            models = [m for m in ai_llm.list_models(s["url"]) if not m["remote"] and not m["embedding"]]
+            names = [m["name"] for m in models]
+            s["model"] = next((p for p in PREFERRED_MODELS if p in names), None) \
+                or next((m["name"] for m in models if m["tools"]), names[0] if names else "")
+        except ai_llm.LLMError:
+            pass
+    return s
+
+
+def save_ai_settings(body: dict) -> dict:
+    current = read_json(AI_SETTINGS_FILE, {})
+    if "url" in body:
+        url = str(body["url"]).strip().rstrip("/")
+        if url and not url.lower().startswith(("http://", "https://")):
+            raise ValueError("Die Ollama-Adresse muss mit http:// oder https:// beginnen.")
+        current["url"] = url or ai_llm.DEFAULT_URL
+    if "model" in body:
+        current["model"] = str(body["model"])[:120]
+    if "temperature" in body:
+        current["temperature"] = max(0.0, min(1.5, float(body["temperature"])))
+    if "think" in body:
+        current["think"] = bool(body["think"])
+    write_json(AI_SETTINGS_FILE, current)
+    return load_ai_settings()
+
+
+def ai_status() -> dict:
+    settings = load_ai_settings()
+    base = {"settings": settings, "agents": ai_agents.public_agents(),
+            "widgetSuggestions": ai_agents.WIDGET_SUGGESTIONS,
+            "memory": {a: {k: v for k, v in ai_memory.info(a).items() if k != "markdown"} for a in ai_agents.MEMORY_AGENTS}}
+    try:
+        return {"ok": True, "models": ai_llm.list_models(settings["url"]), **base}
+    except ai_llm.LLMError as exc:
+        return {"ok": False, "error": str(exc), "models": [], **base}
+
+
+def build_widget_context(body: dict) -> ai_data.DataContext:
+    """Nur die Quelle des Widgets; Dashboard-Filter plus die eigenen Filter des Widgets."""
+    widget = body.get("widget")
+    if not isinstance(widget, dict) or not widget.get("source"):
+        raise ValueError("Dieses Widget hat keine Datenquelle.")
+    src = get_source(str(widget["source"]))
+    if src is None:
+        raise ValueError("Die Datenquelle des Widgets gibt es nicht mehr.")
+    report = read_json(report_path(str(body["reportId"])), None) if body.get("reportId") else None
+    rules = [r for r in body.get("rules") or [] if isinstance(r, dict) and r.get("column")]
+    rules += [f for f in widget.get("filters") or []
+              if isinstance(f, dict) and f.get("column") and f.get("value") not in (None, "")]
+    return ai_data.DataContext([src], fetch_source_data, report, rules)
+
+
+def build_ai_context(body: dict) -> ai_data.DataContext:
+    """Datenkontext: Quellen des gewählten Reports (oder alle) plus die aktiven Dashboard-Filter."""
+    report = None
+    if body.get("reportId") and body.get("scope", "report") == "report":
+        report = read_json(report_path(str(body["reportId"])), None)
+    rules = [r for r in body.get("rules") or [] if isinstance(r, dict) and r.get("column")]
+    if body.get("sourceIds"):
+        wanted = set(body["sourceIds"])
+        sources = [s for s in load_sources() if s["id"] in wanted] or load_sources()
+    else:
+        sources = load_sources()
+    if not sources:
+        raise ValueError("Es gibt noch keine Datenquellen. Bitte zuerst Daten hinzufügen.")
+    return ai_data.DataContext(sources, fetch_source_data, report, rules)
 
 
 # --------------------------------------------------------------------------- #
@@ -458,6 +641,35 @@ class Handler(SimpleHTTPRequestHandler):
 
     def send_error_json(self, message: str, status=HTTPStatus.BAD_REQUEST):
         self.send_json({"error": message}, status)
+
+    def stream_agent(self, run):
+        """Führt einen Agenten aus und streamt seine Ereignisse als NDJSON (eine JSON-Zeile je Ereignis)."""
+        self.send_response(HTTPStatus.OK)
+        self.send_header("Content-Type", "application/x-ndjson; charset=utf-8")
+        self.send_header("X-Accel-Buffering", "no")
+        self.send_header("Connection", "close")
+        self.end_headers()
+        self.close_connection = True
+        started = time.time()
+
+        def emit(event: dict):
+            line = json.dumps(event, ensure_ascii=False, default=str) + "\n"
+            try:
+                self.wfile.write(line.encode("utf-8"))
+                self.wfile.flush()
+            except (BrokenPipeError, ConnectionResetError) as exc:
+                raise ai_agents.Cancelled() from exc
+
+        try:
+            run(emit)
+            emit({"type": "done", "seconds": round(time.time() - started, 1)})
+        except ai_agents.Cancelled:
+            sys.stderr.write(f"[{datetime.now():%H:%M:%S}] KI-Agent abgebrochen\n")
+        except Exception as exc:  # noqa: BLE001
+            try:
+                emit({"type": "error", "message": str(exc)})
+            except ai_agents.Cancelled:
+                pass
 
     def read_body(self):
         length = int(self.headers.get("Content-Length") or 0)
@@ -526,6 +738,49 @@ class Handler(SimpleHTTPRequestHandler):
                 path.unlink()
                 return self.send_json({"deleted": rid})
 
+        # ---------------- KI-Agenten ----------------
+        if res == "ai":
+            if method == "GET" and rid == "status":
+                return self.send_json(ai_status())
+            if rid == "settings":
+                if method == "GET":
+                    return self.send_json(load_ai_settings())
+                if method == "PUT":
+                    return self.send_json(save_ai_settings(self.read_body()))
+            if rid == "memory" and sub in ai_agents.MEMORY_AGENTS:
+                if method == "GET":
+                    return self.send_json(ai_memory.info(sub))
+                if method == "PUT":
+                    ai_memory.write(sub, str(self.read_body().get("markdown", "")))
+                    return self.send_json(ai_memory.info(sub))
+                if method == "DELETE":
+                    ai_memory.write(sub, "")
+                    return self.send_json(ai_memory.info(sub))
+            if method == "POST" and rid == "run" and sub == "widget":
+                body = self.read_body()
+                settings = load_ai_settings()
+                ctx = build_widget_context(body)
+                return self.stream_agent(lambda emit: ai_agents.run_widget(
+                    body["widget"], body.get("shown"), str(body.get("prompt", "")), body.get("history") or [],
+                    ctx, settings, emit))
+            if method == "POST" and rid == "run" and sub in ai_agents.AGENTS:
+                body = self.read_body()
+                settings = load_ai_settings()
+                if body.get("model"):
+                    settings["model"] = str(body["model"])
+                ctx = build_ai_context(body)
+                if sub == "builder":
+                    existing = None
+                    if body.get("extend") and body.get("reportId"):
+                        existing = read_json(report_path(str(body["reportId"])), None)
+                    return self.stream_agent(lambda emit: ai_agents.run_builder(
+                        str(body.get("prompt", "")), ctx, settings, emit, existing))
+                return self.stream_agent(lambda emit: ai_agents.run_analysis(
+                    sub, str(body.get("prompt", "")), ctx, settings, emit,
+                    use_memory=body.get("useMemory", True) is not False,
+                    save_memory=body.get("saveMemory", True) is not False))
+            raise FileNotFoundError
+
         # ---------------- Datenquellen ----------------
         if res == "sources":
             if method == "GET" and rid is None:
@@ -533,15 +788,7 @@ class Handler(SimpleHTTPRequestHandler):
             if method == "POST" and rid is None:
                 return self.send_json(create_source(self.read_body()), HTTPStatus.CREATED)
             if method == "POST" and rid == "preview":
-                body = self.read_body()
-                src = {"type": body.get("type"), "url": body.get("url", ""),
-                       "recordsPath": body.get("recordsPath", ""), "authHeader": body.get("authHeader")}
-                if src["type"] == "upload":
-                    data = parse_csv_text(body.get("content", ""))
-                else:
-                    data = fetch_source_data(src, force=True)
-                return self.send_json({"columns": data["columns"], "rows": data["rows"][:8],
-                                       "rowCount": len(data["rows"])})
+                return self.send_json(preview_source(self.read_body()))
             src = get_source(rid) if rid else None
             if src is None:
                 raise FileNotFoundError
@@ -575,11 +822,33 @@ class Handler(SimpleHTTPRequestHandler):
         self.route("DELETE")
 
 
+def print_ai_status() -> None:
+    """Beim Start kurz melden, ob die KI-Agenten nutzbar sind (Ollama erreichbar, Modell vorhanden)."""
+    settings = load_ai_settings()
+    try:
+        models = [m for m in ai_llm.list_models(settings["url"]) if not m["embedding"]]
+    except ai_llm.LLMError:
+        print(f"KI: Ollama nicht erreichbar unter {settings['url']} – das Dashboard läuft ohne KI-Agenten. "
+              "Installation: https://ollama.com/download, danach: ollama pull qwen3:8b", flush=True)
+        return
+    names = {m["name"] for m in models}
+    if not models:
+        print("KI: Ollama läuft, aber es ist kein Modell installiert. Empfohlen: ollama pull qwen3:8b", flush=True)
+    elif settings["model"] not in names:
+        print(f"KI: Das eingestellte Modell „{settings['model']}“ ist nicht installiert – "
+              "bitte in den KI-Einstellungen ein anderes wählen oder: ollama pull " + settings["model"], flush=True)
+    else:
+        tools = next(m["tools"] for m in models if m["name"] == settings["model"])
+        print(f"KI: Ollama verbunden · Modell {settings['model']}"
+              + ("" if tools else " (ohne Tool-Unterstützung – Agenten nutzen nur das Briefing)"), flush=True)
+
+
 def main():
     ensure_dirs()
     httpd = ThreadingHTTPServer((HOST, PORT), Handler)
     url = f"http://{HOST}:{PORT}"
     print(f"Dashboard Studio v{app_version()} läuft auf {url}  (Admin: {url}/admin.html)  –  Beenden mit Strg+C")
+    threading.Thread(target=print_ai_status, daemon=True).start()
     if "--no-browser" not in sys.argv:
         threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     try:
