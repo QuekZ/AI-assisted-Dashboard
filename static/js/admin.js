@@ -727,6 +727,8 @@
     async openReport(id) { await loadReportList(); await openReport(id); },
   };
 
+  document.addEventListener('ds:theme', () => { if (state.report) renderCanvas(); });
+
   /* ====================== Start ====================== */
   (async () => {
     DS.ui.section($('explorer'));

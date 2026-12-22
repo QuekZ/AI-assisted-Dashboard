@@ -222,7 +222,7 @@
       DS.util.download(`${DS.util.fileSafe(w.title)}.csv`, '\ufeff' + csv, 'text/csv;charset=utf-8');
     }
     if (btn.dataset.act === 'png') {
-      html2canvas(el, { backgroundColor: '#1a1a1b', scale: 2, logging: false }).then((c) => c.toBlob((b) => DS.util.download(`${DS.util.fileSafe(w.title)}.png`, b)));
+      html2canvas(el, { backgroundColor: DS.theme.chart().panel, scale: 2, logging: false }).then((c) => c.toBlob((b) => DS.util.download(`${DS.util.fileSafe(w.title)}.png`, b)));
     }
     if (btn.dataset.act === 'max') {
       const big = DS.widgets.create({ ...w }, {});
@@ -232,6 +232,8 @@
       DS.widgets.render(big, w, renderCtx());
     }
   }
+
+  document.addEventListener('ds:theme', () => { if (state.report) renderWidgets(); });
 
   /* ---------- Auto-Refresh ---------- */
   function setupAutoRefresh() {

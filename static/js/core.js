@@ -308,6 +308,32 @@ DS.api.get('/api/health').then((h) => {
 
 /* ---------------- Theme-Farben ---------------- */
 DS.theme = {
+  /** 'dark' oder 'light' (gesetzt per data-theme am <html>, gespeichert in localStorage) */
+  current() {
+    return document.documentElement?.dataset?.theme === 'light' ? 'light' : 'dark';
+  },
+  set(mode) {
+    document.documentElement.dataset.theme = mode === 'light' ? 'light' : 'dark';
+    try { localStorage.setItem('ds.theme', DS.theme.current()); } catch { /* privater Modus */ }
+    DS.theme.applyChart?.();
+    document.dispatchEvent(new CustomEvent('ds:theme', { detail: DS.theme.current() }));
+  },
+  toggle() { DS.theme.set(DS.theme.current() === 'light' ? 'dark' : 'light'); },
+  /** Farben für Diagramme & Exporte passend zum Design */
+  chart() {
+    return DS.theme.current() === 'light'
+      ? { text: '#5c6370', grid: '#e6e9ee', tooltipBg: '#ffffff', tooltipBorder: '#cdd3da', title: '#111419', body: '#2c313a',
+          panel: '#ffffff', page: '#f4f5f7', track: '#e3e7ec', pointLabels: '#4a515c', bright: '#111419', dim: '#6a717d', red: '#7a121b' }
+      : { text: '#9d9d9d', grid: '#232323', tooltipBg: '#1a1a1b', tooltipBorder: '#383838', title: '#e7e7e7', body: '#cccccc',
+          panel: '#1a1a1b', page: '#141414', track: '#2c2c30', pointLabels: '#bbbbbb', bright: '#e7e7e7', dim: '#8b8b8b', red: '#6b0f16' };
+  },
+  /** Im hellen Design kräftigere Varianten der Paletten (bessere Lesbarkeit auf Weiß) */
+  palettesLight: {
+    studio: ['#1c8ad6', '#a8242f', '#3b6fc4', '#14937a', '#c0632e', '#8e4aa8', '#a88a00', '#6b0f16', '#5f8f2f', '#1f6feb'],
+    blau: ['#1c8ad6', '#1f6feb', '#3b6fc4', '#14507f', '#5aa9e6', '#2b5d8a', '#0a6fb8', '#0e4a7a'],
+    rot: ['#a8242f', '#6b0f16', '#d4573f', '#861620', '#c0632e', '#4f0a10', '#c94452', '#a1260d'],
+    kontrast: ['#1c8ad6', '#a8242f', '#a88a00', '#14937a', '#8e4aa8', '#c0632e', '#2c313a', '#1f6feb'],
+  },
   palettes: {
     studio: ['#4fc1ff', '#b02a35', '#569cd6', '#4ec9b0', '#ce9178', '#c586c0', '#dcdcaa', '#6b0f16', '#b5cea8', '#3794ff'],
     blau: ['#4fc1ff', '#3794ff', '#569cd6', '#1b6fb5', '#9cdcfe', '#2b5d8a', '#75beff', '#0e4a7a'],
@@ -315,7 +341,8 @@ DS.theme = {
     kontrast: ['#4fc1ff', '#b02a35', '#dcdcaa', '#4ec9b0', '#c586c0', '#ce9178', '#ffffff', '#3794ff'],
   },
   colors(widget, n) {
-    const p = DS.theme.palettes[widget.style?.palette] || DS.theme.palettes.studio;
+    const set = DS.theme.current() === 'light' ? DS.theme.palettesLight : DS.theme.palettes;
+    const p = set[widget.style?.palette] || set.studio;
     const out = Array.from({ length: n }, (_, i) => p[i % p.length]);
     if (widget.style?.color) out[0] = widget.style.color;
     return out;
@@ -325,3 +352,10 @@ DS.theme = {
     return `rgba(${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}, ${a})`;
   },
 };
+
+/* Umschalter in der Titelleiste (alle Seiten) */
+if (typeof document.addEventListener === 'function') {
+  document.addEventListener('click', (e) => {
+    if (e.target.closest?.('[data-theme-toggle]')) DS.theme.toggle();
+  });
+}

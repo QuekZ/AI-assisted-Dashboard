@@ -4,7 +4,7 @@ A modular, self-hosted reporting dashboard: live widgets, reports you build with
 
 The demo data comes from **NordByte Software**, a fictional software shop.
 
-![Stack](https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-4fc1ff) ![Backend](https://img.shields.io/badge/Backend-Python%203%20(stdlib)-6b0f16) ![AI](https://img.shields.io/badge/AI%20agents-local%20via%20Ollama-4ec9b0)
+[![Tests](https://github.com/QuekZ/AI-assisted-Dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/QuekZ/AI-assisted-Dashboard/actions/workflows/tests.yml) ![Stack](https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-4fc1ff) ![Backend](https://img.shields.io/badge/Backend-Python%203%20(stdlib)-6b0f16) ![AI](https://img.shields.io/badge/AI%20agents-local%20via%20Ollama-4ec9b0)
 
 > 🤖 **AI agents (local models).** Three agents run on your own machine through [Ollama](https://ollama.com): an **e-commerce analyst**, a **UX analyst** and a **report builder** that creates new reports with widgets from a plain-language description. The analysts keep a **memory** of earlier analyses, and every widget has an **"ask the AI"** button. No data leaves your computer. See [AI agents](#ai-agents).
 
@@ -65,6 +65,7 @@ To regenerate the demo data: `python tools/generate_demo.py`
 - **Auto-refresh** at an interval set per report (can be paused from the status bar)
 - **Add data**: a dialog for a Google Sheets link, a CSV link, a CSV or Excel upload (drag & drop), a SQLite database or a JSON API, with a preview
 - **Export**: JSON (including data sources), PDF and PowerPoint
+- **Light and dark theme**: switch with the button in the title bar; the choice is saved in the browser, and PDF/PowerPoint exports use the active theme
 - Per widget: **ask the AI** about it (✨ button), download the data as CSV, save as PNG, full-screen view
 
 ### Admin panel (editor)
@@ -179,6 +180,22 @@ start.bat · start.sh      Launchers (Windows / Linux): update check, Ollama che
   }]
 }
 ```
+
+---
+
+## Tests
+
+The tests run automatically on GitHub Actions on every push and pull request (Ubuntu and Windows, Python 3.9 and 3.13, Node 22). They need no extra packages.
+
+```bash
+# Python: parsing, connectors (Excel, SQLite), REST API, AI tools, demo reports
+python -m unittest discover -s tests -t tests -v
+
+# JavaScript: filters, aggregation, formatting and theme helpers in core.js
+node --test "tests/js/*.test.mjs"
+```
+
+The AI tests do not need Ollama. They check the data tools, the memory and the fact check, and what happens when no model server is reachable.
 
 ---
 

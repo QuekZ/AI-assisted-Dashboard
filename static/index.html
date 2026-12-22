@@ -6,6 +6,7 @@
   <title>Dashboard Studio</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%239b1c24'/><rect x='3' y='8' width='2' height='5' fill='white'/><rect x='7' y='5' width='2' height='8' fill='white'/><rect x='11' y='3' width='2' height='10' fill='%234fc1ff'/></svg>">
   <link rel="stylesheet" href="vendor/codicon.css">
+  <script>document.documentElement.dataset.theme = localStorage.getItem("ds.theme") || "dark";</script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -22,6 +23,7 @@
     <button class="btn" id="btnPdf" title="Als PDF exportieren"><i class="codicon codicon-file-pdf"></i>PDF</button>
     <button class="btn" id="btnPptx" title="Als PowerPoint exportieren"><i class="codicon codicon-preview"></i>PowerPoint</button>
     <span class="sep"></span>
+    <button class="btn icon theme-toggle" data-theme-toggle title="Helles / dunkles Design umschalten"><i class="codicon codicon-color-mode ic-dark"></i><i class="codicon codicon-color-mode ic-light" style="transform:scaleX(-1)"></i></button>
     <a class="btn blue" id="btnEdit" href="admin.html"><i class="codicon codicon-edit"></i>Bearbeiten</a>
   </header>
 

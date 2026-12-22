@@ -3,13 +3,21 @@
    PowerPoint: Diagramme werden als native, editierbare Office-Charts erzeugt.
    ========================================================================== */
 (() => {
-  const BG = '141414', PANEL = '1A1A1B', RED = '6B0F16', BLUE = '4FC1FF', TEXT = 'CCCCCC', DIM = '8B8B8B', BRIGHT = 'E7E7E7';
+  // Exporte übernehmen das aktuelle Design (hell oder dunkel)
+  let BG, PANEL, RED, BLUE, TEXT, DIM, BRIGHT, GRID, LINE;
+  function usePalette() {
+    const light = DS.theme.current() === 'light';
+    [BG, PANEL, RED, BLUE, TEXT, DIM, BRIGHT, GRID, LINE] = light
+      ? ['F4F5F7', 'FFFFFF', '7A121B', '0A6FB8', '2C313A', '6A717D', '111419', 'E1E4E9', 'CDD3DA']
+      : ['141414', '1A1A1B', '6B0F16', '4FC1FF', 'CCCCCC', '8B8B8B', 'E7E7E7', '282828', '2E2E2E'];
+  }
   const hex = (c) => String(c || '').replace('#', '').toUpperCase();
 
   async function captureGrid(gridEl) {
+    usePalette();
     document.body.classList.add('exporting');
     try {
-      return await html2canvas(gridEl, { backgroundColor: '#141414', scale: 2, logging: false, useCORS: true });
+      return await html2canvas(gridEl, { backgroundColor: '#' + BG, scale: 2, logging: false, useCORS: true });
     } finally {
       document.body.classList.remove('exporting');
     }
@@ -17,6 +25,7 @@
 
   /* ------------------------------ PDF ------------------------------ */
   async function toPdf({ report, gridEl, filterText }) {
+    usePalette();
     const { jsPDF } = window.jspdf;
     const canvas = await captureGrid(gridEl);
     const pdf = new jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' });
@@ -49,10 +58,10 @@
     const pages = breaks.length - 1;
     for (let p = 0; p < pages; p++) {
       if (p) pdf.addPage();
-      pdf.setFillColor('#141414'); pdf.rect(0, 0, W, H, 'F');
-      pdf.setFillColor('#6b0f16'); pdf.rect(0, 0, W, 1.6, 'F');
-      pdf.setTextColor('#e7e7e7'); pdf.setFontSize(15); pdf.text(report.name || 'Report', M, 11);
-      pdf.setFontSize(8.5); pdf.setTextColor('#8b8b8b');
+      pdf.setFillColor('#' + BG); pdf.rect(0, 0, W, H, 'F');
+      pdf.setFillColor('#' + RED); pdf.rect(0, 0, W, 1.6, 'F');
+      pdf.setTextColor('#' + BRIGHT); pdf.setFontSize(15); pdf.text(report.name || 'Report', M, 11);
+      pdf.setFontSize(8.5); pdf.setTextColor('#' + DIM);
       pdf.text([report.description, filterText ? `Filter: ${filterText}` : ''].filter(Boolean).join('   ·   ').slice(0, 180), M, 16);
       pdf.text(`Stand: ${new Date().toLocaleString('de-DE')}`, W - M, 11, { align: 'right' });
 
@@ -62,7 +71,7 @@
       slice.getContext('2d').drawImage(canvas, 0, sy, canvas.width, sh, 0, 0, canvas.width, sh);
       pdf.addImage(slice.toDataURL('image/jpeg', 0.92), 'JPEG', M, headerH, availW, sh * scale);
 
-      pdf.setFontSize(8); pdf.setTextColor('#8b8b8b');
+      pdf.setFontSize(8); pdf.setTextColor('#' + DIM);
       pdf.text('Dashboard Studio', M, H - 4);
       pdf.text(`Seite ${p + 1} / ${pages}`, W - M, H - 4, { align: 'right' });
     }
@@ -77,6 +86,7 @@
   }
 
   async function toPptx({ report, gridEl, filterText }) {
+    usePalette();
     const pptx = new PptxGenJS();
     pptx.layout = 'LAYOUT_WIDE';            // 13,33 x 7,5 Zoll
     pptx.title = report.name;
@@ -131,7 +141,7 @@
           lineSmooth: !!o.smooth, lineDataSymbol: wdg.type === 'line' && o.points !== false ? 'circle' : 'none', lineSize: 2,
           showLegend: circular || r.series.length > 1, legendPos: circular ? 'r' : 'b', legendColor: TEXT, legendFontSize: 11,
           catAxisLabelColor: TEXT, valAxisLabelColor: TEXT, catAxisLabelFontSize: 10, valAxisLabelFontSize: 10,
-          valGridLine: { color: '282828', size: 0.5 }, catGridLine: { style: 'none' },
+          valGridLine: { color: GRID, size: 0.5 }, catGridLine: { style: 'none' },
           catAxisLineShow: false, valAxisLineShow: false, valAxisLabelFormatCode: '#,##0',
           showPercent: circular, showValue: false, dataLabelColor: 'FFFFFF', dataLabelFontSize: 10,
           holeSize: 60, dataBorder: { pt: 1, color: BG },
@@ -143,13 +153,13 @@
         const rows = r.data.slice(0, 14).map((row) => row.map((v) => ({
           text: typeof v === 'number' ? DS.fmt.number(v, nf) : String(v ?? ''),
           options: { align: typeof v === 'number' ? 'right' : 'left', color: TEXT, fill: { color: PANEL } } })));
-        s.addTable([r.header.map((hd) => ({ text: String(hd), options: { bold: true, color: BRIGHT, fill: { color: RED } } })), ...rows],
-          { x: 0.5, y: 0.95, w: 12.3, fontSize: 11, fontFace: 'Segoe UI', border: { type: 'solid', pt: 0.5, color: '2E2E2E' }, autoPage: false, rowH: 0.34 });
+        s.addTable([r.header.map((hd) => ({ text: String(hd), options: { bold: true, color: 'FFFFFF', fill: { color: RED } } })), ...rows],
+          { x: 0.5, y: 0.95, w: 12.3, fontSize: 11, fontFace: 'Segoe UI', border: { type: 'solid', pt: 0.5, color: LINE }, autoPage: false, rowH: 0.34 });
         if (r.data.length > 14) s.addText(`… ${r.data.length - 14} weitere Zeilen`, { x: 0.5, y: 6.6, w: 6, h: 0.3, fontSize: 10, color: DIM });
       } else if (wdg.type === 'kpi') {
         const val = el.querySelector('.kpi-value')?.textContent || '';
         const subs = [...el.querySelectorAll('.kpi-sub, .kpi-delta')].map((x) => x.textContent.trim()).join('\n');
-        s.addShape(pptx.ShapeType.rect, { x: 3.4, y: 2.0, w: 6.5, h: 3.2, fill: { color: PANEL }, line: { color: '2E2E2E' } });
+        s.addShape(pptx.ShapeType.rect, { x: 3.4, y: 2.0, w: 6.5, h: 3.2, fill: { color: PANEL }, line: { color: LINE } });
         s.addShape(pptx.ShapeType.rect, { x: 3.4, y: 2.0, w: 0.08, h: 3.2, fill: { color: RED } });
         s.addText(val, { x: 3.6, y: 2.3, w: 6.1, h: 1.6, fontSize: 60, bold: true, color: wdg.style?.color ? hex(wdg.style.color) : BRIGHT, align: 'center' });
         s.addText(subs, { x: 3.6, y: 3.9, w: 6.1, h: 1.1, fontSize: 14, color: DIM, align: 'center' });

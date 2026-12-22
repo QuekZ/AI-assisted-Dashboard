@@ -6,6 +6,7 @@
   <title>Admin – Dashboard Studio</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%239b1c24'/><rect x='3' y='8' width='2' height='5' fill='white'/><rect x='7' y='5' width='2' height='8' fill='white'/><rect x='11' y='3' width='2' height='10' fill='%234fc1ff'/></svg>">
   <link rel="stylesheet" href="vendor/codicon.css">
+  <script>document.documentElement.dataset.theme = localStorage.getItem("ds.theme") || "dark";</script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -18,6 +19,7 @@
     <button class="btn" id="btnUndo" title="Rückgängig (Strg+Z)"><i class="codicon codicon-discard"></i></button>
     <button class="btn" id="btnAddData"><i class="codicon codicon-database"></i>Datenquelle hinzufügen</button>
     <a class="btn" id="btnView" href="index.html" title="Report auf der Startseite ansehen"><i class="codicon codicon-open-preview"></i>Ansehen</a>
+    <button class="btn icon theme-toggle" data-theme-toggle title="Helles / dunkles Design umschalten"><i class="codicon codicon-color-mode ic-dark"></i><i class="codicon codicon-color-mode ic-light" style="transform:scaleX(-1)"></i></button>
     <button class="btn primary" id="btnSave" title="Speichern (Strg+S)"><i class="codicon codicon-save"></i>Speichern</button>
   </header>
 

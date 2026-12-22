@@ -4,20 +4,23 @@
 (() => {
   const { esc } = DS.util;
 
-  /* ---------- Chart.js Grundeinstellungen im VS-Code-Look ---------- */
-  if (window.Chart) {
-    Chart.defaults.color = '#9d9d9d';
-    Chart.defaults.borderColor = '#232323';
+  /* ---------- Chart.js Grundeinstellungen passend zum Design (hell/dunkel) ---------- */
+  DS.theme.applyChart = () => {
+    if (!window.Chart) return;
+    const c = DS.theme.chart();
+    Chart.defaults.color = c.text;
+    Chart.defaults.borderColor = c.grid;
     Chart.defaults.font.family = getComputedStyle(document.documentElement).getPropertyValue('--font') || 'Segoe UI';
     Chart.defaults.font.size = 11;
-    Chart.defaults.plugins.tooltip.backgroundColor = '#1a1a1b';
-    Chart.defaults.plugins.tooltip.borderColor = '#383838';
+    Chart.defaults.plugins.tooltip.backgroundColor = c.tooltipBg;
+    Chart.defaults.plugins.tooltip.borderColor = c.tooltipBorder;
     Chart.defaults.plugins.tooltip.borderWidth = 1;
-    Chart.defaults.plugins.tooltip.titleColor = '#e7e7e7';
-    Chart.defaults.plugins.tooltip.bodyColor = '#cccccc';
+    Chart.defaults.plugins.tooltip.titleColor = c.title;
+    Chart.defaults.plugins.tooltip.bodyColor = c.body;
     Chart.defaults.plugins.legend.labels.boxWidth = 10;
     Chart.defaults.plugins.legend.labels.boxHeight = 10;
-  }
+  };
+  DS.theme.applyChart();
 
   /* ---------- Wiederverwendbare Felddefinitionen ---------- */
   const AGG = { key: 'agg', label: 'Aggregation', type: 'select', options: [
@@ -183,14 +186,14 @@
       return { result: agg, config: {
         type: t === 'polar' ? 'polarArea' : t,
         data: { labels: agg.labels, datasets: [{ label: agg.series[0]?.name, data: agg.series[0]?.values || [],
-          backgroundColor: t === 'polar' ? colors.map((c) => DS.theme.alpha(c, .65)) : colors, borderColor: '#1a1a1b', borderWidth: 2 }] },
+          backgroundColor: t === 'polar' ? colors.map((c) => DS.theme.alpha(c, .65)) : colors, borderColor: DS.theme.chart().panel, borderWidth: 2 }] },
         options: { ...base, cutout: t === 'doughnut' ? '62%' : undefined,
           plugins: { ...base.plugins, legend: { display: legend, position: 'right' },
             tooltip: { callbacks: { label: (c) => {
               const sum = c.dataset.data.reduce((a, b) => a + b, 0);
               return `${c.label}: ${DS.fmt.number(c.raw, nf)} (${DS.fmt.number(sum ? (c.raw / sum) * 100 : 0, { decimals: 1 })} %)`;
             } } } },
-          scales: t === 'polar' ? { r: { grid: { color: '#282828' }, ticks: { backdropColor: 'transparent', callback: (v) => DS.fmt.number(v, { format: 'compact' }) } } } : undefined },
+          scales: t === 'polar' ? { r: { grid: { color: DS.theme.chart().grid }, ticks: { backdropColor: 'transparent', callback: (v) => DS.fmt.number(v, { format: 'compact' }) } } } : undefined },
       } };
     }
 
@@ -199,7 +202,7 @@
         type: 'radar',
         data: { labels: agg.labels, datasets: agg.series.map((s, i) => ({ label: s.name, data: s.values, borderColor: colors[i],
           backgroundColor: DS.theme.alpha(colors[i], .18), pointBackgroundColor: colors[i], borderWidth: 2 })) },
-        options: { ...base, scales: { r: { grid: { color: '#282828' }, angleLines: { color: '#282828' }, pointLabels: { color: '#bbb' },
+        options: { ...base, scales: { r: { grid: { color: DS.theme.chart().grid }, angleLines: { color: DS.theme.chart().grid }, pointLabels: { color: DS.theme.chart().pointLabels },
           ticks: { backdropColor: 'transparent', callback: (v) => DS.fmt.number(v, { format: 'compact' }) } } } },
       } };
     }
@@ -268,7 +271,7 @@
       <div class="kpi-value">${DS.fmt.number(val, nf)}</div><div class="kpi-sub">${DS.fmt.number(min, nf)} – ${DS.fmt.number(max, nf)}</div></div>`;
     el._chart = new Chart(body.querySelector('canvas'), {
       type: 'doughnut',
-      data: { datasets: [{ data: [clamped - min, max - clamped], backgroundColor: [color, '#2c2c30'], borderWidth: 0 }] },
+      data: { datasets: [{ data: [clamped - min, max - clamped], backgroundColor: [color, DS.theme.chart().track], borderWidth: 0 }] },
       options: { responsive: true, maintainAspectRatio: false, rotation: -90, circumference: 180, cutout: '76%',
         layout: { padding: { bottom: 10 } }, plugins: { legend: { display: false }, tooltip: { enabled: false } }, animation: { duration: 500 } },
     });
@@ -335,7 +338,7 @@
     el.style.cssText = sizeStyle(widget);
     const st = widget.style || {};
     el.className = `widget style-${st.variant || 'default'}${el.classList.contains('selected') ? ' selected' : ''}`;
-    if (st.accentBar) el.style.setProperty('--w-accent', st.color || '#6b0f16');
+    if (st.accentBar) el.style.setProperty('--w-accent', st.color || 'var(--red)');
     const hasFilter = (widget.filters || []).some((f) => f.column && f.value !== '');
     el.innerHTML = `
       <div class="widget-head">

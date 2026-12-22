@@ -1,0 +1,35 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  python:
+    name: Python ${{ matrix.python }} · ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Python-Tests (Parser, Excel/SQLite, REST-API, KI-Bausteine, Demo-Reports)
+        run: python -m unittest discover -s tests -t tests -v
+
+  javascript:
+    name: JavaScript (Node 22)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Syntax aller Frontend-Dateien prüfen
+        run: for f in static/js/*.js; do node --check "$f"; done
+      - name: JS-Tests (Datenengine core.js)
+        run: node --test "tests/js/*.test.mjs"
