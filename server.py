@@ -19,10 +19,12 @@ from __future__ import annotations
 import base64
 import csv
 import io
+import ipaddress
 import json
 import os
 import re
 import secrets
+import socket
 import sys
 import threading
 import time
@@ -30,7 +32,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import webbrowser
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from http import HTTPStatus
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -56,6 +58,8 @@ PORT = int(os.environ.get("DASHBOARD_PORT", "8000"))
 MAX_BODY = 25 * 1024 * 1024          # 25 MB
 REMOTE_CACHE_SECONDS = 30            # Cache für externe Quellen
 REMOTE_TIMEOUT = 20
+# Zusätzlich erlaubte Hostnamen (kommagetrennt), z. B. hinter einem Reverse-Proxy
+ALLOWED_HOSTS = {h.strip().lower() for h in os.environ.get("DASHBOARD_ALLOWED_HOSTS", "").split(",") if h.strip()}
 
 ID_RE = re.compile(r"^[a-zA-Z0-9_-]{1,80}$")
 _lock = threading.Lock()
@@ -88,17 +92,30 @@ def slugify(text: str) -> str:
     return text[:40] or "report"
 
 
+def retry_locked(fn):
+    """Windows sperrt Dateien kurz, während ein anderer Thread sie liest oder ersetzt – dann erneut versuchen."""
+    for _ in range(50):
+        try:
+            return fn()
+        except PermissionError:
+            time.sleep(0.02)
+    return fn()
+
+
 def read_json(path: Path, default):
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
+        return json.loads(retry_locked(lambda: path.read_text(encoding="utf-8")))
     except (FileNotFoundError, json.JSONDecodeError):
         return default
 
 
 def write_json(path: Path, data) -> None:
-    tmp = path.with_suffix(path.suffix + ".tmp")
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(path)
+    tmp = path.with_name(f"{path.name}.{secrets.token_hex(4)}.tmp")   # eindeutig je Schreibvorgang
+    try:
+        tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+        retry_locked(lambda: tmp.replace(path))
+    finally:
+        tmp.unlink(missing_ok=True)
 
 
 def ensure_dirs() -> None:
@@ -106,6 +123,8 @@ def ensure_dirs() -> None:
         d.mkdir(parents=True, exist_ok=True)
     if not SOURCES_FILE.exists():
         write_json(SOURCES_FILE, [])
+    if any(not is_demo(s) for s in read_json(SOURCES_FILE, [])):
+        save_sources(load_sources())      # ältere Installation: eigene Quellen in die lokale Datei verschieben
     ai_memory.init(AI_MEMORY_DIR)
 
 
@@ -117,8 +136,68 @@ _EN_NUMBER = re.compile(r"^-?\d{1,3}(,\d{3})+(\.\d+)?$")
 _DATE = re.compile(r"^\d{4}-\d{2}-\d{2}([ T].*)?$|^\d{1,2}\.\d{1,2}\.\d{2,4}$")
 
 
-def parse_value(raw):
-    """Wandelt einen CSV-Zellwert in int/float/str um (dt. & engl. Zahlenformat)."""
+_THOUSANDS_DOT = re.compile(r"^-?[1-9]\d{0,2}(\.\d{3})+$")      # 1.234 – deutsch Tausend, englisch 1,234
+_THOUSANDS_COMMA = re.compile(r"^-?[1-9]\d{0,2}(,\d{3})+$")    # 1,234 – englisch Tausend, deutsch 1,234
+_LEADING_ZERO = re.compile(r"^0\d*[1-9]\d*$")                 # 01067 – Postleitzahl oder Kennung, keine Menge
+_PLAIN_INT = re.compile(r"^-?\d+$")
+
+
+def strip_units(v: str) -> str:
+    return v.replace("€", "").replace("%", "").replace("\u00a0", "").strip()
+
+
+def decimal_hint(values) -> str | None:
+    """Dezimalzeichen (',' oder '.') aus eindeutigen Zahlen ableiten; None, wenn alle mehrdeutig sind (1.234)."""
+    votes = {",": 0, ".": 0}
+    for v in values:
+        s = strip_units(v)
+        if "," in s and "." in s:
+            if _DE_NUMBER.match(s):
+                votes[","] += 1
+            elif _EN_NUMBER.match(s):
+                votes["."] += 1
+        elif re.fullmatch(r"-?\d*(,\d+)+", s):
+            if _THOUSANDS_COMMA.match(s):
+                votes["."] += s.count(",") > 1        # 1,234,567 ist eindeutig, 1,234 nicht
+            elif s.count(",") == 1:
+                votes[","] += 1
+        elif re.fullmatch(r"-?\d*(\.\d+)+", s):
+            if _THOUSANDS_DOT.match(s):
+                votes[","] += s.count(".") > 1
+            elif s.count(".") == 1:
+                votes["."] += 1
+    if votes[","] == votes["."]:
+        return None
+    return max(votes, key=votes.get)
+
+
+def convert_rows(rows: list[dict], names: list[str], default: str | None = None) -> list[dict]:
+    """Textwerte spaltenweise in Zahlen/ISO-Daten umwandeln.
+
+    Ob „1.234“ Tausend oder eine Dezimalzahl ist, zeigt nur der Zusammenhang: zuerst die Spalte,
+    dann die ganze Tabelle, sonst `default`. Spalten mit führenden Nullen (PLZ) bleiben Text.
+    """
+    texts = {n: [r[n] for r in rows if isinstance(r.get(n), str) and r[n].strip()] for n in names}
+    hints = {n: decimal_hint(vals) for n, vals in texts.items()}
+    known = [h for h in hints.values() if h]
+    table_hint = max(set(known), key=known.count) if known and known.count(",") != known.count(".") else default
+    for n in names:
+        decimal = hints[n] or table_hint
+        cleaned = [strip_units(v) for v in texts[n]]
+        is_code = (any(_LEADING_ZERO.match(s) or (len(s) > 15 and _PLAIN_INT.match(s)) for s in cleaned)
+                   and not any(re.fullmatch(r"-?[\d.,]*[.,]\d+", s) for s in cleaned))
+        for r in rows:
+            v = r.get(n)
+            if isinstance(v, str):
+                r[n] = (v.strip() or None) if is_code else normalize_date(parse_value(v, decimal))
+    return rows
+
+
+def parse_value(raw, decimal: str | None = None):
+    """Wandelt einen Zellwert in int/float/str um (dt. & engl. Zahlenformat).
+
+    decimal: bekanntes Dezimalzeichen der Spalte, entscheidet mehrdeutige Werte wie 1.234 (siehe convert_rows).
+    """
     if raw is None:
         return None
     if not isinstance(raw, str):
@@ -126,10 +205,14 @@ def parse_value(raw):
     v = raw.strip()
     if v == "":
         return None
-    s = v.replace("€", "").replace("%", "").replace("\u00a0", "").strip()
+    s = strip_units(v)
     try:
-        if re.fullmatch(r"-?\d+", s):
+        if _PLAIN_INT.match(s):
             return int(s)
+        if decimal == "," and _THOUSANDS_DOT.match(s):
+            return int(s.replace(".", ""))
+        if decimal == "." and _THOUSANDS_COMMA.match(s):
+            return int(s.replace(",", ""))
         if re.fullmatch(r"-?\d*\.\d+", s):
             return float(s)
         if _DE_NUMBER.match(s):
@@ -186,8 +269,10 @@ def parse_csv_text(text: str) -> dict:
     for raw in all_rows[1:]:
         row = {}
         for i, name in enumerate(header):
-            row[name] = normalize_date(parse_value(raw[i] if i < len(raw) else None))
+            row[name] = raw[i] if i < len(raw) else None
         rows.append(row)
+    # Ohne eindeutige Zahl in der Datei: „;“ trennt vor allem deutsche, „,“ englische Dateien
+    convert_rows(rows, header, {";": ",", ",": "."}.get(delimiter))
     return {"columns": infer_columns(rows, header), "rows": rows}
 
 
@@ -213,10 +298,11 @@ def parse_json_records(payload, records_path: str = "") -> dict:
         for k, v in item.items():
             if isinstance(v, (dict, list)):
                 v = json.dumps(v, ensure_ascii=False)
-            flat[k] = normalize_date(parse_value(v) if isinstance(v, str) else v)
+            flat[k] = v
             if k not in names:
                 names.append(k)
         rows.append(flat)
+    convert_rows(rows, names, ".")
     return {"columns": infer_columns(rows, names), "rows": rows}
 
 
@@ -258,12 +344,60 @@ SOURCE_TYPES = {"upload", "csv_url", "gsheet", "api", "xlsx", "sqlite"}
 FILE_TYPES = {"upload", "xlsx", "sqlite"}     # Typen, die eine Datei in data/uploads haben können
 
 
+def is_demo(src: dict) -> bool:
+    """Mitgelieferte Demo-Quelle (steht im Repository)."""
+    return str(src.get("id", "")).startswith("src_demo_") and str(src.get("file", "")).startswith("demo_")
+
+
+def local_sources_file() -> Path:
+    """Eigene Quellen, evtl. mit Zugangsdaten – per .gitignore vom Repository ausgeschlossen."""
+    return SOURCES_FILE.with_name("sources.local.json")
+
+
 def load_sources() -> list[dict]:
-    return read_json(SOURCES_FILE, [])
+    own = read_json(local_sources_file(), [])
+    own_ids = {s["id"] for s in own}
+    return [s for s in read_json(SOURCES_FILE, []) if s["id"] not in own_ids] + own
 
 
 def save_sources(sources: list[dict]) -> None:
-    write_json(SOURCES_FILE, sources)
+    """Demo-Quellen in sources.json, alle anderen in sources.local.json; schreibt nur bei Änderungen."""
+    for path, part in ((local_sources_file(), [s for s in sources if not is_demo(s)]),
+                       (SOURCES_FILE, [s for s in sources if is_demo(s)])):
+        if read_json(path, []) != part:
+            write_json(path, part)
+
+
+def public_source(src: dict) -> dict:
+    """Quelle ohne Zugangsdaten – für alle Antworten an den Browser."""
+    out = {k: v for k, v in src.items() if k != "authHeader"}
+    if src.get("authHeader"):
+        out["hasAuth"] = True
+    return out
+
+
+_DATE_IN_TEXT = re.compile(r"\b(\d{4})-(\d{2})-(\d{2})\b|\b(\d{2})\.(\d{2})\.(\d{4})\b")
+
+
+def shift_demo_dates(text: str, today: date | None = None) -> str:
+    """Verschiebt alle Daten so, dass die Demo-Daten immer bis gestern reichen (sonst wäre „7 Tage“ bald leer)."""
+    def to_date(m) -> date:
+        y, mo, d = m.group(1, 2, 3) if m.group(1) else m.group(6, 5, 4)
+        return date(int(y), int(mo), int(d))
+
+    found = {m.group(): to_date(m) for m in _DATE_IN_TEXT.finditer(text)}
+    if not found:
+        return text
+    delta = (today or date.today()) - timedelta(days=1) - max(found.values())
+    if delta.days <= 0:
+        return text
+    new = {raw: (d + delta).strftime("%Y-%m-%d" if raw[4] == "-" else "%d.%m.%Y") for raw, d in found.items()}
+    return _DATE_IN_TEXT.sub(lambda m: new[m.group()], text)
+
+
+def read_upload_text(src: dict) -> str:
+    text = decode((UPLOADS_DIR / src["file"]).read_bytes())
+    return shift_demo_dates(text) if is_demo(src) else text
 
 
 def get_source(source_id: str) -> dict | None:
@@ -283,7 +417,8 @@ def decode_b64(body: dict) -> bytes:
 
 
 def read_excel(raw: bytes, sheet: str = "") -> dict:
-    p = connectors.read_xlsx(raw, sheet, parse_value, normalize_date)
+    p = connectors.read_xlsx(raw, sheet)
+    convert_rows(p["rows"], p["header"])
     return {"columns": infer_columns(p["rows"], p["header"]), "rows": p["rows"],
             "sheet": p["sheet"], "sheets": p["sheets"]}
 
@@ -307,8 +442,7 @@ def sqlite_file(src: dict) -> Path:
 def fetch_source_data(src: dict, force: bool = False) -> dict:
     stype = src["type"]
     if stype == "upload":
-        path = UPLOADS_DIR / src["file"]
-        result = parse_csv_text(decode(path.read_bytes()))
+        result = parse_csv_text(read_upload_text(src))
     else:
         local = UPLOADS_DIR / src["file"] if stype == "xlsx" else sqlite_file(src) if stype == "sqlite" else None
         cache_key = json.dumps(src, sort_keys=True)
@@ -464,6 +598,30 @@ def list_reports() -> list[dict]:
     return out
 
 
+def clean_widgets(widgets) -> list[dict]:
+    """Größe, Farbe und ID der Widgets prüfen – Reports können aus fremden Import-Dateien stammen."""
+    if not isinstance(widgets, list):
+        raise ValueError("Der Report enthält keine gültige Widget-Liste.")
+    out = []
+    for w in widgets:
+        if not isinstance(w, dict):
+            continue
+        w = dict(w)
+        if not ID_RE.match(str(w.get("id", ""))):
+            w["id"] = new_id("w_")
+        for key, fallback in (("w", 4), ("h", 3)):
+            try:
+                w[key] = max(1, min(12, int(w.get(key))))
+            except (TypeError, ValueError, OverflowError):
+                w[key] = fallback
+        style = w.get("style")
+        w["style"] = dict(style) if isinstance(style, dict) else {}
+        if w["style"].get("color") and not re.fullmatch(r"#[0-9a-fA-F]{6}", str(w["style"]["color"])):
+            w["style"]["color"] = ""
+        out.append(w)
+    return out
+
+
 def save_report(report: dict, report_id: str | None = None) -> dict:
     if not isinstance(report, dict):
         raise ValueError("Report muss ein JSON-Objekt sein.")
@@ -474,7 +632,7 @@ def save_report(report: dict, report_id: str | None = None) -> dict:
             report_id = f"{base}-{secrets.token_hex(2)}"
     report["id"] = report_id
     report.setdefault("name", "Unbenannter Report")
-    report.setdefault("widgets", [])
+    report["widgets"] = clean_widgets(report.get("widgets") or [])
     report.setdefault("filters", [])
     report.setdefault("settings", {})
     report["schemaVersion"] = 1
@@ -496,7 +654,7 @@ def export_bundle(report_id: str) -> dict:
             continue
         entry = {k: v for k, v in src.items() if k not in ("columns", "rowCount", "file", "authHeader")}
         if src["type"] == "upload":
-            entry["content"] = decode((UPLOADS_DIR / src["file"]).read_bytes())
+            entry["content"] = read_upload_text(src)
             entry["filename"] = src.get("originalName", "daten.csv")
         elif src["type"] in FILE_TYPES and src.get("file"):
             entry["contentBase64"] = base64.b64encode((UPLOADS_DIR / src["file"]).read_bytes()).decode("ascii")
@@ -524,7 +682,7 @@ def import_bundle(bundle: dict) -> dict:
             warnings.append(f"Quelle '{src.get('name')}' konnte nicht angelegt werden: {exc}")
     report = dict(report)
     rid = report.get("id")
-    if not rid or not ID_RE.match(rid) or report_path(rid).exists():
+    if not isinstance(rid, str) or not ID_RE.match(rid) or report_path(rid).exists():
         rid = None
     saved = save_report(report, rid)
     return {"report": saved, "warnings": warnings}
@@ -657,7 +815,7 @@ class Handler(SimpleHTTPRequestHandler):
             try:
                 self.wfile.write(line.encode("utf-8"))
                 self.wfile.flush()
-            except (BrokenPipeError, ConnectionResetError) as exc:
+            except ConnectionError as exc:      # Windows meldet Abbrüche als ConnectionAbortedError
                 raise ai_agents.Cancelled() from exc
 
         try:
@@ -678,6 +836,27 @@ class Handler(SimpleHTTPRequestHandler):
         raw = self.rfile.read(length) if length else b"{}"
         return json.loads(raw.decode("utf-8") or "{}")
 
+    # ---- Schutz vor fremden Webseiten ---------------------------------------
+    def request_allowed(self, method: str) -> bool:
+        """Nur Aufrufe vom Dashboard selbst: bekannter Hostname (gegen DNS-Rebinding), Änderungen nur vom selben Origin."""
+        host = self.headers.get("Host", "").lower()
+        origin = self.headers.get("Origin")
+        try:
+            name = urllib.parse.urlsplit(f"//{host}").hostname or ""
+            origin_host = urllib.parse.urlsplit(origin).netloc.lower() if origin else host
+        except ValueError:
+            return False
+        if method != "GET" and origin_host != host:
+            return False
+        machine = socket.gethostname().lower()
+        if not host or name in {"localhost", HOST.lower(), machine, *ALLOWED_HOSTS} or name.startswith(machine + "."):
+            return True
+        try:
+            ipaddress.ip_address(name)      # Zugriff über die IP-Adresse, z. B. im Heimnetz
+            return True
+        except ValueError:
+            return False
+
     # ---- Routing ------------------------------------------------------------
     def route(self, method: str):
         parsed = urllib.parse.urlparse(self.path)
@@ -689,8 +868,13 @@ class Handler(SimpleHTTPRequestHandler):
                     self.path = "/index.html"
                 return super().do_GET()
             return self.send_error_json("Nicht gefunden", HTTPStatus.NOT_FOUND)
+        if not self.request_allowed(method):
+            self.rfile.read(min(int(self.headers.get("Content-Length") or 0), MAX_BODY))   # Body verwerfen
+            return self.send_error_json("Zugriff von einer fremden Adresse abgelehnt.", HTTPStatus.FORBIDDEN)
         try:
             self.handle_api(method, parts[1:], query)
+        except ConnectionError:
+            self.close_connection = True      # Browser hat die Verbindung getrennt – niemand wartet auf eine Antwort
         except FileNotFoundError:
             self.send_error_json("Nicht gefunden", HTTPStatus.NOT_FOUND)
         except (ValueError, json.JSONDecodeError) as exc:
@@ -784,9 +968,9 @@ class Handler(SimpleHTTPRequestHandler):
         # ---------------- Datenquellen ----------------
         if res == "sources":
             if method == "GET" and rid is None:
-                return self.send_json(load_sources())
+                return self.send_json([public_source(s) for s in load_sources()])
             if method == "POST" and rid is None:
-                return self.send_json(create_source(self.read_body()), HTTPStatus.CREATED)
+                return self.send_json(public_source(create_source(self.read_body())), HTTPStatus.CREATED)
             if method == "POST" and rid == "preview":
                 return self.send_json(preview_source(self.read_body()))
             src = get_source(rid) if rid else None
@@ -802,7 +986,7 @@ class Handler(SimpleHTTPRequestHandler):
                     save_sources(sources)
                 return self.send_json(data)
             if method == "GET":
-                return self.send_json(src)
+                return self.send_json(public_source(src))
             if method == "DELETE":
                 delete_source(rid)
                 return self.send_json({"deleted": rid})

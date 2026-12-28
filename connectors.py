@@ -140,8 +140,8 @@ class Workbook:
         return info["name"], grid
 
 
-def read_xlsx(raw: bytes, sheet: str = "", parse_value=None, normalize_date=None) -> dict:
-    """Liest ein Tabellenblatt. Erste nicht-leere Zeile = Spaltenüberschriften."""
+def read_xlsx(raw: bytes, sheet: str = "") -> dict:
+    """Liest ein Tabellenblatt. Erste nicht-leere Zeile = Spaltenüberschriften. Textzellen bleiben Text."""
     wb = Workbook(raw)
     name, grid = wb.read(sheet)
     sheets = [s["name"] for s in wb.sheets]
@@ -162,8 +162,7 @@ def read_xlsx(raw: bytes, sheet: str = "", parse_value=None, normalize_date=None
         for i, h in enumerate(header):
             v = raw_row[i] if i < len(raw_row) else None
             if isinstance(v, str):
-                v = parse_value(v) if parse_value else v.strip() or None
-                v = normalize_date(v) if normalize_date else v
+                v = v.strip() or None
             row[h] = v
         rows.append(row)
     return {"rows": rows, "header": header, "sheet": name, "sheets": sheets}

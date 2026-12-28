@@ -129,6 +129,7 @@
       const box = { x: 0.5, y: 0.95, w: 12.3, h: 5.9 };
       const o = { ...DS.widgets.TYPES[wdg.type]?.defaults, ...wdg.options };
       const colors = DS.theme.colors(wdg, Math.max(r?.labels?.length || 0, r?.series?.length || 0, 1)).map(hex);
+      if (r?.others) colors[r.labels.length - 1] = hex(DS.widgets.OTHERS_COLOR);
 
       if (NATIVE[wdg.type] && r?.labels) {
         const type = NATIVE[wdg.type];
@@ -143,7 +144,7 @@
           catAxisLabelColor: TEXT, valAxisLabelColor: TEXT, catAxisLabelFontSize: 10, valAxisLabelFontSize: 10,
           valGridLine: { color: GRID, size: 0.5 }, catGridLine: { style: 'none' },
           catAxisLineShow: false, valAxisLineShow: false, valAxisLabelFormatCode: '#,##0',
-          showPercent: circular, showValue: false, dataLabelColor: 'FFFFFF', dataLabelFontSize: 10,
+          showPercent: circular && DS.widgets.isAdditive(o), showValue: circular && !DS.widgets.isAdditive(o), dataLabelColor: 'FFFFFF', dataLabelFontSize: 10,
           holeSize: 60, dataBorder: { pt: 1, color: BG },
           radarStyle: 'standard',
           plotArea: { fill: { color: BG } },
@@ -161,7 +162,7 @@
         const subs = [...el.querySelectorAll('.kpi-sub, .kpi-delta')].map((x) => x.textContent.trim()).join('\n');
         s.addShape(pptx.ShapeType.rect, { x: 3.4, y: 2.0, w: 6.5, h: 3.2, fill: { color: PANEL }, line: { color: LINE } });
         s.addShape(pptx.ShapeType.rect, { x: 3.4, y: 2.0, w: 0.08, h: 3.2, fill: { color: RED } });
-        s.addText(val, { x: 3.6, y: 2.3, w: 6.1, h: 1.6, fontSize: 60, bold: true, color: wdg.style?.color ? hex(wdg.style.color) : BRIGHT, align: 'center' });
+        s.addText(val, { x: 3.6, y: 2.3, w: 6.1, h: 1.6, fontSize: 60, bold: true, color: hex(DS.util.color(wdg.style?.color)) || BRIGHT, align: 'center' });
         s.addText(subs, { x: 3.6, y: 3.9, w: 6.1, h: 1.1, fontSize: 14, color: DIM, align: 'center' });
       } else if (wdg.type === 'text') {
         s.addText(plainText(wdg.options?.content), { ...box, fontSize: 16, color: TEXT, valign: 'top' });

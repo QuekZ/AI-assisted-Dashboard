@@ -244,10 +244,10 @@ def run_analysis(agent_id: str, question: str, ctx: dt.DataContext, settings: di
             + (f"Gedächtnis:\n{mem}\n\n" if mem else "")
             + f"Briefing (bereits berechnet):\n{brief}")
     messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
-    evidence: list = [brief] + ([mem] if mem else [])
+    evidence: list = [brief]
     final, calls = _tool_loop(messages, ctx, settings, model, use_tools, evidence, emit)
 
-    check = dt.fact_check(final, evidence)
+    check = dt.fact_check(final, evidence, remembered=mem)
     emit({"type": "final", "markdown": final, "toolCalls": calls, "factcheck": check})
     if save_memory:
         mi = memory.remember(agent_id, spec["name"], final, question=question, report=report_name,
@@ -359,7 +359,8 @@ def run_widget(widget: dict, shown, question: str, history: list, ctx: dt.DataCo
     type_label = WIDGET_LABELS.get(widget.get("type"), widget.get("type", ""))
     emit({"type": "start", "agent": "widget", "model": model, "tools": use_tools,
           "sources": [s["name"] for s in ctx.sources], "filters": ctx.filter_text()})
-    shown_text, evidence = _shown_data(shown)
+    shown_text, shown_facts = _shown_data(shown)
+    evidence: list = [dt.facts(shown_facts, None)]          # Einheit der angezeigten Werte ist nicht immer bekannt
     context = (f"Widget:\n{_widget_text(widget, type_label)}\n\n"
                + (f"Aktive Filter (Dashboard + Widget, bereits auf die Daten angewendet): {ctx.filter_text()}\n\n" if ctx.filter_text() else "")
                + f"Angezeigte Werte:\n{shown_text}")
@@ -373,9 +374,10 @@ def run_widget(widget: dict, shown, question: str, history: list, ctx: dt.DataCo
         if isinstance(turn, dict) and turn.get("q") and turn.get("a"):
             messages.append({"role": "user", "content": str(turn["q"])[:2000]})
             messages.append({"role": "assistant", "content": str(turn["a"])[:4000]})
-            evidence.append(str(turn["a"]))
+            if isinstance(turn.get("unverified"), list):      # nur Zahlen, die damals belegt waren
+                evidence.append(dt.answer_facts(str(turn["a"]), turn["unverified"]))
     messages.append({"role": "user", "content": question.strip() or WIDGET_SUGGESTIONS[0]})
-    evidence.append(context)
+    evidence.append(dt.facts(context, None))
     final, calls = _tool_loop(messages, ctx, settings, model, use_tools, evidence, emit, require_tools=False)
     emit({"type": "final", "markdown": final, "toolCalls": calls, "factcheck": dt.fact_check(final, evidence)})
     return final

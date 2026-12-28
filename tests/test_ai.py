@@ -4,6 +4,7 @@ import shutil
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from _env import server  # noqa: F401  (setzt sys.path)
 from ai import agents, datatools as dt, llm, memory
@@ -182,6 +183,65 @@ class RepairReportTest(unittest.TestCase):
         self.assertEqual(bar["options"].get("dimension"), "Produkt")
         self.assertEqual([f["column"] for f in report["filters"]], ["Region"])
         self.assertTrue(any("hologramm" in i for i in issues))
+
+
+class FactCheckTest(unittest.TestCase):
+    def check(self, answer, *evidence, **kw):
+        r = dt.fact_check(answer, list(evidence), **kw)
+        return r["unverified"], r["direction"], r["remembered"]
+
+    def test_percentages_need_a_percentage_as_evidence(self):
+        self.assertEqual(self.check("Der Anteil liegt bei 45,0 %.", {"Umsatz": 45.0})[0], ["45,0"])
+        self.assertEqual(self.check("Der Anteil liegt bei 45,0 %.", {"Anteil %": 45.0}), ([], [], []))
+        self.assertEqual(self.check("Conversion: 2,3 %.", {"measure": "Conversion %", "aktuell": 2.3}), ([], [], []))
+        self.assertEqual(self.check("Ein Plus von 7 %.", {"Anteil %": 45.0})[0], ["7"], "kleine Prozentwerte werden geprüft")
+
+    def test_precision_follows_the_written_number(self):
+        ev = {"Umsatz": 712817}
+        for text in ("712.817 €", "713.000 €.", "0,71 Mio. €", "rund 710.000 €"):
+            with self.subTest(text=text):
+                self.assertEqual(self.check(text, ev), ([], [], []))
+        self.assertEqual(self.check("715.000 €", ev)[0], ["715.000"])
+        self.assertEqual(self.check("Umsatz 1.234.567.", {"Umsatz": 1234567}), ([], [], []), "Punkt am Satzende")
+
+    def test_direction_must_match(self):
+        down = {"wachstum_%": -23.4}
+        for text in ("Der Umsatz stieg um 23,4 %.", "Ein Plus von 23,4 %", "Der Umsatz ist um **23,4 %** gestiegen", "+23,4 %", "23,4 % mehr Umsatz"):
+            with self.subTest(text=text):
+                self.assertEqual(self.check(text, down)[1], ["23,4"])
+        for text in ("Der Umsatz sank um 23,4 %.", "Rückgang von 23,4 %", "um 23,4 % gesunken", "\u221223,4 %", "23,4 % weniger Umsatz"):
+            with self.subTest(text=text):
+                self.assertEqual(self.check(text, down), ([], [], []))
+
+    def test_months_are_no_evidence(self):
+        self.assertEqual(self.check("Es waren 16 % Rabatt.", "- Rabatt %: Zeitraum 2026-11-16 bis 2026-12-16")[0], ["16"])
+
+    def test_numbers_from_memory_are_reported_separately(self):
+        mem = "## Analyse vom 2026-11-01\nDer Umsatz lag bei 45.300 €."
+        self.assertEqual(self.check("Früher 45.300 €, heute 50.100 €.", {"Umsatz": 50100}, remembered=mem), ([], [], ["45.300"]))
+
+    def test_invented_number_is_not_confirmed_by_repeating_it(self):
+        history = [{"q": "?", "a": "Es sind 98.765 € bei 150 € Umsatz.", "unverified": ["98.765"]}]
+        events = []
+        answer = {"content": "Wie gesagt 98.765 €, davon 150 €.", "tool_calls": [], "thinking": "", "stats": {}}
+        widget = {"type": "kpi", "title": "x", "source": "src_shop", "options": {}}
+        with mock.patch.object(agents, "chat", return_value=answer), mock.patch.object(agents, "model_info", return_value=None):
+            agents.run_widget(widget, None, "?", history, make_ctx(), {"model": "m", "url": ""}, events.append)
+        check = next(e for e in events if e["type"] == "final")["factcheck"]
+        self.assertEqual((check["unverified"], check["verified"]), (["98.765"], 1))
+
+
+class PeriodContextTest(unittest.TestCase):
+    RULES = [{"column": "@date", "op": ">=", "value": "2026-11-15"}, {"column": "@date", "op": "<=", "value": "2026-12-02T23:59:59"}]
+
+    def test_compare_periods_uses_full_months_outside_the_selected_range(self):
+        res = dt.run_tool(make_ctx(self.RULES), "compare_periods", {"source": "src_shop", "measure": "Umsatz"})
+        self.assertEqual((res["perioden"]["aktuell"], res["aktuell"], res["vorperiode"]), ("2026-11", 350, 100))
+        self.assertEqual(len(make_ctx(self.RULES).table(SOURCE)["rows"]), 2)      # sonst gilt weiter der Zeitraum
+
+    def test_filter_text_keeps_full_values(self):
+        rules = [{"column": "Produkt", "op": "=", "value": "DataLens Analytics"}, *self.RULES]
+        self.assertEqual(make_ctx(rules).filter_text(), "Produkt = DataLens Analytics, Zeitraum >= 2026-11-15, Zeitraum <= 2026-12-02")
 
 
 if __name__ == "__main__":

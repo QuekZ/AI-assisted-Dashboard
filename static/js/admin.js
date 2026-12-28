@@ -190,7 +190,7 @@
     $('stReport').innerHTML = r ? `<i class="codicon codicon-graph"></i>${esc(r.name)}` : '';
     $('stWidgets').innerHTML = r ? `<i class="codicon codicon-layout"></i>${r.widgets.length} Widgets` : '';
     const w = state.selected && findWidget(state.selected);
-    $('stSel').innerHTML = w ? `<i class="codicon codicon-symbol-field"></i>${esc(T[w.type]?.label)} · ${w.w}×${w.h}` : '';
+    $('stSel').innerHTML = w ? `<i class="codicon codicon-symbol-field"></i>${esc(T[w.type]?.label)} · ${esc(w.w)}×${esc(w.h)}` : '';
     if (r) $('tabName').textContent = r.name;
   }
 
@@ -278,7 +278,7 @@
       const colW = (grid.clientWidth - gap * 11) / 12;
       const rowH = 80;
       const start = { x: e.clientX, y: e.clientY, w: el.offsetWidth, h: el.offsetHeight, cw: w.w, ch: w.h };
-      const badge = DS.util.h(`<div class="size-badge">${w.w}×${w.h}</div>`);
+      const badge = DS.util.h(`<div class="size-badge">${esc(w.w)}×${esc(w.h)}</div>`);
       el.appendChild(badge);
       handle.setPointerCapture(e.pointerId);
       const move = (ev) => {
@@ -420,7 +420,7 @@
       case 'select':
         return `<label class="field"><span>${esc(f.label)}</span><select data-key="${f.key}">${f.options.map(([val, lab]) => `<option value="${val}" ${String(v ?? f.options[0][0]) === val ? 'selected' : ''}>${esc(lab)}</option>`).join('')}</select></label>`;
       case 'number':
-        return `<label class="field"><span>${esc(f.label)}</span><input type="number" data-key="${f.key}" value="${v ?? ''}" ${f.min !== undefined ? `min="${f.min}"` : ''} ${f.max !== undefined ? `max="${f.max}"` : ''} placeholder="${esc(f.placeholder || '')}"></label>`;
+        return `<label class="field"><span>${esc(f.label)}</span><input type="number" data-key="${f.key}" value="${esc(v ?? '')}" ${f.min !== undefined ? `min="${f.min}"` : ''} ${f.max !== undefined ? `max="${f.max}"` : ''} placeholder="${esc(f.placeholder || '')}"></label>`;
       case 'textarea':
         return `<label class="field"><span>${esc(f.label)}</span><textarea data-key="${f.key}" rows="9">${esc(v ?? '')}</textarea></label>`;
       case 'checkbox':
@@ -455,8 +455,8 @@
       sec('Größe & Position', 'screen-full', `
         <div class="size-grid">${SIZES.map(([lab, sw, sh]) => `<button class="btn ${w.w === sw && w.h === sh ? 'on' : ''}" data-size="${sw},${sh}">${lab}</button>`).join('')}</div>
         <div class="row">
-          <label class="field"><span>Breite (1–12 Spalten)</span><input type="number" min="1" max="12" data-w="w" value="${w.w}"></label>
-          <label class="field"><span>Höhe (Zeilen à 80px)</span><input type="number" min="1" max="12" data-w="h" value="${w.h}"></label>
+          <label class="field"><span>Breite (1–12 Spalten)</span><input type="number" min="1" max="12" data-w="w" value="${esc(w.w)}"></label>
+          <label class="field"><span>Höhe (Zeilen à 80px)</span><input type="number" min="1" max="12" data-w="h" value="${esc(w.h)}"></label>
         </div>
         <div class="row"><button class="btn outline" data-move="-1"><i class="codicon codicon-arrow-left"></i>Nach vorne</button><button class="btn outline" data-move="1">Nach hinten<i class="codicon codicon-arrow-right"></i></button></div>`) +
       (def.needsSource && !w.source ? sec('Daten', 'database', '<p class="hint">Bitte zuerst eine Datenquelle wählen.</p>') :
@@ -480,7 +480,7 @@
           ${Object.keys(DS.theme.palettes).map((p) => `<option value="${p}" ${(st.palette || 'studio') === p ? 'selected' : ''}>${p[0].toUpperCase() + p.slice(1)}</option>`).join('')}</select></label>
         <div class="row" style="margin-bottom:9px">
           <label class="check" style="margin:0"><input type="checkbox" data-s="useColor" ${st.color ? 'checked' : ''}>Eigene Hauptfarbe</label>
-          <input type="color" data-s="color" value="${st.color || '#4fc1ff'}" ${st.color ? '' : 'disabled'} style="flex:0 0 44px">
+          <input type="color" data-s="color" value="${DS.util.color(st.color) || '#4fc1ff'}" ${st.color ? '' : 'disabled'} style="flex:0 0 44px">
         </div>
         <label class="check"><input type="checkbox" data-s="accentBar" ${st.accentBar ? 'checked' : ''}>Farbiger Rand links</label>
         ${def.chart ? `<label class="check"><input type="checkbox" data-s="showLegend" ${st.showLegend !== false ? 'checked' : ''}>Legende anzeigen</label>

@@ -26,7 +26,7 @@ sys.path.insert(0, str(ROOT))
 import server  # noqa: E402
 
 random.seed(42)
-START, END = date(2025, 1, 1), date(2026, 12, 16)
+START, END = date(2024, 1, 1), date(2026, 12, 16)
 DAYS = (END - START).days + 1
 
 # --------------------------------------------------------------------------- #
@@ -216,7 +216,7 @@ def report_all_widgets() -> dict:
             W("kpi", "Gewinn", 3, 2, S, style=BLUE_BAR, measure="Gewinn", agg="sum", format="currency", decimals=0, trendColumn="Datum", trendGroup="month"),
             W("kpi", "Bestellungen", 3, 2, S, measure="", agg="count", format="number", subtitle="Anzahl Aufträge", trendColumn="Datum", trendGroup="month"),
             W("kpi", "Ø Warenkorb", 3, 2, S, measure="Umsatz", agg="avg", format="currency", decimals=2),
-            W("kpi", "Verkaufte Lizenzen", 3, 2, S, style={"color": "#4ec9b0"}, measure="Lizenzen", agg="sum", format="number", target=200000, subtitle="Ziel: 200.000 Lizenzen"),
+            W("kpi", "Verkaufte Lizenzen", 3, 2, S, style={"color": "#4ec9b0"}, measure="Lizenzen", agg="sum", format="number", target=300000, subtitle="Ziel: 300.000 Lizenzen"),
             W("kpi", "Ø Rabatt", 3, 2, S, measure="Rabatt %", agg="avg", format="percent", decimals=1),
             W("line", "Umsatz pro Monat", 8, 4, S, dimension="Datum", dateGroup="month", measures=["Umsatz", "Gewinn"], agg="sum", format="currency", smooth=True, points=True),
             W("gauge", "Ø Kundenbewertung", 4, 4, S, measure="Bewertung", agg="avg", min=1, max=5, format="number", decimals=2),
@@ -242,9 +242,9 @@ def report_sales() -> dict:
         "filters": [{"id": "f1", "column": "Produkt", "label": "Produkt"}, {"id": "f2", "column": "Kategorie", "label": "Kategorie"},
                     {"id": "f3", "column": "Region", "label": "Region"}, {"id": "f4", "column": "Kundentyp", "label": "Kundentyp"}],
         "widgets": [
-            W("kpi", "Umsatz 2026", 3, 2, S, style=RED_ACCENT, filters=[{"column": "Datum", "op": ">=", "value": "2026-01-01"}], measure="Umsatz", agg="sum", format="currency", decimals=0, trendColumn="Datum", trendGroup="month", target=9000000),
-            W("kpi", "Gewinn 2026", 3, 2, S, style=BLUE_BAR, filters=[{"column": "Datum", "op": ">=", "value": "2026-01-01"}], measure="Gewinn", agg="sum", format="currency", decimals=0, trendColumn="Datum", trendGroup="month"),
-            W("kpi", "Aufträge 2026", 3, 2, S, filters=[{"column": "Datum", "op": ">=", "value": "2026-01-01"}], measure="", agg="count", trendColumn="Datum", trendGroup="month"),
+            W("kpi", "Umsatz", 3, 2, S, style=RED_ACCENT, measure="Umsatz", agg="sum", format="currency", decimals=0, trendColumn="Datum", trendGroup="month"),
+            W("kpi", "Gewinn", 3, 2, S, style=BLUE_BAR, measure="Gewinn", agg="sum", format="currency", decimals=0, trendColumn="Datum", trendGroup="month"),
+            W("kpi", "Aufträge", 3, 2, S, measure="", agg="count", trendColumn="Datum", trendGroup="month"),
             W("kpi", "Enterprise-Umsatz (gesamt)", 3, 2, S, style={"color": "#4ec9b0"}, filters=[{"column": "Kundentyp", "op": "=", "value": "Enterprise"}], measure="Umsatz", agg="sum", format="compact", prefix="€ "),
             W("bar", "Monatsumsatz nach Kategorie", 8, 4, S, dimension="Datum", dateGroup="month", measures=["Umsatz"], seriesBy="Kategorie", agg="sum", stacked=True, format="currency"),
             W("doughnut", "Umsatzanteil Kategorie", 4, 4, S, dimension="Kategorie", measure="Umsatz", agg="sum", sort="value-desc", format="currency"),

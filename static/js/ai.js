@@ -381,7 +381,7 @@
             addStep(steps, e.issues.length ? 'warning' : 'pass', `Geprüft: ${e.widgets} Widgets${e.issues.length ? `, ${e.issues.length} Korrektur(en)` : ' – alles gültig'}`);
             break;
           case 'final':
-            r.final = e.markdown; r.answer = e.markdown; renderAnswer();
+            r.final = e.markdown; r.answer = e.markdown; cancelAnimationFrame(raf); renderAnswer();   // sonst löscht ein ausstehendes Neuzeichnen die Markierungen
             showFactcheck(el, e.factcheck, answer);
             el.querySelector('[data-actions]').classList.remove('hidden');
             break;
@@ -420,16 +420,20 @@
     const box = el.querySelector('[data-factcheck]');
     if (!fc || !fc.checked) return;
     box.classList.remove('hidden');
-    const ok = !fc.unverified.length;
+    const wrong = fc.direction || [], old = fc.remembered || [];
+    const suspicious = [...fc.unverified, ...wrong];
+    const ok = !suspicious.length;
     box.className = `ai-factcheck ${ok ? 'ok' : 'warn'}`;
-    box.innerHTML = ok
-      ? `<i class="codicon codicon-verified"></i>Faktencheck: alle ${fc.checked} Zahlen sind in den abgefragten Daten belegt.`
-      : `<i class="codicon codicon-warning"></i>Faktencheck: ${fc.verified} von ${fc.checked} Zahlen belegt. Nicht gefunden (markiert): ${fc.unverified.map(esc).join(', ')}`;
+    const parts = [fc.verified === fc.checked ? `alle ${fc.checked} Zahlen sind in den abgefragten Daten belegt.` : `${fc.verified} von ${fc.checked} Zahlen belegt.`];
+    if (fc.unverified.length) parts.push(`Nicht gefunden (markiert): ${fc.unverified.map(esc).join(', ')}.`);
+    if (wrong.length) parts.push(`Laut Daten umgekehrte Richtung (markiert): ${wrong.map(esc).join(', ')}.`);
+    if (old.length) parts.push(`Aus früheren Analysen, nicht neu geprüft: ${old.map(esc).join(', ')}.`);
+    box.innerHTML = `<i class="codicon codicon-${ok ? 'verified' : 'warning'}"></i>Faktencheck: ${parts.join(' ')}`;
     if (!ok) {
       let html = answer.innerHTML;
-      [...new Set(fc.unverified)].forEach((u) => {
+      [...new Set(suspicious)].forEach((u) => {
         const num = esc(u).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        html = html.replace(new RegExp(`(?<![\\d.,])${num}(?![\\d])`, 'g'), (m) => `<mark class="ai-unverified" title="Nicht in den abgefragten Daten gefunden – bitte prüfen">${m}</mark>`);
+        html = html.replace(new RegExp(`(?<![\\d.,])${num}(?![\\d])`, 'g'), (m) => `<mark class="ai-unverified" title="Nicht durch die abgefragten Daten belegt – bitte prüfen">${m}</mark>`);
       });
       answer.innerHTML = html;
     }
@@ -569,7 +573,7 @@
       run.disabled = true; stop.classList.remove('hidden');
       const started = Date.now();
       const tick = setInterval(() => (timer.textContent = `${Math.round((Date.now() - started) / 1000)} s`), 500);
-      let text = '', statusEl = null, lastTool = null, raf = 0, final = '';
+      let text = '', statusEl = null, lastTool = null, raf = 0, final = '', check = null;
       const setStatus = (s) => {
         if (!statusEl) statusEl = addStep(steps, 'loading codicon-modifier-spin', '', 'status');
         statusEl.querySelector('.ai-step-body').textContent = s;
@@ -595,13 +599,13 @@
                 break;
               case 'token': text += e.text; if (!raf) raf = requestAnimationFrame(draw); break;
               case 'reset': text = ''; answer.innerHTML = ''; break;
-              case 'final': final = text = e.markdown; draw(); showFactcheck(t, e.factcheck, answer); break;
+              case 'final': final = text = e.markdown; check = e.factcheck; cancelAnimationFrame(raf); draw(); showFactcheck(t, e.factcheck, answer); break;
               case 'error': throw new Error(e.message);
               case 'done': if (statusEl) statusEl.remove(); statusEl = null; addStep(steps, 'check', `${e.seconds} s`, 'meta'); break;
               default: break;
             }
           }, controller.signal);
-        if (final) { chat.push({ q, a: final }); content.querySelector('[data-reset]').classList.remove('hidden'); }
+        if (final) { chat.push({ q, a: final, unverified: [...(check?.unverified || []), ...(check?.direction || [])] }); content.querySelector('[data-reset]').classList.remove('hidden'); }
       } catch (err) {
         if (statusEl) statusEl.remove();
         statusEl = null;

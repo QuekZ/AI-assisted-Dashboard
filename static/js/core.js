@@ -43,6 +43,8 @@ DS.util = {
   esc(s) {
     return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   },
+  /** Nur echte Hex-Farben durchlassen (Reports können aus fremden Dateien stammen), sonst ''. */
+  color(c) { return /^#[0-9a-f]{6}$/i.test(String(c ?? '')) ? String(c) : ''; },
   uid(prefix = 'w') { return prefix + '_' + Math.random().toString(36).slice(2, 9); },
   clone(o) { return JSON.parse(JSON.stringify(o)); },
   debounce(fn, ms = 250) { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; },
@@ -252,7 +254,8 @@ DS.data = {
 
   /**
    * Gruppiert rows nach dimension (optional seriesBy) und aggregiert Kennzahlen.
-   * -> { labels: [...], series: [{name, values:[...]}] }
+   * o.others: Einträge jenseits von o.limit als „Sonstige (n)“ zusammenfassen (nur Summe/Anzahl).
+   * -> { labels: [...], series: [{name, values:[...]}], others? }
    */
   aggregate(rows, o) {
     const dim = o.dimension;
@@ -292,10 +295,35 @@ DS.data = {
     if (sort === 'value-desc') idx.sort((a, b) => total[b] - total[a]);
     else if (sort === 'value-asc') idx.sort((a, b) => total[a] - total[b]);
     else if (sort === 'label') idx.sort((a, b) => String(labels[a]).localeCompare(String(labels[b]), 'de', { numeric: true }));
+    let rest = o.limit > 0 ? idx.slice(o.limit) : [];
     if (o.limit > 0) idx = idx.slice(0, o.limit);
-    labels = idx.map((i) => labels[i]);
-    series = series.map((s) => ({ ...s, values: idx.map((i) => s.values[i]) }));
-    return { labels: labels.map(String), series };
+    const additive = !measures[0] || agg === 'sum' || agg === 'count';
+    if (!o.others || !additive) rest = [];
+    if (rest.length === 1) { idx.push(rest[0]); rest = []; }      // „Sonstige (1)“ wäre nur ein versteckter Name
+    labels = idx.map((i) => String(labels[i]));
+    series = series.map((s) => ({ ...s, values: idx.map((i) => s.values[i]).concat(rest.length ? [rest.reduce((sum, i) => sum + (s.values[i] || 0), 0)] : []) }));
+    if (rest.length) labels.push(`Sonstige (${rest.length})`);
+    return { labels, series, ...(rest.length ? { others: true } : {}) };
+  },
+
+  /** Vergleichszeitraum für den KPI-Trend: gleicher Abschnitt des Vormonats/-quartals/-jahres, sonst gleich viele Tage davor. */
+  previousRange({ preset, from, to } = {}) {
+    if (!from || !to) return null;
+    const parse = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)); };
+    const iso = (d) => d.toISOString().slice(0, 10);
+    const [months, label] = { month: [1, 'Vormonat'], quarter: [3, 'Vorquartal'], year: [12, 'Vorjahr'], '12m': [12, 'Vorjahr'], lastyear: [12, 'Vorjahr'] }[preset] || [0, 'Vorzeitraum'];
+    if (months) {
+      const back = (s) => {
+        const d = parse(s), day = d.getUTCDate();
+        d.setUTCDate(1); d.setUTCMonth(d.getUTCMonth() - months);
+        const last = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0)).getUTCDate();
+        d.setUTCDate(Math.min(day, last));                        // 31.03. -> 28.02.
+        return iso(d);
+      };
+      return { from: back(from), to: back(to), label };
+    }
+    const DAY = 86400000, a = parse(from).getTime(), len = parse(to).getTime() - a + DAY;
+    return { from: iso(new Date(a - len)), to: iso(new Date(a - DAY)), label };
   },
 };
 
@@ -344,7 +372,8 @@ DS.theme = {
     const set = DS.theme.current() === 'light' ? DS.theme.palettesLight : DS.theme.palettes;
     const p = set[widget.style?.palette] || set.studio;
     const out = Array.from({ length: n }, (_, i) => p[i % p.length]);
-    if (widget.style?.color) out[0] = widget.style.color;
+    const own = DS.util.color(widget.style?.color);
+    if (own) out[0] = own;
     return out;
   },
   alpha(hex, a) {

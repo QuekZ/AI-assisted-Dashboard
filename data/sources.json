@@ -5,7 +5,7 @@
     "type": "upload",
     "file": "demo_verkaeufe.csv",
     "originalName": "demo_verkaeufe.csv",
-    "created": "2026-12-17T19:41:25+00:00",
+    "created": "2026-12-28T13:40:54+00:00",
     "columns": [
       {
         "name": "Bestell-ID",
@@ -68,7 +68,7 @@
         "type": "number"
       }
     ],
-    "rowCount": 4604
+    "rowCount": 6947
   },
   {
     "id": "src_demo_support",
@@ -76,7 +76,7 @@
     "type": "upload",
     "file": "demo_support.csv",
     "originalName": "demo_support.csv",
-    "created": "2026-12-17T19:41:25+00:00",
+    "created": "2026-12-28T13:40:54+00:00",
     "columns": [
       {
         "name": "Ticket-ID",
@@ -127,7 +127,7 @@
         "type": "number"
       }
     ],
-    "rowCount": 1876
+    "rowCount": 2835
   },
   {
     "id": "src_demo_traffic",
@@ -135,7 +135,7 @@
     "type": "upload",
     "file": "demo_traffic.csv",
     "originalName": "demo_traffic.csv",
-    "created": "2026-12-17T19:41:25+00:00",
+    "created": "2026-12-28T13:40:54+00:00",
     "columns": [
       {
         "name": "Datum",
@@ -170,6 +170,6 @@
         "type": "number"
       }
     ],
-    "rowCount": 3575
+    "rowCount": 5405
   }
 ]

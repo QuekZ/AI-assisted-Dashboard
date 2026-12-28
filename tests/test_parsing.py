@@ -1,5 +1,6 @@
 """Tests für die Daten-Parser des Servers (CSV, JSON, Typerkennung, Google-Sheets-Links)."""
 import unittest
+from datetime import date
 
 from _env import server
 
@@ -62,6 +63,53 @@ class ParseCsvTest(unittest.TestCase):
 
     def test_empty_text(self):
         self.assertEqual(server.parse_csv_text(""), {"columns": [], "rows": []})
+
+
+class AmbiguousNumbersTest(unittest.TestCase):
+    """„1.234“ ist deutsch 1234 und englisch 1,234 – entscheidend sind Spalte, Datei und Trennzeichen."""
+
+    def column(self, text, name):
+        return [r[name] for r in server.parse_csv_text(text)["rows"]]
+
+    def test_german_thousands_in_semicolon_file(self):
+        self.assertEqual(self.column("Produkt;Umsatz\nA;1.234\nB;12.500\nC;900\n", "Umsatz"), [1234, 12500, 900])
+
+    def test_decimal_comma_in_same_column_decides(self):
+        self.assertEqual(self.column("a\tb\n1.234\tx\n0,5\ty\n", "a"), [1234, 0.5])
+
+    def test_other_column_decides_when_column_is_ambiguous(self):
+        self.assertEqual(self.column("a\tb\n1.234\t7,5\n2.000\t8,5\n", "a"), [1234, 2000])
+
+    def test_english_file_keeps_decimal_point(self):
+        text = 'name,ratio,total\nx,1.234,"1,234"\ny,2.5,"12,500"\n'
+        self.assertEqual(self.column(text, "ratio"), [1.234, 2.5])
+        self.assertEqual(self.column(text, "total"), [1234, 12500])
+
+    def test_english_decimals_in_semicolon_file(self):
+        self.assertEqual(self.column("a;b\n1.234;x\n2.5;y\n", "a"), [1.234, 2.5])
+
+    def test_postal_codes_keep_leading_zeros(self):
+        data = server.parse_csv_text("PLZ;Umsatz\n01067;1,5\n80331;2\n")
+        self.assertEqual([r["PLZ"] for r in data["rows"]], ["01067", "80331"])
+        self.assertEqual(data["columns"][0]["type"], "string")
+
+    def test_long_ids_stay_exact(self):
+        self.assertEqual(self.column("id;x\n12345678901234567890;1\n", "id"), ["12345678901234567890"])
+
+    def test_json_strings(self):
+        rows = server.parse_json_records([{"plz": "01067", "x": "1.234"}, {"plz": "80331", "x": 2}])["rows"]
+        self.assertEqual(rows, [{"plz": "01067", "x": 1.234}, {"plz": "80331", "x": 2}])
+
+
+class DemoDatesTest(unittest.TestCase):
+    def test_dates_move_up_to_yesterday_in_both_formats(self):
+        text = "Datum;Bis\n2026-12-16;15.12.2026\n2026-11-30;01.12.2026\n"
+        self.assertEqual(server.shift_demo_dates(text, date(2027, 1, 7)),
+                         "Datum;Bis\n2027-01-06;05.01.2027\n2026-12-21;22.12.2026\n")
+
+    def test_current_data_and_text_without_dates_stay_unchanged(self):
+        self.assertEqual(server.shift_demo_dates("2026-12-16", date(2026, 12, 17)), "2026-12-16")
+        self.assertEqual(server.shift_demo_dates("a;b\n1;2"), "a;b\n1;2")
 
 
 class ParseJsonTest(unittest.TestCase):

@@ -52,7 +52,7 @@ All you need is **Python 3.9+**; there are no other dependencies. The AI agents 
 | Dashboard (start page) | `http://127.0.0.1:8000/` |
 | Admin panel (editor) | `http://127.0.0.1:8000/admin.html` |
 
-To regenerate the demo data: `python tools/generate_demo.py`
+The demo data is moved forward automatically so that it always ends yesterday. To regenerate it: `python tools/generate_demo.py`
 
 ---
 
@@ -93,7 +93,9 @@ KPI (with trend vs. previous period and target) · Gauge · Bar · Horizontal ba
 | Excel (.xlsx) | the file is stored locally in `data/uploads`; choose the sheet; the first row holds the column names, date cells are detected. Read without extra libraries |
 | SQLite | either a **path** to a database file on this computer (always shows the current state) or an uploaded copy; choose a table/view or write your own `SELECT`. The database is opened read-only |
 
-Delimiters (`;` `,` tab), German and English number formats, and date formats (`DD.MM.YYYY`, ISO) are detected automatically. The Python server fetches external data, so there are no CORS issues, and caches it for 30 seconds.
+Delimiters (`;` `,` tab), German and English number formats (decided per column, so `1.234` is read correctly in both), postal codes with leading zeros, and date formats (`DD.MM.YYYY`, ISO) are detected automatically. The Python server fetches external data, so there are no CORS issues, and caches it for 30 seconds.
+
+Your own data sources are stored in `data/sources.local.json`. The file is git-ignored because it can contain API keys, and the keys are never sent to the browser. The server only accepts changes from the dashboard itself. If you run it behind a reverse proxy with its own domain, set `DASHBOARD_ALLOWED_HOSTS=dashboard.example.com`.
 
 ### Sharing reports
 Reports are stored as JSON (`data/reports/*.json`). An **export** bundles the report with its data sources: uploaded CSV, Excel and SQLite files are embedded, links and database paths stay as they are. Someone else can **import** the file into their own local installation. An example is in `beispiele/Beispiel_Alle_Widgets.report.json`.
@@ -112,7 +114,7 @@ Open the **KI** button in the activity bar (or press **Ctrl+I**) on the dashboar
 **Guard rails for small local models**
 - Column names are resolved tolerantly (`region` → `Region`, `sum(Umsatz)` → `Umsatz`); invalid ones return an error listing the valid columns, so the model corrects itself.
 - If the model answers without checking anything, it is sent back once to query the data first.
-- **Fact check:** every number in the answer is matched against the briefing and the tool results. Numbers that cannot be found are highlighted.
+- **Fact check:** every number in the answer is matched against the briefing and the tool results, as precisely as it is written. Percentages only count as confirmed by percentages, and "rose by 5 %" fails if the value fell by 5 %. Failed numbers are highlighted; numbers that only come from the agent's memory are listed separately.
 - The report builder uses Ollama's JSON-schema output. The draft is validated against the real columns and widget types and repaired (aliases, missing measures, formats, widget filters derived from titles such as "open tickets", time axes, 12-column layout); if widgets had to be removed, the model gets one correction round. You see a preview and can untick widgets before saving.
 
 **Setup**

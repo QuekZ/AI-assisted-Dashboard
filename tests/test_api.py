@@ -1,6 +1,11 @@
 """End-to-End-Tests der REST-API gegen einen echten, lokal gestarteten Server."""
 import base64
+import json
 import unittest
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from unittest import mock
 
 from _env import ApiTestCase, server
 from test_connectors import ROWS, SHARED, make_xlsx
@@ -16,7 +21,6 @@ class HealthAndStaticTest(ApiTestCase):
         self.assertEqual(body["version"], server.app_version())
 
     def test_static_pages_are_served(self):
-        import urllib.request
         for page in ("/", "/admin.html", "/js/core.js", "/css/style.css"):
             with self.subTest(page=page), urllib.request.urlopen(self.base + page, timeout=10) as resp:
                 self.assertEqual(resp.status, 200)
@@ -166,6 +170,96 @@ class AiSettingsTest(ApiTestCase):
         self.assertTrue(info["hasNotes"])
         self.assertFalse(self.call("DELETE", f"/api/ai/memory/{agent}")[1]["hasNotes"])
         self.assertEqual(self.call("GET", "/api/ai/memory/unbekannt")[0], 404)
+
+
+class SourceStorageTest(ApiTestCase):
+    def add_api_source(self):
+        src = {"id": "src_geheim", "name": "API", "type": "api", "url": "http://127.0.0.1:9/x", "authHeader": "Bearer GEHEIM"}
+        server.save_sources([s for s in server.load_sources() if s["id"] != src["id"]] + [src])
+
+    def test_credentials_stay_out_of_the_tracked_file_and_the_browser(self):
+        self.add_api_source()
+        self.assertNotIn("GEHEIM", server.SOURCES_FILE.read_text(encoding="utf-8"))
+        self.assertIn("GEHEIM", server.local_sources_file().read_text(encoding="utf-8"))
+        for path in ("/api/sources", "/api/sources/src_geheim"):
+            _, data, _ = self.call("GET", path)
+            self.assertNotIn("GEHEIM", json.dumps(data))
+            self.assertIn("hasAuth", json.dumps(data))
+
+    def test_old_installation_is_migrated(self):
+        server.write_json(server.SOURCES_FILE, [{"id": "src_alt", "type": "api", "authHeader": "Bearer ALT"}])
+        server.ensure_dirs()
+        self.assertEqual(server.read_json(server.SOURCES_FILE, None), [])
+        self.assertEqual(server.get_source("src_alt")["authHeader"], "Bearer ALT")
+
+    def test_parallel_reads_and_writes_do_not_fail(self):
+        ids = [self.call("POST", "/api/sources", {"type": "upload", "name": f"P{i}", "content": "a;b\n1;2\n"})[1]["id"] for i in range(3)]
+
+        def work(i):
+            if i % 5 == 0:      # Schreiben, während andere lesen
+                return self.call("POST", "/api/sources", {"type": "upload", "name": "neu", "content": "a;b\n1;2\n"})[0]
+            return self.call("GET", f"/api/sources/{ids[i % 3]}/data")[0]
+
+        with ThreadPoolExecutor(8) as pool:
+            self.assertEqual({s for s in pool.map(work, range(80))}, {200, 201})
+
+    def test_loading_data_does_not_rewrite_the_file(self):
+        sid = self.call("POST", "/api/sources", {"type": "upload", "name": "x", "content": "a;b\n1;2\n"})[1]["id"]
+        before = server.local_sources_file().stat().st_mtime_ns
+        self.call("GET", f"/api/sources/{sid}/data")
+        self.assertEqual(server.local_sources_file().stat().st_mtime_ns, before)
+
+
+class RequestProtectionTest(ApiTestCase):
+    def send(self, method, path, **headers):
+        req = urllib.request.Request(self.base + path, data=b'{"name":"x"}' if method == "POST" else None, method=method, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                return resp.status
+        except urllib.error.HTTPError as exc:
+            return exc.code
+
+    def test_foreign_websites_cannot_change_data(self):
+        before = self.call("GET", "/api/reports")[1]
+        self.assertEqual(self.send("POST", "/api/reports", Origin="https://evil.example"), 403)
+        self.assertEqual(self.send("POST", "/api/reports", Origin="null"), 403)
+        self.assertEqual(self.call("GET", "/api/reports")[1], before)
+
+    def test_unknown_hostname_is_rejected(self):
+        self.assertEqual(self.send("GET", "/api/sources", Host="evil.example"), 403)
+
+    def test_dashboard_and_local_network_are_allowed(self):
+        self.assertEqual(self.send("POST", "/api/reports", Origin=self.base), 201)
+        self.assertEqual(self.send("GET", "/api/sources", Host="localhost:8000"), 200)
+        self.assertEqual(self.send("GET", "/api/sources", Host="192.168.1.20:8000"), 200)
+
+    def test_imported_widgets_are_cleaned(self):
+        widget = {"id": 'x"><b>', "type": "kpi", "w": '"><b>', "h": 99, "style": {"color": 'red"><img src=x>'}}
+        status, res, _ = self.call("POST", "/api/reports/import", {"report": {"name": "R", "widgets": [widget, "kaputt"]}})
+        self.assertEqual(status, 201)
+        self.assertEqual(len(res["report"]["widgets"]), 1)
+        w = res["report"]["widgets"][0]
+        self.assertEqual((w["w"], w["h"], w["style"]["color"]), (4, 12, ""))
+        self.assertRegex(w["id"], r"^[\w-]+$")
+
+
+class StreamAbortTest(unittest.TestCase):
+    def test_closed_browser_connection_cancels_the_agent(self):
+        """Stopp-Knopf: Jede Art von Verbindungsabbruch beendet den Agenten ohne weitere Ausgabe."""
+        for error in (BrokenPipeError, ConnectionResetError, ConnectionAbortedError):
+            with self.subTest(error=error.__name__):
+                handler = mock.MagicMock()
+                handler.wfile.write.side_effect = error()
+                steps = []
+
+                def run(emit):
+                    emit({"type": "token"})
+                    steps.append("weitergelaufen")
+
+                with mock.patch.object(server.sys, "stderr"):
+                    server.Handler.stream_agent(handler, run)
+                self.assertEqual(steps, [])
+                self.assertEqual(handler.wfile.write.call_count, 1)
 
 
 if __name__ == "__main__":

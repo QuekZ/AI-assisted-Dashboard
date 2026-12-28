@@ -6,6 +6,8 @@ data/uploads/src_*.csv
 data/uploads/src_*.xlsx
 data/uploads/src_*.sqlite
 data/uploads/preview_*
+# Eigene Datenquellen, evtl. mit API-Schlüsseln
+data/sources.local.json
 data/ai_settings.json
 # KI-Gedächtnis (eigene Analysen & Notizen)
 data/ai_memory/

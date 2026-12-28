@@ -164,7 +164,7 @@
     if (periodText()) parts.unshift(`Zeitraum ${periodText()}`);
     return parts.join(', ');
   }
-  const renderCtx = () => ({ reportFilters: reportRules(), dateColumn: state.report.settings?.dateColumn || '' });
+  const renderCtx = () => ({ reportFilters: reportRules(), dateColumn: state.report.settings?.dateColumn || '', period: state.period });
 
   /* ---------- Widgets ---------- */
   const ASK = `<button class="btn icon ai-ask" data-act="ask" title="KI fragen: Fragen zu diesem Widget stellen"><i class="codicon codicon-sparkle"></i></button>`;

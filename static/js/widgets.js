@@ -92,6 +92,8 @@
     if (o.measures && o.measures.length) return o.measures;
     return o.measure ? [o.measure] : [];
   }
+  const OTHERS_COLOR = '#808080';
+  const isAdditive = (o) => !measuresOf(o).length || o.agg === 'sum' || o.agg === 'count';
   function numOpts(o) { return { format: o.format, decimals: o.decimals === '' || o.decimals === undefined || o.decimals === null ? undefined : Number(o.decimals) }; }
 
   /** Kleiner Markdown-Renderer: Überschriften, Listen (- / 1.), Tabellen, **fett**, *kursiv*, `code`, Links, ---. */
@@ -133,19 +135,38 @@
     return html;
   }
 
+  /** Spalte, auf die die Zeitraum-Auswahl wirkt: konfigurierte oder erste Datumsspalte der Quelle. */
+  const periodColumn = (data, ctx) => (data.columns.some((c) => c.name === ctx.dateColumn) ? ctx.dateColumn : data.columns.find((c) => c.type === 'date')?.name);
+
   /** Report-Filter nur auf Spalten anwenden, die es in dieser Quelle gibt. */
   function effectiveRules(widget, data, ctx) {
     const cols = new Set(data.columns.map((c) => c.name));
     const rules = [...(widget.filters || [])];
     (ctx.reportFilters || []).forEach((r) => {
       if (r.column === '@date') {
-        // Zeitraumfilter: konfigurierte Datumsspalte oder erste Datumsspalte der Quelle
         if (widget.options?.ignorePeriod) return;
-        const col = ctx.dateColumn && cols.has(ctx.dateColumn) ? ctx.dateColumn : data.columns.find((c) => c.type === 'date')?.name;
+        const col = periodColumn(data, ctx);
         if (col) rules.push({ ...r, column: col });
       } else if (cols.has(r.column)) rules.push(r);
     });
     return rules;
+  }
+
+  /**
+   * Vergleichsbasis für den KPI-Trend. Ohne Zeitraum: letzte vollständige Periode gegen die davor (calendar).
+   * Mit Zeitraum: gleich langer Abschnitt davor – aber nur, wenn die Daten so weit zurückreichen. Sonst null.
+   */
+  function trendBase(widget, data, ctx) {
+    const p = ctx.period, col = periodColumn(data, ctx);
+    if (!col || widget.options?.ignorePeriod || !(p?.from || p?.to)) return { calendar: true };
+    const prev = DS.data.previousRange(p);
+    if (!prev || (widget.filters || []).some((f) => f.column === col && f.value !== '')) return null;
+    let first = '';
+    data.rows.forEach((r) => { const d = r[col]; if (typeof d === 'string' && (!first || d < first)) first = d; });
+    if (!first || first.slice(0, 10) > prev.from) return null;
+    const rules = effectiveRules(widget, data, { ...ctx, reportFilters: (ctx.reportFilters || []).filter((r) => r.column !== '@date') });
+    rules.push({ column: col, op: '>=', value: prev.from }, { column: col, op: '<=', value: prev.to + 'T23:59:59' });
+    return { rows: DS.data.filter(data.rows, rules), prev, current: p };
   }
 
   /* ---------- Chart-Konfiguration ---------- */
@@ -177,12 +198,14 @@
       } };
     }
 
-    const agg = DS.data.aggregate(rows, { ...o, measures: measuresOf(o) });
     const circular = ['pie', 'doughnut', 'polar'].includes(t);
+    const agg = DS.data.aggregate(rows, { ...o, measures: measuresOf(o), others: circular });
     const n = circular ? agg.labels.length : agg.series.length;
     const colors = DS.theme.colors(widget, Math.max(n, 1));
 
     if (circular) {
+      if (agg.others) colors[n - 1] = OTHERS_COLOR;
+      const shares = isAdditive(o);          // Anteile ergeben nur bei Summe/Anzahl Sinn, nicht bei Durchschnitten
       return { result: agg, config: {
         type: t === 'polar' ? 'polarArea' : t,
         data: { labels: agg.labels, datasets: [{ label: agg.series[0]?.name, data: agg.series[0]?.values || [],
@@ -191,7 +214,7 @@
           plugins: { ...base.plugins, legend: { display: legend, position: 'right' },
             tooltip: { callbacks: { label: (c) => {
               const sum = c.dataset.data.reduce((a, b) => a + b, 0);
-              return `${c.label}: ${DS.fmt.number(c.raw, nf)} (${DS.fmt.number(sum ? (c.raw / sum) * 100 : 0, { decimals: 1 })} %)`;
+              return `${c.label}: ${DS.fmt.number(c.raw, nf)}` + (shares ? ` (${DS.fmt.number(sum ? (c.raw / sum) * 100 : 0, { decimals: 1 })} %)` : '');
             } } } },
           scales: t === 'polar' ? { r: { grid: { color: DS.theme.chart().grid }, ticks: { backdropColor: 'transparent', callback: (v) => DS.fmt.number(v, { format: 'compact' }) } } } : undefined },
       } };
@@ -228,33 +251,39 @@
   }
 
   /* ---------- Renderer für Nicht-Charts ---------- */
-  function renderKpi(body, widget, rows) {
+  function renderKpi(body, widget, rows, base) {
     const o = { ...TYPES.kpi.defaults, ...widget.options };
     const nf = numOpts(o);
     const val = DS.data.reduce(rows.map((r) => (o.measure ? r[o.measure] : 1)), o.measure ? o.agg : 'count');
-    let delta = '', trend = null;
-    if (o.trendColumn) {
+    const color = DS.util.color(widget.style?.color);
+    const value = (rs) => DS.data.reduce(rs.map((r) => (o.measure ? r[o.measure] : 1)), o.measure ? o.agg : 'count');
+    const day = (s) => new Date(s + 'T00:00:00').toLocaleDateString('de-DE');
+    let cmp = null;                          // { cur, prev, curName, prevName, label }
+    if (o.trendColumn && base?.rows) {
+      const range = (p) => `${day(p.from)} – ${day(p.to)}`;
+      cmp = { cur: val, prev: base.rows.length ? value(base.rows) : null, curName: range(base.current), prevName: range(base.prev), label: base.prev.label };
+    } else if (o.trendColumn && base?.calendar) {
       const per = DS.data.aggregate(rows, { dimension: o.trendColumn, dateGroup: o.trendGroup || 'month', measures: o.measure ? [o.measure] : [], agg: o.agg, sort: 'label' });
-      let v = per.series[0]?.values || [];
+      const v = per.series[0]?.values || [];
       // Laufende (unvollständige) Periode nicht mit einer vollen vergleichen
       const today = new Date();
       const iso = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
-      if (per.labels.length > 2 && per.labels[per.labels.length - 1] === DS.data.dateKey(iso, o.trendGroup || 'month')) {
-        per.labels.pop(); v = v.slice(0, -1);
-      }
-      if (v.length >= 2) {
-        const cur = v[v.length - 1], prev = v[v.length - 2];
-        const pct = prev ? ((cur - prev) / Math.abs(prev)) * 100 : 0;
-        const up = pct >= 0;
-        trend = { periode: per.labels[per.labels.length - 1], wert: cur, vorperiode: per.labels[per.labels.length - 2], vorperiodeWert: prev, aenderungProzent: Math.round(pct * 10) / 10 };
-        delta = `<span class="kpi-delta ${up ? 'up' : 'down'}"><i class="codicon codicon-arrow-${up ? 'up' : 'down'}" style="font-size:12px"></i> ${DS.fmt.number(Math.abs(pct), { decimals: 1 })} % ggü. ${esc(per.labels[per.labels.length - 2])}</span>`;
-      }
+      let n = v.length;
+      if (n && per.labels[n - 1] === DS.data.dateKey(iso, o.trendGroup || 'month')) n -= 1;
+      if (n >= 2) cmp = { cur: v[n - 1], prev: v[n - 2], curName: per.labels[n - 1], prevName: per.labels[n - 2], label: per.labels[n - 2] };
+    }
+    let delta = '', trend = null;
+    if (cmp && cmp.prev && typeof cmp.cur === 'number') {
+      const pct = ((cmp.cur - cmp.prev) / Math.abs(cmp.prev)) * 100;
+      const up = pct >= 0;
+      trend = { periode: cmp.curName, wert: cmp.cur, vorperiode: cmp.prevName, vorperiodeWert: cmp.prev, aenderungProzent: Math.round(pct * 10) / 10 };
+      delta = `<span class="kpi-delta ${up ? 'up' : 'down'}" title="${esc(`${cmp.curName} gegenüber ${cmp.prevName}`)}"><i class="codicon codicon-arrow-${up ? 'up' : 'down'}" style="font-size:12px"></i> ${DS.fmt.number(Math.abs(pct), { decimals: 1 })} % ggü. ${esc(cmp.label)}</span>`;
     }
     const target = Number(o.target);
-    const bar = target > 0 ? `<div class="kpi-bar" title="${DS.fmt.number((val / target) * 100, { decimals: 1 })} % vom Ziel"><div style="width:${Math.min(100, (val / target) * 100)}%;background:${widget.style?.color || ''}"></div></div>
+    const bar = target > 0 ? `<div class="kpi-bar" title="${DS.fmt.number((val / target) * 100, { decimals: 1 })} % vom Ziel"><div style="width:${Math.min(100, (val / target) * 100)}%;background:${color}"></div></div>
       <div class="kpi-sub">${DS.fmt.number((val / target) * 100, { decimals: 0 })} % von ${DS.fmt.number(target, nf)}</div>` : '';
     body.innerHTML = `<div class="kpi">
-      <div class="kpi-value" style="${widget.style?.color ? `color:${widget.style.color}` : ''}">${esc(o.prefix || '')}${DS.fmt.number(val, nf)}${esc(o.suffix || '')}</div>
+      <div class="kpi-value" style="${color ? `color:${color}` : ''}">${esc(o.prefix || '')}${DS.fmt.number(val, nf)}${esc(o.suffix || '')}</div>
       ${o.subtitle ? `<div class="kpi-sub">${esc(o.subtitle)}</div>` : ''}${delta}${bar}</div>`;
     return { value: val, ...(trend ? { trend } : {}), ...(target > 0 ? { ziel: target } : {}) };
   }
@@ -266,7 +295,7 @@
     const min = Number(o.min) || 0, max = Number(o.max) || 100;
     const clamped = Math.max(min, Math.min(max, val));
     const ratio = (clamped - min) / ((max - min) || 1);
-    const color = widget.style?.color || (ratio > 0.66 ? '#4ec9b0' : ratio > 0.33 ? '#4fc1ff' : '#b02a35');
+    const color = DS.util.color(widget.style?.color) || (ratio > 0.66 ? '#4ec9b0' : ratio > 0.33 ? '#4fc1ff' : '#b02a35');
     body.innerHTML = `<canvas></canvas><div style="position:absolute;left:0;right:0;bottom:14%;text-align:center;pointer-events:none">
       <div class="kpi-value">${DS.fmt.number(val, nf)}</div><div class="kpi-sub">${DS.fmt.number(min, nf)} – ${DS.fmt.number(max, nf)}</div></div>`;
     el._chart = new Chart(body.querySelector('canvas'), {
@@ -303,7 +332,8 @@
     }
     const maxes = header.map((_, i) => Math.max(0, ...data.map((r) => (typeof r[i] === 'number' ? Math.abs(r[i]) : 0))));
     const isNum = header.map((_, i) => data.some((r) => typeof r[i] === 'number'));
-    const barColor = widget.style?.color ? DS.theme.alpha(widget.style.color, .35) : '';
+    const ownColor = DS.util.color(widget.style?.color);
+    const barColor = ownColor ? DS.theme.alpha(ownColor, .35) : '';
     body.innerHTML = `<div class="table-wrap"><table class="data"><thead><tr>${header.map((h, i) =>
       `<th data-col="${i}" class="${isNum[i] ? 'num' : ''}">${esc(h)}${s && s.col === i ? (s.dir > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}</tr></thead>
       <tbody>${data.map((r) => `<tr>${r.map((v, i) => {
@@ -338,7 +368,7 @@
     el.style.cssText = sizeStyle(widget);
     const st = widget.style || {};
     el.className = `widget style-${st.variant || 'default'}${el.classList.contains('selected') ? ' selected' : ''}`;
-    if (st.accentBar) el.style.setProperty('--w-accent', st.color || 'var(--red)');
+    if (st.accentBar) el.style.setProperty('--w-accent', DS.util.color(st.color) || 'var(--red)');
     const hasFilter = (widget.filters || []).some((f) => f.column && f.value !== '');
     el.innerHTML = `
       <div class="widget-head">
@@ -377,7 +407,7 @@
     if (!el.isConnected && !ctx.offscreen) return;
     const rows = DS.data.filter(data.rows, effectiveRules(widget, data, ctx));
     try {
-      if (widget.type === 'kpi') el._result = renderKpi(body, widget, rows);
+      if (widget.type === 'kpi') el._result = renderKpi(body, widget, rows, trendBase(widget, data, ctx));
       else if (widget.type === 'gauge') el._result = renderGauge(body, widget, rows, el);
       else if (widget.type === 'table') el._result = renderTable(body, widget, rows, data.columns, el);
       else {
@@ -414,5 +444,5 @@
     return { id: DS.util.uid('w'), type, title: def.label, w: def.w, h: def.h, source: '', options: DS.util.clone(def.defaults), filters: [], style: { variant: 'default', palette: 'studio', showLegend: true, showGrid: true } };
   }
 
-  DS.widgets = { TYPES, create, applyFrame, render, resultToCsv, newWidget, measuresOf, sizeStyle, markdown };
+  DS.widgets = { TYPES, create, applyFrame, render, resultToCsv, newWidget, measuresOf, isAdditive, OTHERS_COLOR, sizeStyle, markdown };
 })();

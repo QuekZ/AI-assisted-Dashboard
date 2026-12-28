@@ -100,3 +100,29 @@ test('Farben: Palette und Transparenz', () => {
   assert.equal(c[0], '#123456', 'eigene Hauptfarbe hat Vorrang');
   assert.equal(DS.theme.alpha('#ff0000', 0.5), 'rgba(255, 0, 0, 0.5)');
 });
+
+test('aggregate: Rest als „Sonstige“, damit Anteile stimmen', () => {
+  const rows = ['A', 'B', 'C', 'D'].map((k, i) => ({ k, v: 40 - i * 10 })); // 40, 30, 20, 10
+  const agg = (o) => plain(DS.data.aggregate(rows, { dimension: 'k', measures: ['v'], sort: 'value-desc', others: true, ...o }));
+  assert.deepEqual(agg({ limit: 2 }), { labels: ['A', 'B', 'Sonstige (2)'], series: [{ name: 'v', values: [40, 30, 30] }], others: true });
+  assert.deepEqual(agg({ limit: 3 }).labels, ['A', 'B', 'C', 'D'], 'ein einzelner Rest behält seinen Namen');
+  assert.deepEqual(agg({ limit: 2, agg: 'avg' }).labels, ['A', 'B'], 'Durchschnitte lassen sich nicht zusammenfassen');
+  assert.deepEqual(agg({ limit: 2, others: false }).labels, ['A', 'B']);
+});
+
+test('previousRange: vergleichbarer Zeitraum davor', () => {
+  const p = (preset, from, to) => { const r = DS.data.previousRange({ preset, from, to }); return r && [r.from, r.to]; };
+  assert.deepEqual(p('30d', '2026-11-29', '2026-12-28'), ['2026-10-30', '2026-11-28']);
+  assert.deepEqual(p('month', '2026-12-01', '2026-12-28'), ['2026-11-01', '2026-11-28']);
+  assert.deepEqual(p('month', '2026-03-01', '2026-03-31'), ['2026-02-01', '2026-02-28']);
+  assert.deepEqual(p('quarter', '2026-01-01', '2026-02-10'), ['2025-10-01', '2025-11-10']);
+  assert.deepEqual(p('lastyear', '2025-01-01', '2025-12-31'), ['2024-01-01', '2024-12-31']);
+  assert.equal(p('custom', '2026-01-01', ''), null);
+  assert.equal(p('all', '', ''), null);
+});
+
+test('Farben aus fremden Reports: nur Hex-Werte', () => {
+  assert.equal(DS.util.color('#4fc1ff'), '#4fc1ff');
+  assert.equal(DS.util.color('red"><img src=x onerror=alert(1)>'), '');
+  assert.equal(DS.util.color(undefined), '');
+});

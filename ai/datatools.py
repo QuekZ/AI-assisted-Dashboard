@@ -207,7 +207,8 @@ class DataContext:
         self.report_rules = report_rules or []
         used = {w.get("source") for w in (report or {}).get("widgets", []) if w.get("source")}
         self.sources = [s for s in sources if not used or s["id"] in used] or sources
-        self._cache: dict[str, dict] = {}
+        self._cache: dict[tuple, dict] = {}
+        self._raw: dict[str, dict] = {}
 
     # -- Quellen --
     def source(self, ref) -> dict:
@@ -224,18 +225,21 @@ class DataContext:
         valid = ", ".join(f"{s['id']} ({s['name']})" for s in self.sources)
         raise ToolError(f"Datenquelle '{ref}' unbekannt. Verfügbar: {valid}.")
 
-    def table(self, src: dict) -> dict:
-        if src["id"] not in self._cache:
-            data = self.loader(src)
-            rows = apply_filters(data["rows"], self._effective_rules(data["columns"]))
-            self._cache[src["id"]] = {"columns": data["columns"], "rows": rows, "total": len(data["rows"])}
-        return self._cache[src["id"]]
+    def table(self, src: dict, history: bool = False) -> dict:
+        """Gefilterte Tabelle. history=True lässt den Beginn des Zeitraums weg – für Vergleiche mit früheren Perioden."""
+        key = (src["id"], history)
+        if key not in self._cache:
+            data = self._raw.get(src["id"]) or self._raw.setdefault(src["id"], self.loader(src))
+            rules = [r for r in self.report_rules if not (history and r.get("column") == "@date" and r.get("op") in (">=", ">"))]
+            rows = apply_filters(data["rows"], self._effective_rules(data["columns"], rules))
+            self._cache[key] = {"columns": data["columns"], "rows": rows, "total": len(data["rows"])}
+        return self._cache[key]
 
-    def _effective_rules(self, columns: list[dict]) -> list[dict]:
+    def _effective_rules(self, columns: list[dict], report_rules: list[dict]) -> list[dict]:
         names = {c["name"] for c in columns}
         date_col = (self.report or {}).get("settings", {}).get("dateColumn") or ""
         rules = []
-        for r in self.report_rules:
+        for r in report_rules:
             if r.get("column") == "@date":
                 col = date_col if date_col in names else next((c["name"] for c in columns if c["type"] == "date"), None)
                 if col:
@@ -247,8 +251,9 @@ class DataContext:
     def filter_text(self) -> str:
         parts = []
         for r in self.report_rules:
-            col = "Zeitraum" if r.get("column") == "@date" else r.get("column")
-            parts.append(f"{col} {r.get('op', '=')} {str(r.get('value'))[:10]}")
+            is_date = r.get("column") == "@date"
+            value = str(r.get("value"))
+            parts.append(f"{'Zeitraum' if is_date else r.get('column')} {r.get('op', '=')} {value[:10] if is_date else value}")
         return ", ".join(parts)
 
     # -- Katalog für Prompts --
@@ -310,7 +315,7 @@ TOOL_SPECS = {
         }, "required": ["source"]},
     },
     "compare_periods": {
-        "description": "Vergleicht eine Kennzahl der letzten vollständigen Periode mit der Vorperiode und dem Vorjahreszeitraum (Wachstum in %).",
+        "description": "Vergleicht eine Kennzahl der letzten vollständigen Periode mit der Vorperiode und dem Vorjahreszeitraum (Wachstum in %). Nutzt immer ganze Perioden, auch wenn das Dashboard nur einen kürzeren Zeitraum zeigt.",
         "parameters": {"type": "object", "properties": {
             "source": {"type": "string"}, "measure": {"type": "string", "description": "Zahlenspalte; leer = Anzahl Zeilen"},
             "agg": {"type": "string", "enum": list(AGGS)},
@@ -468,7 +473,7 @@ def tool_compare_periods(ctx: DataContext, args: dict) -> dict:
     measure = _measures(args.get("measure"), cols)
     agg = _agg(args.get("agg"))
     period = args.get("period") if args.get("period") in ("month", "quarter", "year") else "month"
-    rows = apply_filters(t["rows"], _filters(args, cols))
+    rows = apply_filters(ctx.table(src, history=True)["rows"], _filters(args, cols))   # ganze Perioden, nicht nur der Ausschnitt
     dates = [r[date_col] for r in rows if isinstance(r.get(date_col), str)]
     if not dates:
         raise ToolError("Keine Zeilen mit Datum für diese Filter.")
@@ -630,60 +635,154 @@ def today_iso() -> str:
 # --------------------------------------------------------------------------- #
 # Faktencheck: Stehen die Zahlen der Antwort in Briefing oder Tool-Ergebnissen?
 # --------------------------------------------------------------------------- #
-_NUM_IN_TEXT = re.compile(r"(?<![\w.,])(-?\d{1,3}(?:\.\d{3})+(?:,\d+)?(?![\d.])|-?\d+\.\d+|-?\d+(?:,\d+)?)\s*(Mio\.?|Millionen|Mrd\.?|Tsd\.?|[kK]\b)?")
-_SKIP_CONTEXT = re.compile(r"^(?:\d{4}-\d{2}|\d{4}-Q\d|\d{4})$")
+class Facts(list):
+    """Belegte Zahlen als (Wert, ist_prozent). ist_prozent = None, wenn die Einheit nicht bekannt ist."""
 
 
-def _text_number(raw: str, unit: str | None) -> float | None:
-    s = raw
-    if re.fullmatch(r"-?\d+\.\d+", s) and not re.fullmatch(r"-?\d{1,3}(\.\d{3})+", s):
-        val = float(s)                       # 3.14 (englisch)
-    else:
-        s = s.replace(".", "").replace(",", ".")
-        try:
-            val = float(s)
-        except ValueError:
-            return None
-    mult = {"mio": 1e6, "millionen": 1e6, "mrd": 1e9, "tsd": 1e3, "k": 1e3}.get((unit or "").lower().rstrip("."), 1)
-    return val * mult
+_UNITS = {"mio": 1e6, "millionen": 1e6, "mrd": 1e9, "tsd": 1e3, "k": 1e3}
+_CLAIM = re.compile(r"(?<![\w.,])(-?\d{1,3}(?:\.\d{3})+(?:,\d+)?(?!\d|\.\d)|-?\d+\.\d+|-?\d+(?:,\d+)?)"
+                    r"(\s*(?:Mio\b\.?|Millionen|Mrd\b\.?|Tsd\b\.?|[kK]\b))?(\s*(?:%|Prozent\b))?")
+_PERIOD = re.compile(r"\b\d{4}-(?:\d{2}(?:-\d{2})?|Q\d)\b|\b\d{1,2}\.\d{1,2}\.\d{4}\b")
+_NUM_IN_EVIDENCE = re.compile(r"(?<![\w.,])(-?\d+(?:\.\d+)*)(\s*%)?")
+
+_APPROX = r"(?:(?:rund|etwa|ca\.|circa|knapp|fast|über|gut|mehr als)\s+)?"
+_UP = (r"stieg(?:en)?|gestiegen|steig\w+|gesteigert|Anstieg\w*|Wachstum\w*|wuchs(?:en)?|gewachsen|wächst|wachsen|Zuwachs\w*|Zunahme|Plus|"
+       r"erhöht\w*|erhöhen|zugenommen|zugelegt|höher|mehr")
+_DOWN = (r"sank(?:en)?|gesunken|sink\w+|gesenkt|senken|fiel(?:en)?|gefallen|fällt|fallen|Rückgang\w*|zurückgegangen|zurückging\w*|Abnahme|"
+         r"Minus|verringert\w*|verringern|reduziert\w*|reduzieren|abgenommen|Einbruch\w*|eingebrochen|verloren|verlor|niedriger|weniger")
+_DIRECTION = re.compile(rf"\b(?:(?P<up>{_UP})|(?P<down>{_DOWN}))\b", re.I)
+_NOUN_BEFORE = re.compile(r"\b(?:(?P<up>Anstieg|Wachstum|Zuwachs|Zunahme|Plus|Steigerung)|(?P<down>Rückgang|Abnahme|Minus|Einbruch))"
+                          rf"(?:\s+(?:von|um))?\s*[:(]?\s*[*_]*\s*{_APPROX}[*_]*$", re.I)
+_UM_BEFORE = re.compile(rf"\bum\s+{_APPROX}[*_]*$", re.I)
+_APPROX_BEFORE = re.compile(r"\b(?:rund|etwa|ca\.|circa|knapp|fast|über|gut|mehr als)\s+[*_]*$", re.I)
 
 
-def _collect_numbers(obj, out: list):
-    if isinstance(obj, bool):
-        return
-    if isinstance(obj, (int, float)):
-        out.append(float(obj))
+def _percent_kind(name) -> bool | None:
+    """Enthält eine Spalte/ein Schlüssel Prozentwerte? True/False, None = beides denkbar (z. B. „Marge“)."""
+    n = _norm(name)
+    if "%" in str(name) or n.endswith("rate") or any(k in n for k in ("prozent", "percent", "quote", "conversion", "anteil", "wachstum")):
+        return True
+    return None if any(k in n for k in ("marge", "margin", "rabatt", "discount")) else False
+
+
+def facts(obj, kind: bool | None = False) -> Facts:
+    """Sammelt alle Zahlen aus Tool-Ergebnissen (dict/list) und Briefing-Texten."""
+    out = Facts()
+    if isinstance(obj, Facts):
+        out.extend(obj)
+    elif isinstance(obj, bool):
+        pass
+    elif isinstance(obj, (int, float)):
+        out.append((float(obj), kind))
     elif isinstance(obj, dict):
-        for v in obj.values():
-            _collect_numbers(v, out)
-    elif isinstance(obj, list):
+        label = obj.get("measure") or obj.get("name")      # {"measure": "Conversion %", "aktuell": 2.3}
+        base = _percent_kind(label) if kind is False and isinstance(label, str) else kind
+        for k, v in obj.items():
+            own = _percent_kind(k)
+            out.extend(facts(v, base if own is False else own))
+    elif isinstance(obj, (list, tuple)):
         for v in obj:
-            _collect_numbers(v, out)
+            out.extend(facts(v, kind))
     elif isinstance(obj, str):
-        for m in re.finditer(r"-?\d+(?:\.\d+)?", obj):
-            out.append(float(m.group()))
+        for line in _PERIOD.sub(" ", obj).splitlines():    # Monatsangaben wie 2026-11 sind keine Belege
+            label = _percent_kind(line.split(":", 1)[0]) if ":" in line else False
+            for m in _NUM_IN_EVIDENCE.finditer(line):
+                raw, k = m.group(1), True if m.group(2) else (kind if label is False else label)
+                if raw.count(".") <= 1:
+                    out.append((float(raw), k))
+                if _THOUSANDS.fullmatch(raw):              # „200.000“ in einem Titel oder Untertitel
+                    out.append((float(raw.replace(".", "")), k))
+    return out
 
 
-def fact_check(answer: str, evidence: list) -> dict:
-    """Prüft jede Zahl der Antwort gegen die Belege (mit Rundungstoleranz). Jahreszahlen/Perioden zählen nicht."""
-    known: list[float] = []
-    _collect_numbers(evidence, known)
-    known_abs = sorted({abs(k) for k in known if k})
-    checked, unverified = 0, []
-    for m in _NUM_IN_TEXT.finditer(answer):
-        raw, unit = m.group(1), m.group(2)
-        val = _text_number(raw, unit)
-        if val is None:
+_THOUSANDS = re.compile(r"-?[1-9]\d{0,2}(?:\.\d{3})+")
+
+
+def _direction(text: str, start: int, end: int, raw: str) -> int:
+    """+1/-1, wenn die Zahl eine Zu- oder Abnahme beschreibt („sank um 5 %“, „+5 %“, „5 % weniger“), sonst 0."""
+    if raw.startswith("-"):
+        return -1
+    if text[max(0, start - 1):start] == "+":
+        return 1
+    sign = lambda m: 1 if m.group("up") else -1  # noqa: E731
+    before = re.split(r"[;:!?|\n]|\.\s", text[max(0, start - 90):start])
+    noun = _NOUN_BEFORE.search(text[max(0, start - 50):start])
+    if noun:
+        return sign(noun)
+    after = re.split(r"[;:!?|\n,(]|\.\s", text[end:end + 40])[0]
+    adjacent = _DIRECTION.match(after.lstrip(" *_"))
+    if adjacent:
+        return sign(adjacent)
+    if _UM_BEFORE.search(before[-1]):
+        found = list(_DIRECTION.finditer(before[-1]))
+        if found:
+            return sign(found[-1])
+        later = _DIRECTION.search(after)
+        if later:
+            return sign(later)
+    return 0
+
+
+def _claims(answer: str) -> list[dict]:
+    """Prüfbare Zahlen einer Antwort. Jahreszahlen, Aufzählungsnummern und kleine Anzahlen („3 Kanäle“) zählen nicht."""
+    text = _PERIOD.sub(lambda m: " " * len(m.group()), answer.replace("\u2212", "-").replace("\u00a0", " "))
+    out = []
+    for m in _CLAIM.finditer(text):
+        raw, unit, pct = m.group(1), (m.group(2) or "").strip(), bool(m.group(3))
+        digits = raw.lstrip("-")
+        if _THOUSANDS.fullmatch(digits.split(",")[0]):
+            num, decimals = digits.replace(".", "").replace(",", "."), len(digits.partition(",")[2])
+        else:                                              # 12,5 (deutsch) oder 3.14 (englisch)
+            num = digits.replace(",", ".")
+            decimals = len(num.partition(".")[2])
+        mult = _UNITS.get(unit.lower().rstrip("."), 1)
+        value = float(num) * mult
+        if not unit and not pct and not decimals and (value <= 12 or 1990 <= value <= 2100):
             continue
-        a = abs(val)
-        # Jahreszahlen, Aufzählungsnummern und kleine Ganzzahlen ("3 Kanäle") nicht prüfen
-        if (not unit and float(a).is_integer() and (a <= 12 or 1990 <= a <= 2100)) or _SKIP_CONTEXT.match(raw):
+        tol = 0.5 * 10 ** -decimals * mult                 # so genau, wie die Zahl geschrieben ist
+        if unit:
+            tol = min(tol, 0.05 * value)
+        elif not decimals and value >= 1000:               # „45.300 €“ steht für einen gerundeten Betrag
+            zeros = len(num) - len(num.rstrip("0"))
+            tol = max(0.5, min(0.5 * 10 ** zeros, 0.01 * value))
+        elif value >= 1000:
+            tol = 0.5                                      # Tools runden große Beträge auf ganze Zahlen
+        if _APPROX_BEFORE.search(text[max(0, m.start() - 20):m.start()]):
+            tol *= 2
+        out.append({"text": (raw + (m.group(2) or "")).strip(), "value": value, "tol": tol + 1e-6, "pct": pct,
+                    "sign": _direction(text, m.start(), m.end(), raw) if pct else 0})
+    return out
+
+
+def answer_facts(answer: str, unverified=()) -> Facts:
+    """Zahlen einer früheren Antwort als Belege – ohne die, die schon damals nicht belegt waren."""
+    skip = {str(u) for u in unverified}
+    return Facts((c["value"] * (c["sign"] or 1), c["pct"]) for c in _claims(answer) if c["text"] not in skip)
+
+
+def _supported(claim: dict, known: Facts) -> bool | None:
+    """True = belegt, None = Zahl vorhanden, aber mit umgekehrtem Vorzeichen, False = nicht gefunden."""
+    hits = [v for v, pct in known if abs(abs(v) - claim["value"]) <= claim["tol"] and (not claim["pct"] or pct is not False)]
+    if not hits:
+        return False
+    return True if not claim["sign"] or any(v * claim["sign"] >= 0 for v in hits) else None
+
+
+def fact_check(answer: str, evidence: list, remembered: str = "") -> dict:
+    """Prüft jede Zahl der Antwort gegen die Belege.
+
+    Prozentwerte brauchen einen Prozentwert als Beleg, die Toleranz folgt der geschriebenen Genauigkeit und
+    „stieg um 5 %“ gilt nicht als belegt, wenn der Wert um 5 % fiel (direction). Zahlen, die nur im
+    Gedächtnis stehen, werden getrennt gemeldet (remembered), weil sie nicht neu geprüft wurden.
+    """
+    known, old = facts(evidence), answer_facts(remembered)
+    res: dict = {"unverified": [], "direction": [], "remembered": []}
+    claims = _claims(answer)
+    for claim in claims:
+        ok = _supported(claim, known)
+        if ok:
             continue
-        checked += 1
-        decimals = len(raw.split(",")[1]) if "," in raw and not unit else (1 if unit else 0)
-        tol = max(a * 0.006, (0.5 * 10 ** -decimals) * ({"mio": 1e6, "millionen": 1e6, "mrd": 1e9, "tsd": 1e3, "k": 1e3}
-                                                     .get((unit or "").lower().rstrip("."), 1)) + 1e-9)
-        ok = any(abs(a - k) <= tol for k in known_abs if abs(a - k) <= tol * 1.0001)
-        if not ok:
-            unverified.append(m.group(0).strip())
-    return {"checked": checked, "verified": checked - len(unverified), "unverified": unverified[:20]}
+        kind = "remembered" if _supported(claim, old) else "direction" if ok is None else "unverified"
+        res[kind].append(claim["text"])
+    failed = sum(len(v) for v in res.values())
+    return {"checked": len(claims), "verified": len(claims) - failed, **{k: v[:20] for k, v in res.items()}}

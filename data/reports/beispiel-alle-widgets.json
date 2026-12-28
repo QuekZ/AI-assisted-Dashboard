@@ -146,8 +146,8 @@
         "measure": "Lizenzen",
         "agg": "sum",
         "format": "number",
-        "target": 200000,
-        "subtitle": "Ziel: 200.000 Lizenzen"
+        "target": 300000,
+        "subtitle": "Ziel: 300.000 Lizenzen"
       },
       "filters": [],
       "style": {
@@ -478,6 +478,6 @@
     }
   ],
   "schemaVersion": 1,
-  "created": "2026-12-17T19:41:25+00:00",
-  "updated": "2026-12-17T19:41:25+00:00"
+  "created": "2026-12-28T13:40:54+00:00",
+  "updated": "2026-12-28T13:40:54+00:00"
 }
